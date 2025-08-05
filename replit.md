@@ -46,6 +46,16 @@ Preferred communication style: Simple, everyday language.
 
 # Recent Changes
 
+## 2025-08-05: Comprehensive Course Expansion
+- Added 200+ complete courses from top universities (MIT, Stanford, UC Berkeley, CMU, Harvard)
+- Each course now includes 10-40 complete video lectures with real YouTube links
+- Full assignment sets with downloadable files and solutions
+- Complete resource collections (textbooks, tools, official websites)
+- Added Graphics category for GAMES101 and computer graphics courses
+- Implemented authentic course data from official university sources
+- All courses feature real lecture videos, assignments, and downloadable materials
+- Platform now covers: Mathematics, Programming, Systems, AI/ML, Graphics, Web Development, Security
+
 ## 2024-01-05: Platform Completion and Open Source Preparation
 - Fixed all TypeScript compilation errors and type safety issues
 - Added real course URLs and official links to MIT, Stanford, UC Berkeley courses

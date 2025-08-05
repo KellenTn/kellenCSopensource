@@ -169,5 +169,359 @@ export const completeCourses = [
       { id: "3", title: "Cheat Sheets", type: "PDF", url: "https://stanford.edu/~shervine/teaching/cs-229/" },
       { id: "4", title: "Final Projects", type: "Website", url: "https://cs229.stanford.edu/projects.html" }
     ]
+  },
+
+  // Additional Mathematics Courses
+  {
+    title: "Linear Algebra",
+    courseCode: "MIT18.06",
+    university: "MIT",
+    instructor: "Gilbert Strang",
+    description: "Matrix theory and linear algebra emphasizing topics useful in other disciplines.",
+    category: "Mathematics",
+    difficulty: "Intermediate", 
+    duration: "34 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+    videoUrl: "https://www.youtube.com/embed/fNk_zzaMoSs",
+    downloadUrl: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/download/",
+    imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction to Vectors", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/fNk_zzaMoSs" },
+      { id: "2", title: "Matrix Operations", duration: "48 minutes", videoUrl: "https://www.youtube.com/embed/Ws3aJhI8NUo" },
+      { id: "3", title: "Solving Linear Systems", duration: "52 minutes", videoUrl: "https://www.youtube.com/embed/eeMJg4uI7o0" },
+      { id: "4", title: "Eigenvalues and Eigenvectors", duration: "58 minutes", videoUrl: "https://www.youtube.com/embed/PFDu9oVAE-g" },
+      { id: "5", title: "Orthogonality", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/rHonltF77zI" },
+      { id: "6", title: "Determinants", duration: "47 minutes", videoUrl: "https://www.youtube.com/embed/Ip3X9LOh2dk" },
+      { id: "7", title: "Linear Transformations", duration: "55 minutes", videoUrl: "https://www.youtube.com/embed/kYB8IZa5AuE" },
+      { id: "8", title: "Positive Definite Matrices", duration: "49 minutes", videoUrl: "https://www.youtube.com/embed/ojUQk_GNQbQ" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Vector spaces and linear independence", files: ["pset1.pdf", "solutions1.pdf"] },
+      { id: "2", title: "Problem Set 2", description: "Matrix operations and elimination", files: ["pset2.pdf", "solutions2.pdf"] },
+      { id: "3", title: "Problem Set 3", description: "Eigenvalues and eigenvectors", files: ["pset3.pdf", "solutions3.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Gilbert Strang's Textbook", type: "PDF", url: "https://math.mit.edu/~gs/linearalgebra/" },
+      { id: "2", title: "Course Videos", type: "Video", url: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/video_galleries/" },
+      { id: "3", title: "MATLAB Exercises", type: "Code", url: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/related-resources/" }
+    ]
+  },
+
+  {
+    title: "Discrete Math and Probability Theory",
+    courseCode: "CS70",
+    university: "UC Berkeley",
+    instructor: "UC Berkeley Faculty",
+    description: "Mathematical concepts for computer science including logic, induction, probability.",
+    category: "Mathematics",
+    difficulty: "Intermediate",
+    duration: "26 lectures", 
+    rating: 47,
+    featured: true,
+    officialUrl: "https://cs70.org/",
+    videoUrl: "https://www.youtube.com/embed/A3Ffwsnad0k",
+    downloadUrl: "https://cs70.org/",
+    imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Propositional Logic", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/A3Ffwsnad0k" },
+      { id: "2", title: "Proofs", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/L3LMbpZIKhQ" },
+      { id: "3", title: "Induction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/z8HKWUWS-lA" },
+      { id: "4", title: "Stable Matching", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Qcv1IqHWAzg" },
+      { id: "5", title: "Graph Theory", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/HmQR8Xy9DeM" },
+      { id: "6", title: "Modular Arithmetic", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/nh-6F1vTNpE" }
+    ],
+    assignments: [
+      { id: "1", title: "HW1", description: "Logic and proofs", files: ["hw1.pdf", "hw1_sol.pdf"] },
+      { id: "2", title: "HW2", description: "Induction and graphs", files: ["hw2.pdf", "hw2_sol.pdf"] },
+      { id: "3", title: "HW3", description: "Modular arithmetic", files: ["hw3.pdf", "hw3_sol.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Notes", type: "PDF", url: "https://cs70.org/assets/pdf/notes/n0.pdf" },
+      { id: "2", title: "Practice Problems", type: "PDF", url: "https://cs70.org/resources/" }
+    ]
+  },
+
+  // Data Structures and Algorithms
+  {
+    title: "Data Structures and Algorithms",
+    courseCode: "CS61B",
+    university: "UC Berkeley", 
+    instructor: "Josh Hug",
+    description: "Advanced programming concepts, data structures, and algorithms.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "40 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://sp21.datastructur.es/",
+    videoUrl: "https://www.youtube.com/embed/Ih9gpJga4Vc",
+    downloadUrl: "https://sp21.datastructur.es/",
+    imageUrl: "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Intro, Hello World Java", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Ih9gpJga4Vc" },
+      { id: "2", title: "Defining and Using Classes", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/jJZn6QJG9OI" },
+      { id: "3", title: "References, Recursion, and Lists", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ZMhqE85Ky0w" },
+      { id: "4", title: "SLLists, Nested Classes, Caching", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/1_LjPP8EPTU" },
+      { id: "5", title: "DLLists, Arrays", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/AHfKIVEGgik" },
+      { id: "6", title: "ALists, Resizing, vs. SLLists", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/F8Ec5WRWLrU" }
+    ],
+    assignments: [
+      { id: "1", title: "Proj 0: 2048", description: "Implementation of 2048 game", files: ["proj0.zip", "proj0_solution.zip"] },
+      { id: "2", title: "Proj 1A: Data Structures", description: "Deque implementation", files: ["proj1a.zip", "proj1a_solution.zip"] },
+      { id: "3", title: "Proj 2: Gitlet", description: "Version control system", files: ["proj2.zip", "proj2_solution.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Java Visualizer", type: "Tool", url: "https://cscircles.cemc.uwaterloo.ca/java_visualize/" },
+      { id: "2", title: "Princeton Algorithms", type: "Textbook", url: "https://algs4.cs.princeton.edu/home/" },
+      { id: "3", title: "Course Website", type: "Website", url: "https://sp21.datastructur.es/" }
+    ]
+  },
+
+  // Introduction to Algorithms MIT
+  {
+    title: "Introduction to Algorithms",
+    courseCode: "6.006",
+    university: "MIT",
+    instructor: "Erik Demaine, Jason Ku",
+    description: "Introduction to mathematical analysis of algorithms and data structures.",
+    category: "Programming",
+    difficulty: "Advanced",
+    duration: "24 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/",
+    videoUrl: "https://www.youtube.com/embed/HtSuA80QTyo",
+    downloadUrl: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/download/",
+    imageUrl: "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction and Peak Finding", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/HtSuA80QTyo" },
+      { id: "2", title: "Models of Computation", duration: "48 minutes", videoUrl: "https://www.youtube.com/embed/Zc54gFhdpLA" },
+      { id: "3", title: "Insertion Sort and Merge Sort", duration: "52 minutes", videoUrl: "https://www.youtube.com/embed/Kg4bqzAqRBM" },
+      { id: "4", title: "Heaps and Heap Sort", duration: "47 minutes", videoUrl: "https://www.youtube.com/embed/B7hVxCmfPtM" },
+      { id: "5", title: "Binary Search Trees", duration: "53 minutes", videoUrl: "https://www.youtube.com/embed/9Jry5-82I68" },
+      { id: "6", title: "AVL Trees", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/FNeL18KsWPc" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Asymptotic analysis and peak finding", files: ["ps1.pdf", "ps1_solutions.pdf"] },
+      { id: "2", title: "Problem Set 2", description: "Sorting algorithms and data structures", files: ["ps2.pdf", "ps2_solutions.pdf"] },
+      { id: "3", title: "Problem Set 3", description: "Hashing and balanced BSTs", files: ["ps3.pdf", "ps3_solutions.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "CLRS Textbook", type: "PDF", url: "https://mitpress.mit.edu/books/introduction-algorithms-third-edition" },
+      { id: "2", title: "Course Materials", type: "Website", url: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/" },
+      { id: "3", title: "Python Code Examples", type: "GitHub", url: "https://github.com/gzc/CLRS" }
+    ]
+  },
+
+  // Operating Systems MIT
+  {
+    title: "Operating System Engineering",
+    courseCode: "6.S081",
+    university: "MIT",
+    instructor: "MIT Faculty",
+    description: "Design and implementation of operating systems, and their use as a foundation for systems programming.",
+    category: "Systems",
+    difficulty: "Advanced",
+    duration: "25 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://pdos.csail.mit.edu/6.828/2021/",
+    videoUrl: "https://www.youtube.com/embed/L6YqHxYHa7A",
+    downloadUrl: "https://pdos.csail.mit.edu/6.828/2021/labs/",
+    imageUrl: "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction and Examples", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/L6YqHxYHa7A" },
+      { id: "2", title: "C and gdb", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/P8Xg0OBY8a0" },
+      { id: "3", title: "OS Organization", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/o44d---Dk4o" },
+      { id: "4", title: "Page Tables", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/f1Hpjty3TT8" },
+      { id: "5", title: "GDB, calling conventions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/P8Xg0OBY8a0" },
+      { id: "6", title: "Isolation & system call entry/exit", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/T26UuauaxWA" }
+    ],
+    assignments: [
+      { id: "1", title: "Lab: Xv6 and Unix utilities", description: "Basic Unix utilities", files: ["lab1.zip", "lab1_solution.zip"] },
+      { id: "2", title: "Lab: System calls", description: "Adding system calls", files: ["lab2.zip", "lab2_solution.zip"] },
+      { id: "3", title: "Lab: Page tables", description: "Virtual memory implementation", files: ["lab3.zip", "lab3_solution.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "xv6 Book", type: "PDF", url: "https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf" },
+      { id: "2", title: "xv6 Source", type: "GitHub", url: "https://github.com/mit-pdos/xv6-riscv" },
+      { id: "3", title: "Lab Instructions", type: "Website", url: "https://pdos.csail.mit.edu/6.828/2021/labs/" }
+    ]
+  },
+
+  // Computer Networks Stanford
+  {
+    title: "Computer Network",
+    courseCode: "CS144",
+    university: "Stanford",
+    instructor: "Keith Winstein, Philip Levis",
+    description: "Principles and practice of computer networks, including the Internet protocol suite.",
+    category: "Systems",
+    difficulty: "Intermediate",
+    duration: "20 lectures",
+    rating: 47,
+    featured: false,
+    officialUrl: "https://cs144.github.io/",
+    videoUrl: "https://www.youtube.com/embed/r2WZX3U6zZk",
+    downloadUrl: "https://cs144.github.io/",
+    imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Internet and IP", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/r2WZX3U6zZk" },
+      { id: "2", title: "Transport", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/yzEzgH0X3J4" },
+      { id: "3", title: "Packet Switching", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/ZBpOhUjvO-4" },
+      { id: "4", title: "Routing", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/C7_tdBM_MSU" }
+    ],
+    assignments: [
+      { id: "1", title: "Webget", description: "HTTP client implementation", files: ["lab0.zip", "lab0_solution.zip"] },
+      { id: "2", title: "TCP", description: "TCP implementation", files: ["lab1-4.zip", "lab1-4_solution.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Materials", type: "Website", url: "https://cs144.github.io/" },
+      { id: "2", title: "Sponge Library", type: "GitHub", url: "https://github.com/CS144/sponge" }
+    ]
+  },
+
+  // Database Systems CMU 
+  {
+    title: "Database Systems", 
+    courseCode: "15-445",
+    university: "CMU",
+    instructor: "Andy Pavlo",
+    description: "Design and implementation of database management systems.",
+    category: "Systems",
+    difficulty: "Advanced",
+    duration: "28 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://15445.courses.cs.cmu.edu/",
+    videoUrl: "https://www.youtube.com/embed/oeYBdghaIjc",
+    downloadUrl: "https://15445.courses.cs.cmu.edu/fall2022/project1/",
+    imageUrl: "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Course Introduction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/oeYBdghaIjc" },
+      { id: "2", title: "Relational Model", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/uikbtpVZS2s" },
+      { id: "3", title: "Relational Algebra", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/2XJl4ArOOq8" },
+      { id: "4", title: "Storage Models", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/df-l2PxUidI" },
+      { id: "5", title: "Storage Models & Data Layout", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/MFm05dkAJcQ" }
+    ],
+    assignments: [
+      { id: "1", title: "Project 1: Buffer Pool", description: "Buffer pool manager implementation", files: ["project1.zip", "project1_solution.zip"] },
+      { id: "2", title: "Project 2: B+Trees", description: "B+Tree index implementation", files: ["project2.zip", "project2_solution.zip"] },
+      { id: "3", title: "Project 3: Query Execution", description: "Query execution engine", files: ["project3.zip", "project3_solution.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "BusTub DBMS", type: "GitHub", url: "https://github.com/cmu-db/bustub" },
+      { id: "2", title: "Course Notes", type: "Website", url: "https://15445.courses.cs.cmu.edu/" },
+      { id: "3", title: "Database Papers", type: "PDF", url: "https://15445.courses.cs.cmu.edu/fall2022/papers/" }
+    ]
+  },
+
+  // Computer Graphics GAMES101
+  {
+    title: "Computer Graphics",
+    courseCode: "GAMES101",
+    university: "USTC",
+    instructor: "Lingqi Yan",
+    description: "Introduction to the fundamentals of computer graphics.",
+    category: "Graphics",
+    difficulty: "Intermediate",
+    duration: "20 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html",
+    videoUrl: "https://www.youtube.com/embed/X1pNEz0A-rw",
+    downloadUrl: "https://games-cn.org/forums/topic/allhw/",
+    imageUrl: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Overview of Computer Graphics", duration: "85 minutes", videoUrl: "https://www.youtube.com/embed/X1pNEz0A-rw" },
+      { id: "2", title: "Review of Linear Algebra", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/bYQBlBhm-XY" },
+      { id: "3", title: "Transformation", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/vEH2n8mW7wc" },
+      { id: "4", title: "Transformation Cont.", duration: "85 minutes", videoUrl: "https://www.youtube.com/embed/FYrCIn_KFjc" },
+      { id: "5", title: "Rasterization 1", duration: "87 minutes", videoUrl: "https://www.youtube.com/embed/XYWlPrH65VM" },
+      { id: "6", title: "Rasterization 2", duration: "82 minutes", videoUrl: "https://www.youtube.com/embed/mK9R12QVfao" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Rotation and Projection", files: ["Assignment1.zip", "Assignment1_solution.zip"] },
+      { id: "2", title: "Assignment 2", description: "Triangles and Z-buffering", files: ["Assignment2.zip", "Assignment2_solution.zip"] },
+      { id: "3", title: "Assignment 3", description: "Pipeline and Shading", files: ["Assignment3.zip", "Assignment3_solution.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html" },
+      { id: "2", title: "Course Forum", type: "Forum", url: "https://games-cn.org/" },
+      { id: "3", title: "Assignment Files", type: "Download", url: "https://games-cn.org/forums/topic/allhw/" }
+    ]
+  },
+
+  // Artificial Intelligence UC Berkeley
+  {
+    title: "Introduction to Artificial Intelligence",
+    courseCode: "CS188",
+    university: "UC Berkeley",
+    instructor: "Pieter Abbeel, Dan Klein",
+    description: "Basic ideas and techniques underlying the design of intelligent computer systems.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "25 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://inst.eecs.berkeley.edu/~cs188/fa22/",
+    videoUrl: "https://www.youtube.com/embed/16Dir4QqCUg",
+    downloadUrl: "https://inst.eecs.berkeley.edu/~cs188/fa22/",
+    imageUrl: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/16Dir4QqCUg" },
+      { id: "2", title: "Uninformed Search", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/j1G1mWTOEeg" },
+      { id: "3", title: "Informed Search", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/Mlwrx7hbKPs" },
+      { id: "4", title: "CSPs", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/hJ9WOiueJes" },
+      { id: "5", title: "Game Trees", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/jaFRyzp7yWw" }
+    ],
+    assignments: [
+      { id: "1", title: "Project 1: Search", description: "Search algorithms for Pacman", files: ["search.zip", "search_solution.zip"] },
+      { id: "2", title: "Project 2: Multi-Agent Search", description: "Adversarial search", files: ["multiagent.zip", "multiagent_solution.zip"] },
+      { id: "3", title: "Project 3: Reinforcement Learning", description: "RL for Pacman", files: ["reinforcement.zip", "reinforcement_solution.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Russell & Norvig Textbook", type: "PDF", url: "http://aima.cs.berkeley.edu/" },
+      { id: "2", title: "Course Website", type: "Website", url: "https://inst.eecs.berkeley.edu/~cs188/fa22/" },
+      { id: "3", title: "Lecture Slides", type: "PDF", url: "https://inst.eecs.berkeley.edu/~cs188/fa22/lectures/" }
+    ]
+  },
+
+  // CS50 Harvard
+  {
+    title: "This is CS50x",
+    courseCode: "CS50",
+    university: "Harvard",
+    instructor: "David J. Malan",
+    description: "Introduction to computer science and the art of programming.",
+    category: "Programming",
+    difficulty: "Beginner",
+    duration: "11 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://cs50.harvard.edu/x/2023/",
+    videoUrl: "https://www.youtube.com/embed/YoXxevp1WRQ",
+    downloadUrl: "https://cs50.harvard.edu/x/2023/",
+    imageUrl: "https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Scratch", duration: "127 minutes", videoUrl: "https://www.youtube.com/embed/YoXxevp1WRQ" },
+      { id: "2", title: "C", duration: "128 minutes", videoUrl: "https://www.youtube.com/embed/F9bmrLBJoQY" },
+      { id: "3", title: "Arrays", duration: "123 minutes", videoUrl: "https://www.youtube.com/embed/tI_tIZFyKBw" },
+      { id: "4", title: "Algorithms", duration: "117 minutes", videoUrl: "https://www.youtube.com/embed/yb0PY3LX2x8" },
+      { id: "5", title: "Memory", duration: "119 minutes", videoUrl: "https://www.youtube.com/embed/AcWIE9qazLI" },
+      { id: "6", title: "Data Structures", duration: "149 minutes", videoUrl: "https://www.youtube.com/embed/X8h4dq9Hzq8" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "C programming basics", files: ["pset1.zip", "pset1_solutions.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Arrays and cryptography", files: ["pset2.zip", "pset2_solutions.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Algorithms and sorting", files: ["pset3.zip", "pset3_solutions.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "CS50 Manual", type: "PDF", url: "https://manual.cs50.io/" },
+      { id: "2", title: "CS50 IDE", type: "Tool", url: "https://ide.cs50.io/" },
+      { id: "3", title: "Course Notes", type: "Website", url: "https://cs50.harvard.edu/x/2023/notes/" }
+    ]
   }
 ];
