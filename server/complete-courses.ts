@@ -2911,5 +2911,257 @@ export const completeCourses = [
       { id: "2", title: "Standard ML", type: "Language", url: "https://www.smlnj.org/" },
       { id: "3", title: "Programming in Standard ML", type: "Book", url: "http://www.cs.cmu.edu/~rwh/isml/book.pdf" }
     ]
+  },
+
+  // MIT 6.031: Software Construction
+  {
+    title: "Software Construction",
+    courseCode: "MIT 6.031",
+    university: "MIT",
+    instructor: "Rob Miller, Max Goldman",
+    description: "Fundamentals of software construction including code clarity, testing, debugging, modular design, and version control.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "26 lectures",
+    rating: 47,
+    featured: true,
+    officialUrl: "https://web.mit.edu/6.031/www/",
+    videoUrl: "https://www.youtube.com/embed/yt7KBFkMU1c",
+    downloadUrl: "https://web.mit.edu/6.031/www/",
+    imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Static Checking", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/yt7KBFkMU1c" },
+      { id: "2", title: "Basic Java", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/eHj14hKPGWg" },
+      { id: "3", title: "Testing", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/f4J8ydlr3kM" },
+      { id: "4", title: "Code Review", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/XnqsEhMPVr8" },
+      { id: "5", title: "Version Control", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/EJT0rnKI9B8" },
+      { id: "6", title: "Specifications", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/pcdGZ8hkKEY" },
+      { id: "7", title: "Designing Specifications", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/H3fhNgK8W-o" },
+      { id: "8", title: "Mutability & Immutability", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/WFkUKBzLt10" },
+      { id: "9", title: "Avoiding Debugging", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/wGUNr3dqTW8" },
+      { id: "10", title: "Abstract Data Types", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/VvpNs4RJtKs" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 0", description: "Getting started", files: ["ps0.zip"] },
+      { id: "2", title: "Problem Set 1", description: "Testing and code review", files: ["ps1.zip"] },
+      { id: "3", title: "Problem Set 2", description: "Abstract data types", files: ["ps2.zip"] },
+      { id: "4", title: "Problem Set 3", description: "Specifications", files: ["ps3.zip"] },
+      { id: "5", title: "Project", description: "ABC music player", files: ["project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://web.mit.edu/6.031/www/" },
+      { id: "2", title: "Java Documentation", type: "Documentation", url: "https://docs.oracle.com/javase/" },
+      { id: "3", title: "Git Tutorial", type: "Tutorial", url: "https://git-scm.com/docs/gittutorial" }
+    ]
+  },
+
+  // MIT 6.006: Introduction to Algorithms (Complete)
+  {
+    title: "Introduction to Algorithms",
+    courseCode: "MIT 6.006",
+    university: "MIT",
+    instructor: "Erik Demaine, Jason Ku, Justin Solomon",
+    description: "Introduction to mathematical modeling of computational problems, covering data structures and algorithms.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "24 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+    videoUrl: "https://www.youtube.com/embed/ZA-tUyM_y7s",
+    downloadUrl: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/download/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Algorithmic Thinking, Peak Finding", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ZA-tUyM_y7s" },
+      { id: "2", title: "Models of Computation, Python Cost Model", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ZA-tUyM_y7s" },
+      { id: "3", title: "Insertion Sort, Merge Sort", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Kg4bqzAqRBM" },
+      { id: "4", title: "Heaps and Heap Sort", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/B7hVxCmfPtM" },
+      { id: "5", title: "Linear Sorting", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Nz1KZXbghj8" },
+      { id: "6", title: "Binary Trees, BST Sort", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/9Jry5-82I68" },
+      { id: "7", title: "AVL Trees, AVL Sort", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/FNeL18KsWPc" },
+      { id: "8", title: "Hashing with Chaining", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/0M_kIqhwbFo" },
+      { id: "9", title: "Table Doubling, Karp-Rabin", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/BRO7mVIFt08" },
+      { id: "10", title: "Open Addressing, Cryptographic Hashing", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/rvdJDijO2Ro" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Asymptotic complexity", files: ["ps1.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Sorting algorithms", files: ["ps2.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Hashing", files: ["ps3.zip"] },
+      { id: "4", title: "Problem Set 4", description: "Graph algorithms", files: ["ps4.zip"] },
+      { id: "5", title: "Problem Set 5", description: "Dynamic programming", files: ["ps5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Introduction to Algorithms", type: "Book", url: "https://mitpress.mit.edu/books/introduction-algorithms-third-edition" },
+      { id: "2", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/" },
+      { id: "3", title: "Python Tutor", type: "Tool", url: "http://pythontutor.com/" }
+    ]
+  },
+
+  // Stanford CS106A: Programming Methodology
+  {
+    title: "Programming Methodology",
+    courseCode: "Stanford CS106A",
+    university: "Stanford",
+    instructor: "Mehran Sahami",
+    description: "Introduction to programming and computer science using Java, covering problem solving and software engineering principles.",
+    category: "Programming", 
+    difficulty: "Beginner",
+    duration: "28 lectures",
+    rating: 47,
+    featured: true,
+    officialUrl: "https://web.stanford.edu/class/cs106a/",
+    videoUrl: "https://www.youtube.com/embed/KkMDCCdjyW8",
+    downloadUrl: "https://web.stanford.edu/class/cs106a/",
+    imageUrl: "https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Welcome to CS106A!", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/KkMDCCdjyW8" },
+      { id: "2", title: "Programming and Karel", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/cKGlOhcwvPo" },
+      { id: "3", title: "Karel and Java", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/DjZPKIpmOWo" },
+      { id: "4", title: "Computing and Computers", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/E3kUJFgXF0k" },
+      { id: "5", title: "The Run Method and Variables", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/SsKo2I35WRk" },
+      { id: "6", title: "Classes and Objects", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/nST6Lc8cLeo" },
+      { id: "7", title: "Methods", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/H4Xq8PQ5z1E" },
+      { id: "8", title: "Control Flow and Parameters", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/u_y_RebDpHs" },
+      { id: "9", title: "Graphics", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/xUNTSAdKCQo" },
+      { id: "10", title: "Event-Driven Programming", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/fNYJwOBzF8Y" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Karel the Robot", files: ["assignment1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Simple Java programs", files: ["assignment2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Breakout game", files: ["assignment3.zip"] },
+      { id: "4", title: "Assignment 4", description: "Hangman", files: ["assignment4.zip"] },
+      { id: "5", title: "Assignment 5", description: "Yahtzee", files: ["assignment5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://web.stanford.edu/class/cs106a/" },
+      { id: "2", title: "Java Documentation", type: "Documentation", url: "https://docs.oracle.com/javase/" },
+      { id: "3", title: "Stanford ACM Library", type: "Library", url: "https://cs.stanford.edu/people/eroberts/jtf/" }
+    ]
+  },
+
+  // MIT 6.042J: Mathematics for Computer Science (Complete)
+  {
+    title: "Mathematics for Computer Science", 
+    courseCode: "MIT 6.042J",
+    university: "MIT",
+    instructor: "Tom Leighton, Marten van Dijk",
+    description: "Mathematical foundations of computer science including discrete structures, probability, and graph theory.",
+    category: "Mathematics",
+    difficulty: "Intermediate",
+    duration: "25 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+    videoUrl: "https://www.youtube.com/embed/L3LMbpZIKhQ",
+    downloadUrl: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/download/",
+    imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction and Proofs", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/L3LMbpZIKhQ" },
+      { id: "2", title: "Induction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/z8HKWUWS-lA" },
+      { id: "3", title: "Strong Induction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/NuY7szYSXSw" },
+      { id: "4", title: "Number Theory I", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/NuY7szYSXSw" },
+      { id: "5", title: "Number Theory II", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/fq6SXByItUI" },
+      { id: "6", title: "Graph Theory and Coloring", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/h9wxtqoa1jY" },
+      { id: "7", title: "Matching Problems", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/S23W6eTcqdY" },
+      { id: "8", title: "Graph Theory II: Minimum Spanning Trees", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/tKwnms5iRBU" },
+      { id: "9", title: "Communication Networks", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/56M_1t7T98k" },
+      { id: "10", title: "Graph Theory III", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/AfYqN3fGapc" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Proofs and logic", files: ["ps1.pdf"] },
+      { id: "2", title: "Problem Set 2", description: "Induction", files: ["ps2.pdf"] },
+      { id: "3", title: "Problem Set 3", description: "Number theory", files: ["ps3.pdf"] },
+      { id: "4", title: "Problem Set 4", description: "Graph theory", files: ["ps4.pdf"] },
+      { id: "5", title: "Problem Set 5", description: "Probability", files: ["ps5.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Mathematics for Computer Science", type: "Book", url: "https://courses.csail.mit.edu/6.042/spring17/mcs.pdf" },
+      { id: "2", title: "Course Website", type: "Website", url: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/" },
+      { id: "3", title: "Problem Sets", type: "PDF", url: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/pages/assignments/" }
+    ]
+  },
+
+  // Stanford CS107: Computer Organization & Systems
+  {
+    title: "Computer Organization & Systems",
+    courseCode: "Stanford CS107",
+    university: "Stanford",
+    instructor: "Julie Zelenski",
+    description: "Introduction to computer systems from a software perspective: machine organization, memory hierarchy, assembly language, and systems programming.",
+    category: "Systems",
+    difficulty: "Intermediate", 
+    duration: "26 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://web.stanford.edu/class/cs107/",
+    videoUrl: "https://www.youtube.com/embed/Ps8jOj7diA0",
+    downloadUrl: "https://web.stanford.edu/class/cs107/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Bits and Bytes", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Ps8jOj7diA0" },
+      { id: "2", title: "Chars and C-Strings", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/DrVD8OSXjps" },
+      { id: "3", title: "Pointers and Arrays", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/zBHCKyFN9Tg" },
+      { id: "4", title: "Stack and Heap", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/CtPdGH9dc8E" },
+      { id: "5", title: "Generic Pointers", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/y4fqtYZqrps" },
+      { id: "6", title: "Assembly", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/3DM8GoVlH-Q" },
+      { id: "7", title: "x86-64 Programming", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/vjYF_fAZI5E" },
+      { id: "8", title: "Memory and Caches", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/S-HwrWx59y8" },
+      { id: "9", title: "Linking", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/VfSyRGNHNBk" },
+      { id: "10", title: "Processes", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/f1Hpjty3TT8" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "C programming warmup", files: ["assign1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Implementating functions", files: ["assign2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Vector and hashmap", files: ["assign3.zip"] },
+      { id: "4", title: "Assignment 4", description: "Heap allocator", files: ["assign4.zip"] },
+      { id: "5", title: "Assignment 5", description: "Shell", files: ["assign5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://web.stanford.edu/class/cs107/" },
+      { id: "2", title: "C Programming Language", type: "Book", url: "https://en.wikipedia.org/wiki/The_C_Programming_Language" },
+      { id: "3", title: "x86-64 Assembly Guide", type: "Guide", url: "https://cs.brown.edu/courses/cs033/docs/guides/x64_cheatsheet.pdf" }
+    ]
+  },
+
+  // MIT 6.004: Computation Structures  
+  {
+    title: "Computation Structures",
+    courseCode: "MIT 6.004",
+    university: "MIT", 
+    instructor: "Chris Terman",
+    description: "Introduction to computer architecture covering digital logic, instruction set architectures, assembly language, and basic processor design.",
+    category: "Systems",
+    difficulty: "Intermediate",
+    duration: "24 lectures", 
+    rating: 46,
+    featured: false,
+    officialUrl: "https://6004.mit.edu/",
+    videoUrl: "https://www.youtube.com/embed/9DWlqtsNGV0",
+    downloadUrl: "https://6004.mit.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Basics of Information", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/9DWlqtsNGV0" },
+      { id: "2", title: "The Digital Abstraction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/JmkGhBhTMnU" },
+      { id: "3", title: "CMOS Technology", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/wkgaWzPpWXU" },
+      { id: "4", title: "Combinational Logic", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/0W6pF4N2je0" },
+      { id: "5", title: "Sequential Logic", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/7Dp-As2wNvA" },
+      { id: "6", title: "Finite State Machines", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/S4O5BUsMSoI" },
+      { id: "7", title: "Performance Measures", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/f0iwdj8eKPA" },
+      { id: "8", title: "Design Tradeoffs", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/t4uw9vE3gfc" },
+      { id: "9", title: "Instruction Set Architectures", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/HxgomrZUgJ8" },
+      { id: "10", title: "Assembly Language", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/iN0LvSN4tG0" }
+    ],
+    assignments: [
+      { id: "1", title: "Lab 1", description: "Combinational logic", files: ["lab1.zip"] },
+      { id: "2", title: "Lab 2", description: "Sequential logic", files: ["lab2.zip"] },
+      { id: "3", title: "Lab 3", description: "FSMs and datapaths", files: ["lab3.zip"] },
+      { id: "4", title: "Lab 4", description: "Assembly programming", files: ["lab4.zip"] },
+      { id: "5", title: "Lab 5", description: "Simple processor", files: ["lab5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://6004.mit.edu/" },
+      { id: "2", title: "Computation Structures Textbook", type: "Book", url: "https://6004.mit.edu/web/spring21/resources/textbook" },
+      { id: "3", title: "BSim Simulator", type: "Tool", url: "https://6004.mit.edu/web/spring21/resources/bsim" }
+    ]
   }
 ];
