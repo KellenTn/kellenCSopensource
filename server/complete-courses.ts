@@ -523,5 +523,320 @@ export const completeCourses = [
       { id: "2", title: "CS50 IDE", type: "Tool", url: "https://ide.cs50.io/" },
       { id: "3", title: "Course Notes", type: "Website", url: "https://cs50.harvard.edu/x/2023/notes/" }
     ]
+  },
+
+  // AI/ML Courses - Core Machine Learning
+  {
+    title: "Machine Learning",
+    courseCode: "CS229",
+    university: "Stanford",
+    instructor: "Andrew Ng",
+    description: "Broad introduction to machine learning and statistical pattern recognition.",
+    category: "AI/ML",
+    difficulty: "Advanced",
+    duration: "20 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://cs229.stanford.edu/",
+    videoUrl: "https://www.youtube.com/embed/jGwO_UgTS7I",
+    downloadUrl: "https://cs229.stanford.edu/materials.html",
+    imageUrl: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "78 minutes", videoUrl: "https://www.youtube.com/embed/jGwO_UgTS7I" },
+      { id: "2", title: "Linear Regression", duration: "78 minutes", videoUrl: "https://www.youtube.com/embed/4b4MUYve_U8" },
+      { id: "3", title: "Locally Weighted Regression", duration: "78 minutes", videoUrl: "https://www.youtube.com/embed/het9HFqo1TQ" },
+      { id: "4", title: "Logistic Regression", duration: "78 minutes", videoUrl: "https://www.youtube.com/embed/-la3q9d7AKQ" },
+      { id: "5", title: "Perceptron & Generalized Linear Model", duration: "78 minutes", videoUrl: "https://www.youtube.com/embed/iZTeva0WSTQ" },
+      { id: "6", title: "Naive Bayes", duration: "78 minutes", videoUrl: "https://www.youtube.com/embed/DNvwfNEiKvw" },
+      { id: "7", title: "Support Vector Machines", duration: "78 minutes", videoUrl: "https://www.youtube.com/embed/lDwow4aOrtg" },
+      { id: "8", title: "Data Splits, Models & Cross-Validation", duration: "78 minutes", videoUrl: "https://www.youtube.com/embed/rjbkWSTjHzM" },
+      { id: "9", title: "Decision Trees and Ensemble Methods", duration: "78 minutes", videoUrl: "https://www.youtube.com/embed/wr9gUr-eWdA" },
+      { id: "10", title: "Neural Networks", duration: "78 minutes", videoUrl: "https://www.youtube.com/embed/MfIjxPh6Pys" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Supervised Learning", files: ["ps1.pdf", "ps1.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Supervised Learning II", files: ["ps2.pdf", "ps2.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Deep Learning & Unsupervised Learning", files: ["ps3.pdf", "ps3.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Notes", type: "PDF", url: "https://cs229.stanford.edu/notes/" },
+      { id: "2", title: "Cheat Sheets", type: "PDF", url: "https://stanford.edu/~shervine/teaching/cs-229/" },
+      { id: "3", title: "Final Projects", type: "Website", url: "https://cs229.stanford.edu/projects.html" }
+    ]
+  },
+
+  {
+    title: "Neural Networks: Zero to Hero",
+    courseCode: "NNZtoH",
+    university: "Andrej Karpathy",
+    instructor: "Andrej Karpathy",
+    description: "A course on neural networks, from scratch, in code.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "8 lectures",
+    rating: 50,
+    featured: true,
+    officialUrl: "https://karpathy.ai/zero-to-hero.html",
+    videoUrl: "https://www.youtube.com/embed/VMj-3S1tku0",
+    downloadUrl: "https://github.com/karpathy/nn-zero-to-hero",
+    imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Micrograd", duration: "101 minutes", videoUrl: "https://www.youtube.com/embed/VMj-3S1tku0" },
+      { id: "2", title: "MakeMore Part 1", duration: "116 minutes", videoUrl: "https://www.youtube.com/embed/PaCmpygFfXo" },
+      { id: "3", title: "MakeMore Part 2", duration: "119 minutes", videoUrl: "https://www.youtube.com/embed/TCH_1BHY58I" },
+      { id: "4", title: "MakeMore Part 3", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/P6sfmUTpUmc" },
+      { id: "5", title: "MakeMore Part 4", duration: "88 minutes", videoUrl: "https://www.youtube.com/embed/q8SA3rM6ckI" },
+      { id: "6", title: "MakeMore Part 5", duration: "86 minutes", videoUrl: "https://www.youtube.com/embed/t3YJ5hKiMQ0" },
+      { id: "7", title: "GPT from Scratch", duration: "124 minutes", videoUrl: "https://www.youtube.com/embed/kCc8FmEb1nY" },
+      { id: "8", title: "GPT Tokenizer", duration: "102 minutes", videoUrl: "https://www.youtube.com/embed/zduSFxRajkE" }
+    ],
+    assignments: [
+      { id: "1", title: "Micrograd Exercise", description: "Build your own autograd engine", files: ["micrograd.zip"] },
+      { id: "2", title: "MakeMore Exercises", description: "Character-level language modeling", files: ["makemore.zip"] },
+      { id: "3", title: "GPT Exercise", description: "Build GPT from scratch", files: ["nanoGPT.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "GitHub Repository", type: "Code", url: "https://github.com/karpathy/nn-zero-to-hero" },
+      { id: "2", title: "MicroGrad", type: "Code", url: "https://github.com/karpathy/micrograd" },
+      { id: "3", title: "NanoGPT", type: "Code", url: "https://github.com/karpathy/nanoGPT" }
+    ]
+  },
+
+  {
+    title: "CS188: Introduction to Artificial Intelligence",
+    courseCode: "CS188",
+    university: "UC Berkeley",
+    instructor: "Dan Klein, Pieter Abbeel",
+    description: "Introduction to artificial intelligence covering search, game playing, Markov decision processes, reinforcement learning, Bayesian networks, and machine learning.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "25 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://inst.eecs.berkeley.edu/~cs188/",
+    videoUrl: "https://www.youtube.com/embed/16Dir4QqCUg",
+    downloadUrl: "https://inst.eecs.berkeley.edu/~cs188/",
+    imageUrl: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/16Dir4QqCUg" },
+      { id: "2", title: "Uninformed Search", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/dWBkOgEWSi8" },
+      { id: "3", title: "Informed Search", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/9go90tZZZkw" },
+      { id: "4", title: "CSP I", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/hJ9WOiueJes" },
+      { id: "5", title: "CSP II", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/WmQfHO7llkI" },
+      { id: "6", title: "Game Trees", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/8Ddep_7FBJ4" },
+      { id: "7", title: "Expectimax", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/jaFRyzp7yWw" },
+      { id: "8", title: "Markov Decision Processes", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Oxqyu6zGxGE" },
+      { id: "9", title: "Reinforcement Learning", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/w33Lplx49_A" },
+      { id: "10", title: "Probability", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/VcEeqP81tfs" }
+    ],
+    assignments: [
+      { id: "1", title: "Search", description: "Implement search algorithms", files: ["search.zip"] },
+      { id: "2", title: "Multi-Agent Search", description: "Adversarial search algorithms", files: ["multiagent.zip"] },
+      { id: "3", title: "Reinforcement Learning", description: "Q-learning and value iteration", files: ["reinforcement.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://inst.eecs.berkeley.edu/~cs188/" },
+      { id: "2", title: "Lecture Slides", type: "PDF", url: "https://inst.eecs.berkeley.edu/~cs188/fa23/assets/" },
+      { id: "3", title: "Projects", type: "Code", url: "https://inst.eecs.berkeley.edu/~cs188/fa23/projects/" }
+    ]
+  },
+
+  {
+    title: "CS231n: Convolutional Neural Networks for Visual Recognition",
+    courseCode: "CS231n",
+    university: "Stanford",
+    instructor: "Fei-Fei Li, Justin Johnson, Serena Yeung",
+    description: "Deep learning for computer vision. Image classification, object detection, segmentation, and generative models.",
+    category: "AI/ML",
+    difficulty: "Advanced",
+    duration: "16 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "http://cs231n.stanford.edu/",
+    videoUrl: "https://www.youtube.com/embed/OoUX-nOEjG0",
+    downloadUrl: "http://cs231n.stanford.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction to CNN for Visual Recognition", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/OoUX-nOEjG0" },
+      { id: "2", title: "Image Classification", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/8jXIAWg_yHU" },
+      { id: "3", title: "Loss Functions and Optimization", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/h7iBpEHGVNc" },
+      { id: "4", title: "Backpropagation and Neural Networks", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/d14TUNcbn1k" },
+      { id: "5", title: "Convolutional Neural Networks", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/bNb2fEVKeEo" },
+      { id: "6", title: "Training Neural Networks I", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/wEoyxE0GP2M" },
+      { id: "7", title: "Training Neural Networks II", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/74ArDXs-lfs" },
+      { id: "8", title: "Deep Learning Software", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/6SlgtELqOWc" },
+      { id: "9", title: "CNN Architectures", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/DAOcjicFr1Y" },
+      { id: "10", title: "Recurrent Neural Networks", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/6niqTuYFZLQ" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Image Classification, kNN, SVM, Softmax, Neural Network", files: ["assignment1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Fully-Connected Nets, Batch Normalization, Dropout, ConvNets", files: ["assignment2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Image Captioning with RNNs, Network Visualization, Style Transfer", files: ["assignment3.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Notes", type: "Website", url: "http://cs231n.github.io/" },
+      { id: "2", title: "Lecture Slides", type: "PDF", url: "http://cs231n.stanford.edu/slides/" },
+      { id: "3", title: "Assignments", type: "Code", url: "http://cs231n.stanford.edu/assignments.html" }
+    ]
+  },
+
+  {
+    title: "CS224n: Natural Language Processing with Deep Learning",
+    courseCode: "CS224n",
+    university: "Stanford",
+    instructor: "Christopher Manning",
+    description: "Natural language processing with deep learning methods including word vectors, neural machine translation, and question answering.",
+    category: "AI/ML", 
+    difficulty: "Advanced",
+    duration: "18 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "http://web.stanford.edu/class/cs224n/",
+    videoUrl: "https://www.youtube.com/embed/8rXD5-xhemo",
+    downloadUrl: "http://web.stanford.edu/class/cs224n/",
+    imageUrl: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction and Word Vectors", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/8rXD5-xhemo" },
+      { id: "2", title: "Word Vectors 2 and Word Senses", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/kEMJRjEdNzM" },
+      { id: "3", title: "Neural Networks", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/8CWyBNX6eDo" },
+      { id: "4", title: "Backpropagation", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/yLYHDSv-288" },
+      { id: "5", title: "Linguistic Structure: Dependency Parsing", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/nC9_RfjYwqA" },
+      { id: "6", title: "Language Models and RNNs", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/iWea12EAu6U" },
+      { id: "7", title: "Vanishing Gradients, Fancy RNNs", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/QEw0qEa0E50" },
+      { id: "8", title: "Translation, Seq2Seq, Attention", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/XXtpJxZBa2c" },
+      { id: "9", title: "Practical Tips for Projects", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/fyqm8fRDgl0" },
+      { id: "10", title: "Question Answering", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/yIdF-17HwSk" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Exploring Word Vectors", files: ["a1.zip"] },
+      { id: "2", title: "Assignment 2", description: "word2vec", files: ["a2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Dependency Parsing", files: ["a3.zip"] },
+      { id: "4", title: "Assignment 4", description: "Neural Machine Translation", files: ["a4.zip"] },
+      { id: "5", title: "Assignment 5", description: "Self-Attention, Transformers, and Pretraining", files: ["a5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "http://web.stanford.edu/class/cs224n/" },
+      { id: "2", title: "Lecture Notes", type: "PDF", url: "http://web.stanford.edu/class/cs224n/readings/" },
+      { id: "3", title: "Final Projects", type: "Website", url: "http://web.stanford.edu/class/cs224n/project.html" }
+    ]
+  },
+
+  {
+    title: "Deep Learning",
+    courseCode: "DL Specialization",
+    university: "Coursera",
+    instructor: "Andrew Ng",
+    description: "Complete deep learning specialization covering neural networks, CNNs, RNNs, and practical deep learning.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "25 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://www.coursera.org/specializations/deep-learning",
+    videoUrl: "https://www.youtube.com/embed/CS4cs9xVecg",
+    downloadUrl: "https://www.coursera.org/specializations/deep-learning",
+    imageUrl: "https://images.unsplash.com/photo-1555949963-f7fe82b87399?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "What is a Neural Network?", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/CS4cs9xVecg" },
+      { id: "2", title: "Supervised Learning with Neural Networks", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/BYGpKPY9pO0" },
+      { id: "3", title: "Why is Deep Learning taking off?", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/n1ViNeWhC24" },
+      { id: "4", title: "Binary Classification", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/eqEc66RFY0I" },
+      { id: "5", title: "Logistic Regression", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/hjrYrynGWGA" },
+      { id: "6", title: "Gradient Descent", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/uJryes5Vk1o" },
+      { id: "7", title: "Neural Network Basics", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/aircAruvnKk" },
+      { id: "8", title: "Shallow Neural Networks", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/rMOdrD61IoU" },
+      { id: "9", title: "Deep Neural Networks", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/H3g26EVADgY" },
+      { id: "10", title: "Convolutional Neural Networks", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/ArPaAX_PhIs" }
+    ],
+    assignments: [
+      { id: "1", title: "Neural Networks Basics", description: "Implement basic neural network from scratch", files: ["week1.zip"] },
+      { id: "2", title: "Shallow Neural Networks", description: "Build and train shallow neural networks", files: ["week2.zip"] },
+      { id: "3", title: "Deep Neural Networks", description: "Implement deep neural networks", files: ["week3.zip"] },
+      { id: "4", title: "CNN Applications", description: "Convolutional neural network projects", files: ["week4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Materials", type: "Website", url: "https://www.coursera.org/specializations/deep-learning" },
+      { id: "2", title: "Andrew Ng Notes", type: "PDF", url: "https://www.deeplearning.ai/" },
+      { id: "3", title: "Programming Assignments", type: "Code", url: "https://github.com/Kulbear/deep-learning-coursera" }
+    ]
+  },
+
+  // Graphics Courses
+  {
+    title: "GAMES101: Introduction to Computer Graphics",
+    courseCode: "GAMES101",
+    university: "UCSB",
+    instructor: "Lingqi Yan",
+    description: "Comprehensive introduction to computer graphics covering rendering, geometry, and animation.",
+    category: "Graphics",
+    difficulty: "Intermediate",
+    duration: "20 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html",
+    videoUrl: "https://www.youtube.com/embed/poakHMHIHzQ",
+    downloadUrl: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html",
+    imageUrl: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Overview of Computer Graphics", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/poakHMHIHzQ" },
+      { id: "2", title: "Review of Linear Algebra", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/kYB8IZa5AuE" },
+      { id: "3", title: "Transformation", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/Nqjn_1BLg2w" },
+      { id: "4", title: "Transformation Cont.", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/3OH_ixYcSBg" },
+      { id: "5", title: "Rasterization 1", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/CrtZ8MlVDgI" },
+      { id: "6", title: "Rasterization 2", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/wBOeLh1Pmt8" },
+      { id: "7", title: "Shading 1", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/X_lBCZJ2AUE" },
+      { id: "8", title: "Shading 2", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/fGUlFZ6SQrI" },
+      { id: "9", title: "Shading 3", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/MSpHkMfRz_0" },
+      { id: "10", title: "Geometry 1", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/EqKSEfhPQnM" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 0", description: "Getting started with computer graphics", files: ["hw0.zip"] },
+      { id: "2", title: "Assignment 1", description: "Rotation and projection", files: ["hw1.zip"] },
+      { id: "3", title: "Assignment 2", description: "Rasterization", files: ["hw2.zip"] },
+      { id: "4", title: "Assignment 3", description: "Pipeline and shading", files: ["hw3.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html" },
+      { id: "2", title: "Lecture Slides", type: "PDF", url: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html" },
+      { id: "3", title: "Assignments", type: "Code", url: "https://github.com/HazelnutCZ/GAMES101" }
+    ]
+  },
+
+  // Large Language Models 
+  {
+    title: "Large Language Model Systems",
+    courseCode: "11-868",
+    university: "CMU",
+    instructor: "CMU Faculty",
+    description: "Systems aspects of large language models including training, inference, and deployment.",
+    category: "AI/ML",
+    difficulty: "Advanced",
+    duration: "14 lectures", 
+    rating: 48,
+    featured: true,
+    officialUrl: "https://llmsystem.github.io/",
+    videoUrl: "https://www.youtube.com/embed/zMZckZh8c4w",
+    downloadUrl: "https://llmsystem.github.io/",
+    imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction to LLM Systems", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/zMZckZh8c4w" },
+      { id: "2", title: "Transformer Architecture", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/EQg_9SdUJ6M" },
+      { id: "3", title: "Training Infrastructure", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/1z_HbKF2xkI" },
+      { id: "4", title: "Distributed Training", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/nGHJOqjsGR8" },
+      { id: "5", title: "Model Optimization", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/VgKGmcQ7fJ0" },
+      { id: "6", title: "Inference Systems", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/C8kmp7M4cMw" },
+      { id: "7", title: "Serving at Scale", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/hNYCMlBgQOM" },
+      { id: "8", title: "Memory Management", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/YUUKdDfZOyM" }
+    ],
+    assignments: [
+      { id: "1", title: "Project 1", description: "LLM Training Pipeline", files: ["project1.zip"] },
+      { id: "2", title: "Project 2", description: "Inference Optimization", files: ["project2.zip"] },
+      { id: "3", title: "Project 3", description: "Distributed Systems", files: ["project3.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://llmsystem.github.io/" },
+      { id: "2", title: "Lecture Notes", type: "PDF", url: "https://llmsystem.github.io/lectures.html" },
+      { id: "3", title: "Projects", type: "Code", url: "https://llmsystem.github.io/projects.html" }
+    ]
   }
 ];
