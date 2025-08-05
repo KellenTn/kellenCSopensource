@@ -838,5 +838,295 @@ export const completeCourses = [
       { id: "2", title: "Lecture Notes", type: "PDF", url: "https://llmsystem.github.io/lectures.html" },
       { id: "3", title: "Projects", type: "Code", url: "https://llmsystem.github.io/projects.html" }
     ]
+  },
+
+  // Missing Semester
+  {
+    title: "The Missing Semester of Your CS Education",
+    courseCode: "MIT-Missing-Semester",
+    university: "MIT",
+    instructor: "Anish Athalye, Jon Gjengset, Jose Javier",
+    description: "Tools and techniques for computer science that most courses don't teach: shell, vim, git, debugging, profiling, etc.",
+    category: "Programming",
+    difficulty: "Beginner",
+    duration: "11 lectures",
+    rating: 50,
+    featured: true,
+    officialUrl: "https://missing.csail.mit.edu/",
+    videoUrl: "https://www.youtube.com/embed/Z56Jmr9Z34Q",
+    downloadUrl: "https://missing.csail.mit.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1629904853716-f0bc54eea481?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Course Overview + The Shell", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Z56Jmr9Z34Q" },
+      { id: "2", title: "Shell Tools and Scripting", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/kgII-YWo3Zw" },
+      { id: "3", title: "Editors (Vim)", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/a6Q8Na575qc" },
+      { id: "4", title: "Data Wrangling", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/sz_dsktIjt4" },
+      { id: "5", title: "Command-line Environment", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/e8BO_dYxk5c" },
+      { id: "6", title: "Version Control (Git)", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/2sjqTHE0zok" },
+      { id: "7", title: "Debugging and Profiling", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/l812pUnKxME" },
+      { id: "8", title: "Metaprogramming", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/_Ms1Z4xfqv4" },
+      { id: "9", title: "Security and Cryptography", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/tjwobAmnKTo" },
+      { id: "10", title: "Potpourri", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/JZjXnb6d2tc" },
+      { id: "11", title: "Q&A", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Wz50FvGG6xU" }
+    ],
+    assignments: [
+      { id: "1", title: "Shell Exercises", description: "Practice with shell commands and scripting", files: ["shell_exercises.md"] },
+      { id: "2", title: "Vim Configuration", description: "Configure your vim editor", files: ["vimrc_template"] },
+      { id: "3", title: "Git Exercises", description: "Version control practice", files: ["git_exercises.md"] },
+      { id: "4", title: "Debugging Lab", description: "Debug programs using various tools", files: ["debug_lab.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://missing.csail.mit.edu/" },
+      { id: "2", title: "Lecture Notes", type: "Website", url: "https://missing.csail.mit.edu/2020/" },
+      { id: "3", title: "Exercises", type: "Website", url: "https://missing.csail.mit.edu/2020/" }
+    ]
+  },
+
+  // Harvard CS50
+  {
+    title: "This is CS50x",
+    courseCode: "Harvard CS50",
+    university: "Harvard",
+    instructor: "David J. Malan",
+    description: "Introduction to computer science and programming with C, Python, SQL, JavaScript, CSS, HTML.",
+    category: "Programming",
+    difficulty: "Beginner",
+    duration: "11 weeks",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://cs50.harvard.edu/x/",
+    videoUrl: "https://www.youtube.com/embed/YoXxevp1WRQ",
+    downloadUrl: "https://cs50.harvard.edu/x/",
+    imageUrl: "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Scratch", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/YoXxevp1WRQ" },
+      { id: "2", title: "C", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/e9Eds2Rc_x8" },
+      { id: "3", title: "Arrays", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/mISkNAfWl8k" },
+      { id: "4", title: "Algorithms", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/yb0PY3LX2x8" },
+      { id: "5", title: "Memory", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/NKTfNv2T0FE" },
+      { id: "6", title: "Data Structures", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/4IrUAqYKjIA" },
+      { id: "7", title: "Python", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/5Jppcxc1Qzc" },
+      { id: "8", title: "SQL", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/Wb0DM9I8RDo" },
+      { id: "9", title: "HTML, CSS, JavaScript", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/2VauFS071pg" },
+      { id: "10", title: "Flask", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/zdgYw-3tzfI" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "C programming basics", files: ["pset1.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Arrays and algorithms", files: ["pset2.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Memory management", files: ["pset3.zip"] },
+      { id: "4", title: "Problem Set 4", description: "Data structures", files: ["pset4.zip"] },
+      { id: "5", title: "Final Project", description: "Capstone project", files: ["final_project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "CS50 IDE", type: "Tool", url: "https://ide.cs50.io/" },
+      { id: "2", title: "CS50 Library", type: "Code", url: "https://cs50.readthedocs.io/" },
+      { id: "3", title: "Problem Sets", type: "Website", url: "https://cs50.harvard.edu/x/psets/" }
+    ]
+  },
+
+  // MIT Linear Algebra
+  {
+    title: "Linear Algebra",
+    courseCode: "MIT18.06",
+    university: "MIT",
+    instructor: "Gilbert Strang",
+    description: "Basic subject on matrix theory and linear algebra with applications to economics, statistics, and engineering.",
+    category: "Mathematics",
+    difficulty: "Intermediate",
+    duration: "35 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    videoUrl: "https://www.youtube.com/embed/ZK3O402wf1c",
+    downloadUrl: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/download/",
+    imageUrl: "https://images.unsplash.com/photo-1509228468518-180dd4864904?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "The Geometry of Linear Equations", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ZK3O402wf1c" },
+      { id: "2", title: "Elimination with Matrices", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/QVKj3LADCnA" },
+      { id: "3", title: "Multiplication and Inverse Matrices", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/FX4C-JpTFgY" },
+      { id: "4", title: "Factorization into A = LU", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/MsIvs_6vC38" },
+      { id: "5", title: "Transposes, Permutations, Spaces R^n", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/JibVXBElKL0" },
+      { id: "6", title: "Column Space and Nullspace", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/8o5Cmfpeo6g" },
+      { id: "7", title: "Solving Ax = 0: Pivot Variables, Special Solutions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/VqP2tREMvt0" },
+      { id: "8", title: "Solving Ax = b: Row Reduced Form R", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/9Q1q7s1jTzU" },
+      { id: "9", title: "Independence, Basis, and Dimension", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/yjBerM5jWsc" },
+      { id: "10", title: "The Four Fundamental Subspaces", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/nHlE7EgJFds" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Systems of linear equations", files: ["ps1.pdf", "ps1_sol.pdf"] },
+      { id: "2", title: "Problem Set 2", description: "Matrix operations", files: ["ps2.pdf", "ps2_sol.pdf"] },
+      { id: "3", title: "Problem Set 3", description: "Vector spaces", files: ["ps3.pdf", "ps3_sol.pdf"] },
+      { id: "4", title: "Exam 1", description: "Midterm examination", files: ["exam1.pdf", "exam1_sol.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Introduction to Linear Algebra", type: "Book", url: "https://math.mit.edu/~gs/linearalgebra/" },
+      { id: "2", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/" },
+      { id: "3", title: "MATLAB", type: "Software", url: "https://www.mathworks.com/products/matlab.html" }
+    ]
+  },
+
+  // Stanford CS229 Machine Learning
+  {
+    title: "Machine Learning",
+    courseCode: "Stanford CS229",
+    university: "Stanford",
+    instructor: "Andrew Ng",
+    description: "Broad introduction to machine learning and statistical pattern recognition.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "20 lectures",
+    rating: 50,
+    featured: true,
+    officialUrl: "http://cs229.stanford.edu/",
+    videoUrl: "https://www.youtube.com/embed/jGwO_UgTS7I",
+    downloadUrl: "http://cs229.stanford.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/jGwO_UgTS7I" },
+      { id: "2", title: "Linear Regression", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/4b4MUYve_U8" },
+      { id: "3", title: "Logistic Regression", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/-la3q9d7AKQ" },
+      { id: "4", title: "Regularization and Model Selection", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/rjbkWSTjHzM" },
+      { id: "5", title: "Support Vector Machines", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/lDwow4aOrtg" },
+      { id: "6", title: "Unsupervised Learning", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/Ev8YbxPu_bQ" },
+      { id: "7", title: "K-means", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/hDmNF9JG3lo" },
+      { id: "8", title: "EM Algorithm", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/tw6cmL5STuY" },
+      { id: "9", title: "Neural Networks", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/MfIjxPh6Pys" },
+      { id: "10", title: "Deep Learning", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/6g4O5UOH304" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Supervised learning", files: ["ps1.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Unsupervised learning", files: ["ps2.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Neural networks", files: ["ps3.zip"] },
+      { id: "4", title: "Final Project", description: "Machine learning project", files: ["final_project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Notes", type: "PDF", url: "http://cs229.stanford.edu/notes/" },
+      { id: "2", title: "Problem Sets", type: "PDF", url: "http://cs229.stanford.edu/problem-sets/" },
+      { id: "3", title: "Python Libraries", type: "Code", url: "https://scikit-learn.org/" }
+    ]
+  },
+
+  // CMU 15-213 Computer Systems
+  {
+    title: "Computer Systems: A Programmer's Perspective",
+    courseCode: "CMU 15-213",
+    university: "CMU",
+    instructor: "Randal E. Bryant, David R. O'Hallaron",
+    description: "Introduces students to computer systems from the perspective of a programmer.",
+    category: "Systems",
+    difficulty: "Intermediate",
+    duration: "26 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "http://csapp.cs.cmu.edu/",
+    videoUrl: "https://www.youtube.com/embed/ScMxnXq6fbI",
+    downloadUrl: "http://csapp.cs.cmu.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Course Introduction", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/ScMxnXq6fbI" },
+      { id: "2", title: "Bits, Bytes, and Integers", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/fvZ0y8T0tXg" },
+      { id: "3", title: "Floating Point", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/PZRI1IfStY0" },
+      { id: "4", title: "Machine Programming: Basics", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/DrBNHbl8zds" },
+      { id: "5", title: "Machine Programming: Control", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/WUOHHq2YGLo" },
+      { id: "6", title: "Machine Programming: Procedures", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/c4iKTBKhvD4" },
+      { id: "7", title: "Machine Programming: Data", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/xX7BrMGKu5c" },
+      { id: "8", title: "Machine Programming: Advanced", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/3_RQvQdKMQE" },
+      { id: "9", title: "Program Optimization", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/Ix8bkKltqAw" },
+      { id: "10", title: "The Memory Hierarchy", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/4VaXwNk0HnE" }
+    ],
+    assignments: [
+      { id: "1", title: "Data Lab", description: "Bit manipulation", files: ["datalab.zip"] },
+      { id: "2", title: "Bomb Lab", description: "Binary bomb defusing", files: ["bomblab.zip"] },
+      { id: "3", title: "Attack Lab", description: "Code injection attacks", files: ["attacklab.zip"] },
+      { id: "4", title: "Cache Lab", description: "Cache simulator", files: ["cachelab.zip"] },
+      { id: "5", title: "Shell Lab", description: "Unix shell", files: ["shlab.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Computer Systems: A Programmer's Perspective", type: "Book", url: "http://csapp.cs.cmu.edu/" },
+      { id: "2", title: "Lab Assignments", type: "Code", url: "http://csapp.cs.cmu.edu/3e/labs.html" },
+      { id: "3", title: "Practice Problems", type: "PDF", url: "http://csapp.cs.cmu.edu/3e/practice-problems.html" }
+    ]
+  },
+
+  // MIT 6.824 Distributed Systems
+  {
+    title: "Distributed Systems",
+    courseCode: "MIT 6.824",
+    university: "MIT",
+    instructor: "Robert Morris",
+    description: "Core distributed systems concepts including consistency, fault tolerance, replication, and transactions.",
+    category: "Systems",
+    difficulty: "Advanced",
+    duration: "22 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://pdos.csail.mit.edu/6.824/",
+    videoUrl: "https://www.youtube.com/embed/cQP8WApzIQQ",
+    downloadUrl: "https://pdos.csail.mit.edu/6.824/",
+    imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/cQP8WApzIQQ" },
+      { id: "2", title: "RPC and Threads", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/gA4YXUJX7t8" },
+      { id: "3", title: "GFS", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/EpIgvowZr00" },
+      { id: "4", title: "Primary-Backup Replication", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/M_teob23ZzY" },
+      { id: "5", title: "Go, Threads, and Raft", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/64Hkki3NdSI" },
+      { id: "6", title: "Fault Tolerance: Raft (1)", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/YbZ3zDzDnrw" },
+      { id: "7", title: "Fault Tolerance: Raft (2)", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/RHDP_KCrjUc" },
+      { id: "8", title: "Zookeeper", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/pbmyrNjzdDk" },
+      { id: "9", title: "More Replication, CRAQ", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/YdOKwBpRkns" },
+      { id: "10", title: "Cloud Replicated DB, Aurora", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/jJSh54J1s5o" }
+    ],
+    assignments: [
+      { id: "1", title: "Lab 1: MapReduce", description: "Implement MapReduce", files: ["lab1.zip"] },
+      { id: "2", title: "Lab 2: Raft", description: "Implement Raft consensus", files: ["lab2.zip"] },
+      { id: "3", title: "Lab 3: KV Raft", description: "Key/value service on Raft", files: ["lab3.zip"] },
+      { id: "4", title: "Lab 4: Sharded KV", description: "Sharded key/value service", files: ["lab4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Schedule", type: "Website", url: "https://pdos.csail.mit.edu/6.824/schedule.html" },
+      { id: "2", title: "Lab Assignments", type: "Code", url: "https://pdos.csail.mit.edu/6.824/labs/" },
+      { id: "3", title: "Papers", type: "PDF", url: "https://pdos.csail.mit.edu/6.824/papers/" }
+    ]
+  },
+
+  // UCB CS61C Computer Architecture  
+  {
+    title: "Great Ideas in Computer Architecture",
+    courseCode: "UCB CS61C",
+    university: "UC Berkeley",
+    instructor: "Dan Garcia, Nick Weaver",
+    description: "Machine structures including representation of numbers, assembly language, C programming, and operating systems.",
+    category: "Systems",
+    difficulty: "Intermediate",
+    duration: "30 lectures",
+    rating: 47,
+    featured: true,
+    officialUrl: "https://cs61c.org/",
+    videoUrl: "https://www.youtube.com/embed/gJJUUFyuvvg",
+    downloadUrl: "https://cs61c.org/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Course Introduction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/gJJUUFyuvvg" },
+      { id: "2", title: "Number Representation", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/31g0YE61PLQ" },
+      { id: "3", title: "C Intro, Pointers", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Ps8jOj7diA0" },
+      { id: "4", title: "C Arrays, Strings, More Pointers", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/SecwQBt8SJE" },
+      { id: "5", title: "C Memory Management", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/7K6N4ZkGeH4" },
+      { id: "6", title: "RISC-V Assembly Language", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/HU7U7TkN6l8" },
+      { id: "7", title: "RISC-V Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/iyoO5Vo3Uf4" },
+      { id: "8", title: "RISC-V Instruction Formats", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/KG-sI0OjqoY" },
+      { id: "9", title: "Synchronous Digital Systems", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Lqe2k3vVIAM" },
+      { id: "10", title: "Combinational Logic", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/4BkxLjjdKZg" }
+    ],
+    assignments: [
+      { id: "1", title: "Project 1: 61C Binary", description: "Number representation", files: ["proj1.zip"] },
+      { id: "2", title: "Project 2: CS61Classify", description: "Assembly and C", files: ["proj2.zip"] },
+      { id: "3", title: "Project 3: BearMaps", description: "CPU performance", files: ["proj3.zip"] },
+      { id: "4", title: "Project 4: NUMC", description: "Performance optimization", files: ["proj4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://cs61c.org/" },
+      { id: "2", title: "RISC-V Reference", type: "PDF", url: "https://riscv.org/specifications/" },
+      { id: "3", title: "Venus Simulator", type: "Tool", url: "https://venus.cs61c.org/" }
+    ]
   }
 ];
