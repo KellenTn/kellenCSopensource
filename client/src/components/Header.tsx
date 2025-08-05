@@ -28,17 +28,43 @@ export function Header({ onSearch }: HeaderProps) {
               </h1>
             </div>
             <nav className="hidden md:flex space-x-8">
-              <a href="#courses" className="text-slate-700 hover:text-primary-600 font-medium transition-colors">
+              <a 
+                href="#courses" 
+                className="text-slate-700 hover:text-primary-600 font-medium transition-colors cursor-pointer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  document.getElementById('courses')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+              >
                 Courses
               </a>
-              <a href="#categories" className="text-slate-700 hover:text-primary-600 font-medium transition-colors">
+              <a 
+                href="#categories" 
+                className="text-slate-700 hover:text-primary-600 font-medium transition-colors cursor-pointer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+              >
                 Categories
               </a>
-              <a href="#roadmaps" className="text-slate-700 hover:text-primary-600 font-medium transition-colors">
-                Roadmaps
-              </a>
-              <a href="#tools" className="text-slate-700 hover:text-primary-600 font-medium transition-colors">
+              <a 
+                href="#tools" 
+                className="text-slate-700 hover:text-primary-600 font-medium transition-colors cursor-pointer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  document.getElementById('tools')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+              >
                 Tools
+              </a>
+              <a 
+                href="https://github.com/yourusername/kellencs-opensource" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-slate-700 hover:text-primary-600 font-medium transition-colors"
+              >
+                GitHub
               </a>
             </nav>
           </div>
@@ -64,10 +90,24 @@ export function Header({ onSearch }: HeaderProps) {
             <Button variant="ghost" size="sm" className="p-2 text-slate-600 hover:text-primary-600 lg:hidden">
               <Search className="h-4 w-4" />
             </Button>
-            <Button variant="ghost" size="sm" className="p-2 text-slate-600 hover:text-primary-600">
+            <Button 
+              variant="ghost" 
+              size="sm" 
+              className="p-2 text-slate-600 hover:text-primary-600"
+              onClick={() => {
+                alert('Bookmark feature coming soon! For now, bookmark this page in your browser.');
+              }}
+              title="Bookmark courses"
+            >
               <Bookmark className="h-4 w-4" />
             </Button>
-            <Button className="bg-primary-600 text-white hover:bg-primary-700">
+            <Button 
+              className="bg-primary-600 text-white hover:bg-primary-700"
+              onClick={() => {
+                // In a real app, this would trigger app download
+                alert('Mobile app coming soon! For now, bookmark this website for easy access.');
+              }}
+            >
               <Download className="h-4 w-4 mr-2" />
               Download App
             </Button>

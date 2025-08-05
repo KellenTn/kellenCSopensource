@@ -29,16 +29,42 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
         </DialogHeader>
 
         {/* Video Player */}
-        <div className="bg-black rounded-lg mb-6 aspect-video">
-          <div className="w-full h-full flex items-center justify-center text-white">
-            <div className="text-center">
-              <Play className="h-16 w-16 mx-auto mb-4 opacity-50" />
-              <p className="text-lg">Video Player Component</p>
-              <p className="text-sm opacity-75">
-                {course.lectures?.[0]?.title || "Course Introduction"}
-              </p>
+        <div className="bg-black rounded-lg mb-6 aspect-video relative overflow-hidden">
+          {course.videoUrl ? (
+            <iframe
+              src={course.videoUrl}
+              title={`${course.title} - Video Lectures`}
+              className="w-full h-full"
+              allowFullScreen
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            />
+          ) : course.lectures && course.lectures.length > 0 && course.lectures[0].videoUrl ? (
+            <iframe
+              src={course.lectures[0].videoUrl}
+              title={course.lectures[0].title}
+              className="w-full h-full"
+              allowFullScreen
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            />
+          ) : (
+            <div className="w-full h-full flex items-center justify-center text-white">
+              <div className="text-center">
+                <Play className="h-16 w-16 mx-auto mb-4 opacity-50" />
+                <p className="text-lg">Video lectures available on course website</p>
+                <p className="text-sm opacity-75 mb-4">
+                  {course.lectures?.[0]?.title || "Course Introduction"}
+                </p>
+                {course.officialUrl && (
+                  <Button 
+                    onClick={() => window.open(course.officialUrl, '_blank')}
+                    className="bg-primary-600 hover:bg-primary-700"
+                  >
+                    Visit Course Website
+                  </Button>
+                )}
+              </div>
             </div>
-          </div>
+          )}
         </div>
 
         {/* Course Navigation Tabs */}
@@ -57,6 +83,11 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
                   <div
                     key={lecture.id}
                     className="flex items-center p-4 border border-slate-200 rounded-lg hover:bg-slate-50 cursor-pointer"
+                    onClick={() => {
+                      if (lecture.videoUrl) {
+                        window.open(lecture.videoUrl, '_blank');
+                      }
+                    }}
                   >
                     <div className="flex-shrink-0 w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mr-4">
                       <Play className="h-5 w-5 text-primary-600" />
@@ -66,10 +97,33 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
                       <p className="text-sm text-slate-500">{lecture.duration}</p>
                     </div>
                     <div className="flex gap-2">
-                      <Button size="sm" variant="ghost" className="text-primary-600 hover:text-primary-700">
+                      <Button 
+                        size="sm" 
+                        variant="ghost" 
+                        className="text-primary-600 hover:text-primary-700"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          if (lecture.slides) {
+                            window.open(lecture.slides, '_blank');
+                          } else if (course.downloadUrl) {
+                            window.open(course.downloadUrl, '_blank');
+                          }
+                        }}
+                        title="Download lecture materials"
+                      >
                         <Download className="h-4 w-4" />
                       </Button>
-                      <Button size="sm" variant="ghost" className="text-slate-400 hover:text-slate-600">
+                      <Button 
+                        size="sm" 
+                        variant="ghost" 
+                        className="text-slate-400 hover:text-slate-600"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          // TODO: Implement bookmark functionality
+                          alert('Bookmark feature coming soon!');
+                        }}
+                        title="Bookmark this lecture"
+                      >
                         <Bookmark className="h-4 w-4" />
                       </Button>
                     </div>
@@ -93,7 +147,20 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
                     {assignment.dueDate && (
                       <p className="text-sm text-slate-500 mb-3">Due: {assignment.dueDate}</p>
                     )}
-                    <Button size="sm" variant="outline">
+                    <Button 
+                      size="sm" 
+                      variant="outline"
+                      onClick={() => {
+                        if (assignment.files && assignment.files.length > 0) {
+                          // In a real implementation, this would download the actual files
+                          alert(`Assignment files: ${assignment.files.join(', ')}`);
+                        } else if (course.downloadUrl) {
+                          window.open(course.downloadUrl, '_blank');
+                        } else {
+                          alert('Assignment files will be available for download');
+                        }
+                      }}
+                    >
                       <Download className="h-4 w-4 mr-2" />
                       Download Assignment
                     </Button>
@@ -116,7 +183,19 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
                       <h4 className="font-medium text-slate-900">{resource.title}</h4>
                       <p className="text-sm text-slate-500">{resource.type}</p>
                     </div>
-                    <Button size="sm" variant="outline">
+                    <Button 
+                      size="sm" 
+                      variant="outline"
+                      onClick={() => {
+                        if (resource.url && resource.url !== '#') {
+                          window.open(resource.url, '_blank');
+                        } else if (course.downloadUrl) {
+                          window.open(course.downloadUrl, '_blank');
+                        } else {
+                          alert('Resource will be available for download');
+                        }
+                      }}
+                    >
                       <Download className="h-4 w-4 mr-2" />
                       Download
                     </Button>

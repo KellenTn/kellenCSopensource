@@ -36,7 +36,22 @@ export function CourseCard({ course, onWatch, size = "large" }: CourseCardProps)
             >
               Watch
             </Button>
-            <Button size="sm" variant="outline" className="bg-slate-100 hover:bg-slate-200">
+            <Button 
+              size="sm" 
+              variant="outline" 
+              className="bg-slate-100 hover:bg-slate-200"
+              onClick={(e) => {
+                e.stopPropagation();
+                if (course.downloadUrl) {
+                  window.open(course.downloadUrl, '_blank');
+                } else if (course.officialUrl) {
+                  window.open(course.officialUrl, '_blank');
+                } else {
+                  alert('Download materials available on course website');
+                }
+              }}
+              title="Download course materials"
+            >
               <Download className="h-3 w-3" />
             </Button>
           </div>
@@ -89,7 +104,21 @@ export function CourseCard({ course, onWatch, size = "large" }: CourseCardProps)
             <Play className="h-4 w-4 mr-2" />
             Watch
           </Button>
-          <Button variant="outline" className="bg-slate-100 hover:bg-slate-200 text-slate-700">
+          <Button 
+            variant="outline" 
+            className="bg-slate-100 hover:bg-slate-200 text-slate-700"
+            onClick={(e) => {
+              e.stopPropagation();
+              if (course.downloadUrl) {
+                window.open(course.downloadUrl, '_blank');
+              } else if (course.officialUrl) {
+                window.open(course.officialUrl, '_blank');
+              } else {
+                alert('Download materials available on course website');
+              }
+            }}
+            title="Download course materials"
+          >
             <Download className="h-4 w-4" />
           </Button>
         </div>

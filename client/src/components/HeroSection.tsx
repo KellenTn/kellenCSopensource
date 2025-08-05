@@ -32,7 +32,13 @@ export function HeroSection() {
             </div>
           </div>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-amber-500 hover:bg-amber-600 text-slate-900 font-semibold">
+            <Button 
+              size="lg" 
+              className="bg-amber-500 hover:bg-amber-600 text-slate-900 font-semibold"
+              onClick={() => {
+                document.getElementById('courses')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+            >
               <Play className="h-5 w-5 mr-2" />
               Start Learning Now
             </Button>
@@ -40,6 +46,9 @@ export function HeroSection() {
               size="lg" 
               variant="outline" 
               className="border-2 border-white text-white hover:bg-white hover:text-primary-600 font-semibold"
+              onClick={() => {
+                document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' });
+              }}
             >
               <Route className="h-5 w-5 mr-2" />
               View Learning Paths
