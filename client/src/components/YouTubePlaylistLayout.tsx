@@ -19,22 +19,15 @@ import { Input } from "@/components/ui/input";
 import { LanguageSelector } from "@/components/LanguageSelector";
 
 interface YouTubePlaylistLayoutProps {
-  defaultCourse?: Course;
+  selectedCourse: Course;
   allCourses: Course[];
 }
 
-export function YouTubePlaylistLayout({ defaultCourse, allCourses }: YouTubePlaylistLayoutProps) {
+export function YouTubePlaylistLayout({ selectedCourse, allCourses }: YouTubePlaylistLayoutProps) {
   const { t } = useTranslation();
-  const [selectedCourse, setSelectedCourse] = useState<Course | undefined>(defaultCourse);
   const [selectedLecture, setSelectedLecture] = useState(0);
   const [searchQuery, setSearchQuery] = useState("");
-  const [showAllCourses, setShowAllCourses] = useState(false);
-
-  useEffect(() => {
-    if (defaultCourse && !selectedCourse) {
-      setSelectedCourse(defaultCourse);
-    }
-  }, [defaultCourse, selectedCourse]);
+  const [showRelatedCourses, setShowRelatedCourses] = useState(false);
 
   const { data: searchResults } = useQuery<Course[]>({
     queryKey: ["/api/courses/search", searchQuery],
@@ -54,8 +47,10 @@ export function YouTubePlaylistLayout({ defaultCourse, allCourses }: YouTubePlay
   const currentLecture = selectedCourse?.lectures?.[selectedLecture];
   const totalLectures = selectedCourse?.lectures?.length || 0;
 
-  const displayedCourses = searchQuery ? searchResults : 
-    showAllCourses ? allCourses : allCourses.filter(c => c.featured).slice(0, 10);
+  // Related courses from same category
+  const relatedCourses = allCourses.filter(c => 
+    c.category === selectedCourse.category && c.id !== selectedCourse.id
+  );
 
   return (
     <div className="min-h-screen bg-black text-white">
