@@ -1128,5 +1128,706 @@ export const completeCourses = [
       { id: "2", title: "RISC-V Reference", type: "PDF", url: "https://riscv.org/specifications/" },
       { id: "3", title: "Venus Simulator", type: "Tool", url: "https://venus.cs61c.org/" }
     ]
+  },
+
+  // CS50P: CS50's Introduction to Programming with Python
+  {
+    title: "CS50's Introduction to Programming with Python",
+    courseCode: "CS50P",
+    university: "Harvard",
+    instructor: "David J. Malan",
+    description: "An introduction to programming using Python, for students with or without prior programming experience.",
+    category: "Programming",
+    difficulty: "Beginner",
+    duration: "10 weeks",
+    rating: 48,
+    featured: false,
+    officialUrl: "https://cs50.harvard.edu/python/",
+    videoUrl: "https://www.youtube.com/embed/nLRL_NcnK-4",
+    downloadUrl: "https://cs50.harvard.edu/python/",
+    imageUrl: "https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Functions, Variables", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/nLRL_NcnK-4" },
+      { id: "2", title: "Conditionals", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/1yUn3qiKdmU" },
+      { id: "3", title: "Loops", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/2BH8IvPh57Y" },
+      { id: "4", title: "Exceptions", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/N4mEzFDjqtA" },
+      { id: "5", title: "Libraries", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/Hlmn6bqDnTo" },
+      { id: "6", title: "Unit Tests", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/tIrcxwLqzjQ" },
+      { id: "7", title: "File I/O", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/oGGa5vhqfJ4" },
+      { id: "8", title: "Regular Expressions", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/K8L6KVGG-7o" },
+      { id: "9", title: "Object-Oriented Programming", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/e4fwY9ZsxPw" },
+      { id: "10", title: "Et Cetera", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/Kjn1eOhWJuQ" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 0", description: "Functions and variables", files: ["pset0.zip"] },
+      { id: "2", title: "Problem Set 1", description: "Conditionals", files: ["pset1.zip"] },
+      { id: "3", title: "Problem Set 2", description: "Loops", files: ["pset2.zip"] },
+      { id: "4", title: "Problem Set 3", description: "Exceptions", files: ["pset3.zip"] },
+      { id: "5", title: "Final Project", description: "Python programming project", files: ["final_project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://cs50.harvard.edu/python/" },
+      { id: "2", title: "VS Code for CS50", type: "Tool", url: "https://code.cs50.io/" },
+      { id: "3", title: "Python Documentation", type: "Website", url: "https://docs.python.org/" }
+    ]
+  },
+
+  // MIT 6.100L: Introduction to CS and Programming using Python
+  {
+    title: "Introduction to CS and Programming using Python",
+    courseCode: "MIT6.100L",
+    university: "MIT",
+    instructor: "Ana Bell, Eric Grimson",
+    description: "Introduction to computer science and programming for students with little or no programming experience using Python.",
+    category: "Programming",
+    difficulty: "Beginner",
+    duration: "25 lectures",
+    rating: 47,
+    featured: false,
+    officialUrl: "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+    videoUrl: "https://www.youtube.com/embed/nykOeWgQcHM",
+    downloadUrl: "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/download/",
+    imageUrl: "https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "What is Computation?", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/nykOeWgQcHM" },
+      { id: "2", title: "Branching and Iteration", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/0jljZRnHwOI" },
+      { id: "3", title: "String Manipulation, Guess and Check, Approximations, Bisection", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/SE4P7IVCunE" },
+      { id: "4", title: "Decomposition, Abstractions, Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/MjbuarJ7SE0" },
+      { id: "5", title: "Tuples, Lists, Aliasing, Mutability, Cloning", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/RvRKT-jXvko" },
+      { id: "6", title: "Recursion, Dictionaries", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/WPSeyjX1-4s" },
+      { id: "7", title: "Testing, Debugging, Exceptions, Assertions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/9H6muyZjms0" },
+      { id: "8", title: "Object Oriented Programming", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/-DP1i2ZU9gk" },
+      { id: "9", title: "Python Classes and Inheritance", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/FlGjISF3l78" },
+      { id: "10", title: "Understanding Program Efficiency, Part 1", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/o9nW0uBqvEo" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 0", description: "Getting started with Python", files: ["ps0.zip"] },
+      { id: "2", title: "Problem Set 1", description: "Basic programming concepts", files: ["ps1.zip"] },
+      { id: "3", title: "Problem Set 2", description: "Simple programs", files: ["ps2.zip"] },
+      { id: "4", title: "Problem Set 3", description: "Structured types", files: ["ps3.zip"] },
+      { id: "5", title: "Problem Set 4", description: "Good programming practices", files: ["ps4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/" },
+      { id: "2", title: "Python Documentation", type: "Website", url: "https://docs.python.org/" },
+      { id: "3", title: "Problem Sets", type: "Code", url: "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/assignments/" }
+    ]
+  },
+
+  // Duke University: Introductory C Programming Specialization
+  {
+    title: "Introductory C Programming Specialization",
+    courseCode: "Duke C Programming",
+    university: "Duke University",
+    instructor: "Andrew D. Hilton, Anne Bracy",
+    description: "Develop programming skills in C while learning fundamental computer science concepts.",
+    category: "Programming",
+    difficulty: "Beginner",
+    duration: "4 courses",
+    rating: 46,
+    featured: false,
+    officialUrl: "https://www.coursera.org/specializations/c-programming",
+    videoUrl: "https://www.youtube.com/embed/PK-0rnqhR04",
+    downloadUrl: "https://www.coursera.org/specializations/c-programming",
+    imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Programming Fundamentals", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/PK-0rnqhR04" },
+      { id: "2", title: "Writing, Running, and Fixing Code in C", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/co0b0xLEuRM" },
+      { id: "3", title: "Reading and Writing Data", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/78LtwmF4UrA" },
+      { id: "4", title: "Interacting with the User and System", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/NKfQ_f8LEPw" },
+      { id: "5", title: "Pointers, Arrays, and Recursion", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/zuegQmMdy8M" },
+      { id: "6", title: "Understanding and Using C Pointers", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/h-HBipu_1P0" },
+      { id: "7", title: "Arrays and Strings", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/7mOJN1c618E" },
+      { id: "8", title: "Uses of Pointers in C", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/R0qIYWo8igs" }
+    ],
+    assignments: [
+      { id: "1", title: "Programming Assignment 1", description: "Basic C programming", files: ["pa1.zip"] },
+      { id: "2", title: "Programming Assignment 2", description: "Arrays and pointers", files: ["pa2.zip"] },
+      { id: "3", title: "Programming Assignment 3", description: "File I/O", files: ["pa3.zip"] },
+      { id: "4", title: "Capstone Project", description: "C programming capstone", files: ["capstone.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "C Programming Language", type: "Book", url: "https://www.amazon.com/Programming-Language-2nd-Brian-Kernighan/dp/0131103628" },
+      { id: "2", title: "GCC Compiler", type: "Tool", url: "https://gcc.gnu.org/" },
+      { id: "3", title: "Course Materials", type: "Website", url: "https://www.coursera.org/specializations/c-programming" }
+    ]
+  },
+
+  // Stanford CS106L: Standard C++ Programming
+  {
+    title: "Standard C++ Programming",
+    courseCode: "Stanford CS106L",
+    university: "Stanford",
+    instructor: "Avery Wang",
+    description: "Advanced features of the C++ programming language and the Standard Template Library.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "10 lectures",
+    rating: 46,
+    featured: false,
+    officialUrl: "http://web.stanford.edu/class/cs106l/",
+    videoUrl: "https://www.youtube.com/embed/jjEKRCTEb1s",
+    downloadUrl: "http://web.stanford.edu/class/cs106l/",
+    imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Course Overview", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/jjEKRCTEb1s" },
+      { id: "2", title: "Stream I/O", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/d4tSE2w53ts" },
+      { id: "3", title: "Sequence Containers", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/7DTlWPgX6zs" },
+      { id: "4", title: "Associative Containers and Iterators", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/fFbUwfAhWtI" },
+      { id: "5", title: "Advanced Containers", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/mXuPJSvqzYA" },
+      { id: "6", title: "Templates and Iterators", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/f0zMKRHEaUA" },
+      { id: "7", title: "Template Classes", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/qb7C7pR_3zM" },
+      { id: "8", title: "Template Metaprogramming", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/Es4f5d2KLKE" },
+      { id: "9", title: "Functions and Lambdas", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/JtUZmkvroKg" },
+      { id: "10", title: "Operators", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/BnMnozsSPmQ" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "STL basics", files: ["assign1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Templates", files: ["assign2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Advanced C++", files: ["assign3.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "http://web.stanford.edu/class/cs106l/" },
+      { id: "2", title: "C++ Reference", type: "Website", url: "https://en.cppreference.com/" },
+      { id: "3", title: "STL Documentation", type: "Website", url: "https://www.cplusplus.com/reference/stl/" }
+    ]
+  },
+
+  // Stanford CS106B/X
+  {
+    title: "Programming Abstractions",
+    courseCode: "Stanford CS106B/X",
+    university: "Stanford",
+    instructor: "Mehran Sahami, Keith Schwarz",
+    description: "Advanced programming methodology and data abstraction using C++.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "28 lectures",
+    rating: 47,
+    featured: false,
+    officialUrl: "https://web.stanford.edu/class/cs106b/",
+    videoUrl: "https://www.youtube.com/embed/NcZ2cu7gc-A",
+    downloadUrl: "https://web.stanford.edu/class/cs106b/",
+    imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Welcome Back!", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/NcZ2cu7gc-A" },
+      { id: "2", title: "Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/469gJ_u9Bb4" },
+      { id: "3", title: "Strings", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/kZlMLTNbj2k" },
+      { id: "4", title: "Containers", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/HItJEk2-vf8" },
+      { id: "5", title: "Grids", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Un7SJBSE8O0" },
+      { id: "6", title: "Big-O and Recursion Intro", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/8e3FhJZJKKY" },
+      { id: "7", title: "Recursive Backtracking", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/78t_yHuGg-0" },
+      { id: "8", title: "Recursive Backtracking con't", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/p-gpaIGRCQI" },
+      { id: "9", title: "Classes and Objects", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/jYaKUwqJaMQ" },
+      { id: "10", title: "Dynamic Memory", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/CSVRA4_xOkw" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "C++ warmup", files: ["assign1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Serafini", files: ["assign2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Recursion", files: ["assign3.zip"] },
+      { id: "4", title: "Assignment 4", description: "Backtracking", files: ["assign4.zip"] },
+      { id: "5", title: "Assignment 5", description: "Priority queue", files: ["assign5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://web.stanford.edu/class/cs106b/" },
+      { id: "2", title: "Stanford C++ Libraries", type: "Code", url: "https://web.stanford.edu/class/cs106b/assignments.html" },
+      { id: "3", title: "Programming Abstractions in C++", type: "Book", url: "https://web.stanford.edu/class/cs106b/textbook.html" }
+    ]
+  },
+
+  // MIT 6.092: Introduction To Programming In Java
+  {
+    title: "Introduction To Programming In Java",
+    courseCode: "MIT 6.092",
+    university: "MIT",
+    instructor: "Eugene Charniak, Peter Szolovits",
+    description: "An introduction to programming in Java for students without prior programming experience.",
+    category: "Programming",
+    difficulty: "Beginner",
+    duration: "7 lectures",
+    rating: 45,
+    featured: false,
+    officialUrl: "https://ocw.mit.edu/courses/6-092-introduction-to-programming-in-java-january-iap-2010/",
+    videoUrl: "https://www.youtube.com/embed/V87V-AKtOPs",
+    downloadUrl: "https://ocw.mit.edu/courses/6-092-introduction-to-programming-in-java-january-iap-2010/download/",
+    imageUrl: "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Variables, Types, Expressions", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/V87V-AKtOPs" },
+      { id: "2", title: "Control Flow", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/j-NeGwz5DhI" },
+      { id: "3", title: "Arrays and Objects", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/MEhVa7Ybph8" },
+      { id: "4", title: "Classes and Methods", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/OJDBYp31w8c" },
+      { id: "5", title: "Access Control, Class Scope, Packages", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/rKKGBiJb1a8" },
+      { id: "6", title: "Design, Debugging, Inheritance", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/UbF-O6Y1JLI" },
+      { id: "7", title: "Interfaces, Exceptions, Files", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/D0k5-E1M-Kw" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Basic Java programming", files: ["assignment1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Object-oriented programming", files: ["assignment2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Advanced Java features", files: ["assignment3.zip"] },
+      { id: "4", title: "Final Project", description: "Java application", files: ["final_project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/6-092-introduction-to-programming-in-java-january-iap-2010/" },
+      { id: "2", title: "Java Documentation", type: "Website", url: "https://docs.oracle.com/javase/" },
+      { id: "3", title: "Java Development Kit", type: "Tool", url: "https://www.oracle.com/java/technologies/downloads/" }
+    ]
+  },
+
+  // Stanford CS110L: Safety in Systems Programming
+  {
+    title: "Safety in Systems Programming",
+    courseCode: "Stanford CS110L",
+    university: "Stanford",
+    instructor: "Ryan Eberhardt, Julio Ballista",
+    description: "Principles of safety in systems programming using Rust.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "20 lectures",
+    rating: 46,
+    featured: false,
+    officialUrl: "https://reberhardt.com/cs110l/",
+    videoUrl: "https://www.youtube.com/embed/O5vzLKg7y-k",
+    downloadUrl: "https://reberhardt.com/cs110l/",
+    imageUrl: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Welcome to Rust!", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/O5vzLKg7y-k" },
+      { id: "2", title: "Memory Safety", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/P2mooqNMxMs" },
+      { id: "3", title: "Error Handling", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/2z3R7Sy8gxg" },
+      { id: "4", title: "Ownership", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/TM_Egg_OUV4" },
+      { id: "5", title: "Structs and Traits", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/LU8bwxJ3bdc" },
+      { id: "6", title: "Smart Pointers", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/8M0QfLUDaaA" },
+      { id: "7", title: "Threads and Locks", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/2E4dUUrJEcA" },
+      { id: "8", title: "Channels and Actors", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/b4mS5UPHh20" },
+      { id: "9", title: "Async Programming", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ThjvMReOXYM" },
+      { id: "10", title: "Unsafe Rust", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/DG-VLezRkYQ" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Getting started with Rust", files: ["assign1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Ownership and borrowing", files: ["assign2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Concurrency", files: ["assign3.zip"] },
+      { id: "4", title: "Assignment 4", description: "Systems programming", files: ["assign4.zip"] },
+      { id: "5", title: "Final Project", description: "Rust systems project", files: ["final_project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://reberhardt.com/cs110l/" },
+      { id: "2", title: "The Rust Programming Language", type: "Book", url: "https://doc.rust-lang.org/book/" },
+      { id: "3", title: "Rust Documentation", type: "Website", url: "https://doc.rust-lang.org/" }
+    ]
+  },
+
+  // KAIST CS220: Programming Principles
+  {
+    title: "Programming Principles",
+    courseCode: "KAIST CS220",
+    university: "KAIST",
+    instructor: "Jeehoon Kang",
+    description: "Foundational programming principles using Rust programming language.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "16 lectures",
+    rating: 45,
+    featured: false,
+    officialUrl: "https://kaist-cp.github.io/cs220/",
+    videoUrl: "https://www.youtube.com/embed/Ffc6-kR9_AE",
+    downloadUrl: "https://kaist-cp.github.io/cs220/",
+    imageUrl: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/Ffc6-kR9_AE" },
+      { id: "2", title: "Rust Basics", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/6T5xWqABG8E" },
+      { id: "3", title: "Ownership", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/VFIOSWy93H0" },
+      { id: "4", title: "References and Borrowing", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/5-c9ZkPOUJQ" },
+      { id: "5", title: "Structs and Enums", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/aA-2HpPm9-c" },
+      { id: "6", title: "Pattern Matching", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/OqIp_UZyB3M" },
+      { id: "7", title: "Traits", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/I6K8OJnTr1I" },
+      { id: "8", title: "Generics and Lifetimes", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/o5g3Z5Pk8rI" },
+      { id: "9", title: "Error Handling", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/cMdddkzCh8k" },
+      { id: "10", title: "Collections", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/iI6v-vXKEjw" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Rust fundamentals", files: ["hw1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Memory management", files: ["hw2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Data structures", files: ["hw3.zip"] },
+      { id: "4", title: "Assignment 4", description: "Advanced Rust", files: ["hw4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://kaist-cp.github.io/cs220/" },
+      { id: "2", title: "Rust Book", type: "Book", url: "https://doc.rust-lang.org/book/" },
+      { id: "3", title: "Rustlings Exercises", type: "Code", url: "https://github.com/rust-lang/rustlings" }
+    ]
+  },
+
+  // KAIST CS431: Concurrent Programming
+  {
+    title: "Concurrent Programming",
+    courseCode: "KAIST CS431",
+    university: "KAIST",
+    instructor: "Jeehoon Kang",
+    description: "Principles and practice of concurrent programming.",
+    category: "Programming",
+    difficulty: "Advanced",
+    duration: "16 lectures",
+    rating: 47,
+    featured: false,
+    officialUrl: "https://kaist-cp.github.io/cs431/",
+    videoUrl: "https://www.youtube.com/embed/dqQZnWJQDwM",
+    downloadUrl: "https://kaist-cp.github.io/cs431/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/dqQZnWJQDwM" },
+      { id: "2", title: "Background", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/JHxwvKGQ4cQ" },
+      { id: "3", title: "Arc and Mutex", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/YDqjYO7Kh38" },
+      { id: "4", title: "Channels", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/kT3FjVh5vCY" },
+      { id: "5", title: "Atomics", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/PrPQhgudI78" },
+      { id: "6", title: "Lock-free Programming", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/H1jArLDhNJ8" },
+      { id: "7", title: "Memory Ordering", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/8oHKUASwq8c" },
+      { id: "8", title: "Hazard Pointers", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/1DKOX2dOmck" },
+      { id: "9", title: "Optimistic Concurrency", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/fhGg5Hqd2-4" },
+      { id: "10", title: "Verification", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/z7TfLUQ2-Qo" }
+    ],
+    assignments: [
+      { id: "1", title: "Homework 1", description: "Basic concurrency", files: ["hw1.zip"] },
+      { id: "2", title: "Homework 2", description: "Atomics and lock-free", files: ["hw2.zip"] },
+      { id: "3", title: "Homework 3", description: "Memory ordering", files: ["hw3.zip"] },
+      { id: "4", title: "Homework 4", description: "Advanced concurrency", files: ["hw4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://kaist-cp.github.io/cs431/" },
+      { id: "2", title: "Concurrency Notes", type: "PDF", url: "https://kaist-cp.github.io/cs431/notes/" },
+      { id: "3", title: "Rust Nomicon", type: "Book", url: "https://doc.rust-lang.org/nomicon/" }
+    ]
+  },
+
+  // Cornell CS3110: OCaml Programming Correct + Efficient + Beautiful
+  {
+    title: "OCaml Programming Correct + Efficient + Beautiful",
+    courseCode: "Cornell CS3110",
+    university: "Cornell",
+    instructor: "Michael Clarkson",
+    description: "Functional programming and data structures using OCaml.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "26 lectures",
+    rating: 46,
+    featured: false,
+    officialUrl: "https://cs3110.github.io/textbook/",
+    videoUrl: "https://www.youtube.com/embed/MUcka_SvhLo",
+    downloadUrl: "https://cs3110.github.io/textbook/",
+    imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/MUcka_SvhLo" },
+      { id: "2", title: "Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/6z28ZWBqmT8" },
+      { id: "3", title: "Data and Pattern Matching", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/tVN3-2DJWjE" },
+      { id: "4", title: "Higher-order Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/bJqB3vQJDZ4" },
+      { id: "5", title: "Modules", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/kw1L9HO1pxc" },
+      { id: "6", title: "Testing", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/qm1JTlRNvJQ" },
+      { id: "7", title: "Mutability", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/jLyXM-yIpUI" },
+      { id: "8", title: "Promises", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/WK5rGxIKGQI" },
+      { id: "9", title: "Specification", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/QL6RhAmqe44" },
+      { id: "10", title: "Abstraction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/V6R8wEwQLJg" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "OCaml basics", files: ["a1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Data structures", files: ["a2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Higher-order programming", files: ["a3.zip"] },
+      { id: "4", title: "Assignment 4", description: "Modules and testing", files: ["a4.zip"] },
+      { id: "5", title: "Final Project", description: "Large-scale OCaml project", files: ["final.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "CS 3110 Textbook", type: "Book", url: "https://cs3110.github.io/textbook/" },
+      { id: "2", title: "OCaml Documentation", type: "Website", url: "https://ocaml.org/docs/" },
+      { id: "3", title: "OPAM Package Manager", type: "Tool", url: "https://opam.ocaml.org/" }
+    ]
+  },
+
+  // Haskell MOOC
+  {
+    title: "Haskell MOOC",
+    courseCode: "Haskell MOOC",
+    university: "University of Helsinki",
+    instructor: "Joel Kaasinen",
+    description: "Learn functional programming with Haskell from basics to advanced topics.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "7 parts",
+    rating: 45,
+    featured: false,
+    officialUrl: "https://haskell.mooc.fi/",
+    videoUrl: "https://www.youtube.com/embed/02_H3LjqMr8",
+    downloadUrl: "https://haskell.mooc.fi/",
+    imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Getting Started", duration: "45 minutes", videoUrl: "https://www.youtube.com/embed/02_H3LjqMr8" },
+      { id: "2", title: "Basic Syntax", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/J4FNcKaGO7o" },
+      { id: "3", title: "Lists", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/f5qOMJ-aQUE" },
+      { id: "4", title: "Higher-Order Functions", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/FkQG_oI371A" },
+      { id: "5", title: "Recursion", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/0oxyBnrVAHU" },
+      { id: "6", title: "Data Types", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/IdtwmAdhJ0Y" },
+      { id: "7", title: "I/O and Monads", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/8LfIXbYsLIY" },
+      { id: "8", title: "Applicatives and Monads", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/EXAHlyKai5A" },
+      { id: "9", title: "Parser Combinators", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/dDtZLm7HIJs" },
+      { id: "10", title: "Project", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/TjmKU4sL5Go" }
+    ],
+    assignments: [
+      { id: "1", title: "Part 1 Exercises", description: "Basic Haskell", files: ["part1.zip"] },
+      { id: "2", title: "Part 2 Exercises", description: "Functions and lists", files: ["part2.zip"] },
+      { id: "3", title: "Part 3 Exercises", description: "Higher-order functions", files: ["part3.zip"] },
+      { id: "4", title: "Part 4 Exercises", description: "Data types", files: ["part4.zip"] },
+      { id: "5", title: "Final Project", description: "Haskell application", files: ["project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://haskell.mooc.fi/" },
+      { id: "2", title: "Learn You a Haskell", type: "Book", url: "http://learnyouahaskell.com/" },
+      { id: "3", title: "Haskell Platform", type: "Tool", url: "https://www.haskell.org/platform/" }
+    ]
+  },
+
+  // MIT 6.050J: Information theory and Entropy
+  {
+    title: "Information Theory and Entropy",
+    courseCode: "MIT 6.050J",
+    university: "MIT", 
+    instructor: "Paul Penfield Jr.",
+    description: "Quantitative analysis of information and its applications to communications and computation.",
+    category: "Mathematics",
+    difficulty: "Advanced",
+    duration: "25 lectures",
+    rating: 46,
+    featured: false,
+    officialUrl: "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/",
+    videoUrl: "https://www.youtube.com/embed/phxsQrZQupo",
+    downloadUrl: "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/download/",
+    imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Bits", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/phxsQrZQupo" },
+      { id: "2", title: "Codes", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/PLSYUTXUzXU" },
+      { id: "3", title: "Compression", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/M5c_RFKVkko" },
+      { id: "4", title: "Noise and Errors", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/UiPtVR2ZTKs" },
+      { id: "5", title: "Probability", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/GtXX7akR9ps" },
+      { id: "6", title: "Inference", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/8YQ5DqHUFyk" },
+      { id: "7", title: "Maximum Entropy", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Bc9cwXLs2XY" },
+      { id: "8", title: "Physical Systems", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/zIJErBoa94o" },
+      { id: "9", title: "Energy and Information", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/qOJD2FwOJD0" },
+      { id: "10", title: "Economics", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/y9GR4EXA2sg" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Information basics", files: ["ps1.pdf", "ps1_sol.pdf"] },
+      { id: "2", title: "Problem Set 2", description: "Compression and coding", files: ["ps2.pdf", "ps2_sol.pdf"] },
+      { id: "3", title: "Problem Set 3", description: "Probability and entropy", files: ["ps3.pdf", "ps3_sol.pdf"] },
+      { id: "4", title: "Final Project", description: "Information theory application", files: ["final_project.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/" },
+      { id: "2", title: "Elements of Information Theory", type: "Book", url: "https://www.wiley.com/en-us/Elements+of+Information+Theory%2C+2nd+Edition-p-9780471241959" },
+      { id: "3", title: "Information Theory Toolkit", type: "Software", url: "https://www.mathworks.com/help/comm/information-theory.html" }
+    ]
+  },
+
+  // UCB CS70: discrete Math and probability theory
+  {
+    title: "Discrete Mathematics and Probability Theory",
+    courseCode: "UCB CS70",
+    university: "UC Berkeley",
+    instructor: "Satish Rao, Babak Ayazifar",
+    description: "Logic, infinity, and induction; applications include undecidability and stable marriage problem.",
+    category: "Mathematics",
+    difficulty: "Intermediate",
+    duration: "40 lectures",
+    rating: 47,
+    featured: false,
+    officialUrl: "https://www.eecs70.org/",
+    videoUrl: "https://www.youtube.com/embed/A3Ffwsnad0k",
+    downloadUrl: "https://www.eecs70.org/",
+    imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Propositional Logic", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/A3Ffwsnad0k" },
+      { id: "2", title: "Proofs", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/L3fNjF4VuDU" },
+      { id: "3", title: "Induction", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/z8HKWUWS-lA" },
+      { id: "4", title: "Stable Marriage", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/Qcv1IqHWAzg" },
+      { id: "5", title: "Graph Theory", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/eQA-m22wjTQ" },
+      { id: "6", title: "Modular Arithmetic", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/ulg_AHBOIQU" },
+      { id: "7", title: "RSA", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/4zahvcJ9glg" },
+      { id: "8", title: "Polynomials", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/6sE-bJ2_eGI" },
+      { id: "9", title: "Error Correcting Codes", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/X8jsijhllIA" },
+      { id: "10", title: "Counting", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/bGrOdAX3jiM" }
+    ],
+    assignments: [
+      { id: "1", title: "Homework 1", description: "Logic and proofs", files: ["hw1.pdf", "hw1_sol.pdf"] },
+      { id: "2", title: "Homework 2", description: "Induction", files: ["hw2.pdf", "hw2_sol.pdf"] },
+      { id: "3", title: "Homework 3", description: "Modular arithmetic", files: ["hw3.pdf", "hw3_sol.pdf"] },
+      { id: "4", title: "Midterm", description: "Midterm examination", files: ["midterm.pdf", "midterm_sol.pdf"] },
+      { id: "5", title: "Final", description: "Final examination", files: ["final.pdf", "final_sol.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://www.eecs70.org/" },
+      { id: "2", title: "Course Notes", type: "PDF", url: "https://www.eecs70.org/static/notes/n0.pdf" },
+      { id: "3", title: "Discussion Worksheets", type: "PDF", url: "https://www.eecs70.org/static/discussions/" }
+    ]
+  },
+
+  // UCB CS126: probability theory
+  {
+    title: "Probability Theory",
+    courseCode: "UCB CS126",
+    university: "UC Berkeley",
+    instructor: "Jelani Nelson",
+    description: "Measure-theoretic foundations of probability theory with applications to computer science.",
+    category: "Mathematics",
+    difficulty: "Advanced",
+    duration: "28 lectures",
+    rating: 46,
+    featured: false,
+    officialUrl: "https://people.eecs.berkeley.edu/~minilek/cs126/",
+    videoUrl: "https://www.youtube.com/embed/GwSC2BlmOTE",
+    downloadUrl: "https://people.eecs.berkeley.edu/~minilek/cs126/",
+    imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Axiomatic Probability", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/GwSC2BlmOTE" },
+      { id: "2", title: "Independence", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/H6_DdGVhVgY" },
+      { id: "3", title: "Random Variables", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/3MOahpLxj6g" },
+      { id: "4", title: "Expectations", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/KLs_7b7SKi4" },
+      { id: "5", title: "Variance and Covariance", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/f_X4_OpZG7c" },
+      { id: "6", title: "Generating Functions", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/zC-DI_Rch6g" },
+      { id: "7", title: "Limit Theorems", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/ey0N_jSdJC4" },
+      { id: "8", title: "Concentration Inequalities", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/pJEwjQ_CjLs" },
+      { id: "9", title: "Martingales", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/48H6CJwrdGk" },
+      { id: "10", title: "Random Walks", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/tSu4U1I1LwE" }
+    ],
+    assignments: [
+      { id: "1", title: "Homework 1", description: "Basic probability", files: ["hw1.pdf"] },
+      { id: "2", title: "Homework 2", description: "Random variables", files: ["hw2.pdf"] },
+      { id: "3", title: "Homework 3", description: "Limit theorems", files: ["hw3.pdf"] },
+      { id: "4", title: "Homework 4", description: "Advanced topics", files: ["hw4.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://people.eecs.berkeley.edu/~minilek/cs126/" },
+      { id: "2", title: "Probability and Random Processes", type: "Book", url: "https://www.cambridge.org/core/books/probability-and-random-processes/8B8EE17ADBF38ACE6E4652C3E6D9C61C" },
+      { id: "3", title: "Lecture Notes", type: "PDF", url: "https://people.eecs.berkeley.edu/~minilek/cs126/notes/" }
+    ]
+  },
+
+  // MIT 6.042J: Mathematics for Computer Science
+  {
+    title: "Mathematics for Computer Science",
+    courseCode: "MIT 6.042J",
+    university: "MIT",
+    instructor: "Tom Leighton, Marten van Dijk",
+    description: "Elementary discrete mathematics for computer science and engineering, focusing on mathematical tools.",
+    category: "Mathematics",
+    difficulty: "Intermediate",
+    duration: "25 lectures",
+    rating: 48,
+    featured: false,
+    officialUrl: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+    videoUrl: "https://www.youtube.com/embed/L3LMbpZIKhQ",
+    downloadUrl: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/download/",
+    imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction and Proofs", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/L3LMbpZIKhQ" },
+      { id: "2", title: "Induction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/z8HKWUWS-lA" },
+      { id: "3", title: "Strong Induction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/NuGDkmwEObM" },
+      { id: "4", title: "Number Theory I", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ulg_AHBOIQU" },
+      { id: "5", title: "Number Theory II", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/4zahvcJ9glg" },
+      { id: "6", title: "Graph Theory and Coloring", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/eQA-m22wjTQ" },
+      { id: "7", title: "Matching Problems", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Qcv1IqHWAzg" },
+      { id: "8", title: "Random Walks", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/56iFMY8QW2k" },
+      { id: "9", title: "Probability", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/SmFwFdESMHI" },
+      { id: "10", title: "Conditional Probability", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/E6FbvM-FGZ8" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Proofs", files: ["ps1.pdf", "ps1_sol.pdf"] },
+      { id: "2", title: "Problem Set 2", description: "Induction", files: ["ps2.pdf", "ps2_sol.pdf"] },
+      { id: "3", title: "Problem Set 3", description: "Number theory", files: ["ps3.pdf", "ps3_sol.pdf"] },
+      { id: "4", title: "Problem Set 4", description: "Graph theory", files: ["ps4.pdf", "ps4_sol.pdf"] },
+      { id: "5", title: "Problem Set 5", description: "Probability", files: ["ps5.pdf", "ps5_sol.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Textbook", type: "Book", url: "https://courses.csail.mit.edu/6.042/spring17/mcs.pdf" },
+      { id: "2", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/" },
+      { id: "3", title: "Problem Sets", type: "PDF", url: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/assignments/" }
+    ]
+  },
+
+  // UCB CS61B: Data Structures and Algorithms
+  {
+    title: "Data Structures and Algorithms",
+    courseCode: "UCB CS61B",
+    university: "UC Berkeley",
+    instructor: "Josh Hug",
+    description: "Fundamental dynamic data structures including linear lists, queues, trees, and other linked structures.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "40 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://sp21.datastructur.es/",
+    videoUrl: "https://www.youtube.com/embed/Xv3eGlgzjZY",
+    downloadUrl: "https://sp21.datastructur.es/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Intro, Hello World Java", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/Xv3eGlgzjZY" },
+      { id: "2", title: "Defining and Using Classes", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/UshsGqWfPaI" },
+      { id: "3", title: "References, Recursion, and Lists", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/aDpFTlZm57U" },
+      { id: "4", title: "SLLists, Nested Classes, Caching", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/hpQQRJe6i2I" },
+      { id: "5", title: "DLLists, Arrays", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/JJMH9jwvSXs" },
+      { id: "6", title: "ALists, Resizing, vs. SLists", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/YMzjYUr6UJg" },
+      { id: "7", title: "Testing", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/Mdbo9pF0K2U" },
+      { id: "8", title: "Inheritance, Implements", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/VUlg7F1Z1yU" },
+      { id: "9", title: "Extends, Casting, Higher Order Functions", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/qjTrB4zSuJE" },
+      { id: "10", title: "Subtype Polymorphism vs. HoFs", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/9MK1f-21B3I" }
+    ],
+    assignments: [
+      { id: "1", title: "Project 0", description: "NBody Simulation", files: ["proj0.zip"] },
+      { id: "2", title: "Project 1A", description: "Data Structures", files: ["proj1a.zip"] },
+      { id: "3", title: "Project 1B", description: "Testing and HoFs on Deques", files: ["proj1b.zip"] },
+      { id: "4", title: "Project 2", description: "Gitlet", files: ["proj2.zip"] },
+      { id: "5", title: "Project 3", description: "Build Your Own World", files: ["proj3.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://sp21.datastructur.es/" },
+      { id: "2", title: "Java Visualizer", type: "Tool", url: "https://cscircles.cemc.uwaterloo.ca/java_visualize/" },
+      { id: "3", title: "Princeton Algorithms", type: "Book", url: "https://algs4.cs.princeton.edu/home/" }
+    ]
+  },
+
+  // MIT 6.006: Introduction to Algorithms
+  {
+    title: "Introduction to Algorithms",
+    courseCode: "MIT 6.006",
+    university: "MIT",
+    instructor: "Erik Demaine, Jason Ku, Justin Solomon",
+    description: "Introduction to mathematical modeling of computational problems, common algorithmic techniques, and analysis methods.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "24 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+    videoUrl: "https://www.youtube.com/embed/ZA-tUyM_y7s",
+    downloadUrl: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/download/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Algorithmic Thinking, Peak Finding", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ZA-tUyM_y7s" },
+      { id: "2", title: "Models of Computation, Python Cost Model", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Zc54gFhdpLA" },
+      { id: "3", title: "Insertion Sort, Merge Sort", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Kg4bqzAqRBM" },
+      { id: "4", title: "Heaps and Heap Sort", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/B7hVxCmfPtM" },
+      { id: "5", title: "Linear Sorting", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Nz1KZXbghj8" },
+      { id: "6", title: "Binary Trees, BST Sort", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/9Jry5-82I68" },
+      { id: "7", title: "AVL Trees, AVL Sort", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/FNeL18KsWPc" },
+      { id: "8", title: "Hashing with Chaining", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/0M_kIqhwbFo" },
+      { id: "9", title: "Table Doubling, Karp-Rabin", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/BRO7mVIFt08" },
+      { id: "10", title: "Open Addressing, Cryptographic Hashing", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/rvdJDijO2Ro" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Asymptotic complexity", files: ["ps1.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Sorting and trees", files: ["ps2.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Hashing", files: ["ps3.zip"] },
+      { id: "4", title: "Problem Set 4", description: "Graph algorithms", files: ["ps4.zip"] },
+      { id: "5", title: "Problem Set 5", description: "Dynamic programming", files: ["ps5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Introduction to Algorithms", type: "Book", url: "https://mitpress.mit.edu/books/introduction-algorithms-third-edition" },
+      { id: "2", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/" },
+      { id: "3", title: "Python Tutor", type: "Tool", url: "http://pythontutor.com/" }
+    ]
   }
 ];
