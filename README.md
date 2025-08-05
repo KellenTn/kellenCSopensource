@@ -1,4 +1,4 @@
-# KellenCS Open Sources
+# kellenCSopensource
 
 🎓 A free, open-source platform providing access to world-class computer science, AI, and ML courses from top universities.
 
@@ -56,8 +56,8 @@ Our platform includes courses from:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/kellencs-opensource.git
-   cd kellencs-opensource
+   git clone https://github.com/yourusername/kellenCSopensource.git
+   cd kellenCSopensource
    ```
 
 2. **Install dependencies**
@@ -131,7 +131,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 📞 Support
 
-- Create an [issue](https://github.com/yourusername/kellencs-opensource/issues) for bug reports
+- Create an [issue](https://github.com/yourusername/kellenCSopensource/issues) for bug reports
 - Join our community discussions
 - Star the repository if you find it useful!
 

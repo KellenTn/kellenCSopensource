@@ -1,6 +1,6 @@
 # Overview
 
-This is "KellenCS Open Sources" - a comprehensive, free and open-source educational platform providing access to world-class computer science, AI, and machine learning courses from top universities worldwide. The platform features a modern React frontend with Express.js backend, offering course browsing, smart search, categorization, detailed course viewing with lectures/assignments/resources, and productivity tools for developers. The project is designed for easy contribution and deployment, with full course data from MIT, Stanford, UC Berkeley, Harvard, CMU, and other prestigious institutions.
+This is "kellenCSopensource" - a comprehensive, free and open-source educational platform providing access to world-class computer science, AI, and machine learning courses from top universities worldwide. The platform features a modern React frontend with Express.js backend, offering course browsing, smart search, categorization, detailed course viewing with lectures/assignments/resources, and productivity tools for developers. The project is designed for easy contribution and deployment, with full course data from MIT, Stanford, UC Berkeley, Harvard, CMU, and other prestigious institutions.
 
 # User Preferences
 
@@ -74,7 +74,7 @@ Preferred communication style: Simple, everyday language.
 - Added CONTRIBUTING.md with detailed development workflow
 - Created MIT LICENSE for open source distribution
 - Added .gitignore for proper Git repository management
-- Updated branding to "KellenCS Open Sources" across all components
+- Updated branding to "kellenCSopensource" across all components
 - Enhanced course data with authentic video lectures and downloadable materials
 - Improved error handling and null safety in course detail modals
 - Optimized CSS import order to resolve Vite build warnings

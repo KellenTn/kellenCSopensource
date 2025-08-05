@@ -1,6 +1,6 @@
-# Contributing to KellenCS Open Sources
+# Contributing to kellenCSopensource
 
-Thank you for your interest in contributing to KellenCS Open Sources! This guide will help you get started.
+Thank you for your interest in contributing to kellenCSopensource! This guide will help you get started.
 
 ## 🎯 How to Contribute
 
@@ -76,7 +76,7 @@ We're always looking to expand our course collection. Here's how to add new cour
 - Search improvements
 
 **Development Process:**
-1. Check [existing issues](https://github.com/yourusername/kellencs-opensource/issues) or create a new one
+1. Check [existing issues](https://github.com/yourusername/kellenCSopensource/issues) or create a new one
 2. Fork the repository
 3. Create a feature branch: `git checkout -b feature/your-feature-name`
 4. Make your changes following our code standards
@@ -110,8 +110,8 @@ Help improve our documentation:
 2. **Local Development**
    ```bash
    # Clone your fork
-   git clone https://github.com/yourusername/kellencs-opensource.git
-   cd kellencs-opensource
+   git clone https://github.com/yourusername/kellenCSopensource.git
+   cd kellenCSopensource
    
    # Install dependencies
    npm install
@@ -204,7 +204,7 @@ Include screenshots for UI changes
 
 ## 🤔 Questions?
 
-- Create an [issue](https://github.com/yourusername/kellencs-opensource/issues)
+- Create an [issue](https://github.com/yourusername/kellenCSopensource/issues)
 - Check existing documentation
 - Look at similar implementations in the codebase
 
