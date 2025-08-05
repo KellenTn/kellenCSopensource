@@ -52,7 +52,7 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
 
           <TabsContent value="lectures" className="mt-6">
             <div className="grid md:grid-cols-2 gap-4">
-              {course.lectures?.length > 0 ? (
+              {course.lectures && course.lectures.length > 0 ? (
                 course.lectures.map((lecture, index) => (
                   <div
                     key={lecture.id}
@@ -84,7 +84,7 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
           </TabsContent>
 
           <TabsContent value="assignments" className="mt-6">
-            {course.assignments?.length > 0 ? (
+            {course.assignments && course.assignments.length > 0 ? (
               <div className="space-y-4">
                 {course.assignments.map((assignment) => (
                   <div key={assignment.id} className="p-4 border border-slate-200 rounded-lg">
@@ -108,7 +108,7 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
           </TabsContent>
 
           <TabsContent value="resources" className="mt-6">
-            {course.resources?.length > 0 ? (
+            {course.resources && course.resources.length > 0 ? (
               <div className="space-y-4">
                 {course.resources.map((resource) => (
                   <div key={resource.id} className="flex items-center justify-between p-4 border border-slate-200 rounded-lg">

@@ -14,8 +14,8 @@ export function HeroSection() {
             </span>
           </h1>
           <p className="text-xl md:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
-            Access premium computer science, AI, and machine learning courses from top universities. 
-            Watch online, download, and get all assignments for free.
+            Access premium computer science, AI, and machine learning courses from top universities worldwide. 
+            Watch lectures online, download materials, and complete assignments - all completely free and open source.
           </p>
           <div className="flex flex-wrap justify-center gap-4 mb-12">
             <div className="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3">

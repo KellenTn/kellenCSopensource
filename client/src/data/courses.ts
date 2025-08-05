@@ -9,7 +9,7 @@ export const categories = [
 ];
 
 export const stats = {
-  totalCourses: "150+",
-  totalUniversities: "25+",
-  totalHours: "2000+",
+  totalCourses: "200+",
+  totalUniversities: "30+",
+  totalHours: "3000+",
 };

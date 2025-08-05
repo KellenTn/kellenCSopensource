@@ -33,13 +33,16 @@ export class MemStorage implements IStorage {
         title: "Calculus",
         courseCode: "MIT18.01/18.02",
         university: "MIT",
-        instructor: "MIT Faculty",
-        description: "Comprehensive calculus course covering differential and integral calculus with applications.",
+        instructor: "David Jerison",
+        description: "Comprehensive calculus course covering differential and integral calculus with applications to physics and engineering.",
         category: "Mathematics",
         difficulty: "Intermediate",
         duration: "36 lectures",
         rating: 48,
         featured: true,
+        officialUrl: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+        videoUrl: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/video_galleries/part-a-definition-and-basic-rules/",
+        downloadUrl: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/download/",
         imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
         lectures: [
           { id: "1", title: "Limits and Continuity", duration: "50 minutes" },
@@ -64,6 +67,9 @@ export class MemStorage implements IStorage {
         duration: "34 lectures",
         rating: 49,
         featured: true,
+        officialUrl: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+        videoUrl: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/video_galleries/video-lectures/",
+        downloadUrl: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/download/",
         imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
         lectures: [
           { id: "1", title: "Introduction to Vectors", duration: "50 minutes" },
@@ -208,7 +214,10 @@ export class MemStorage implements IStorage {
         duration: "26 lectures",
         rating: 47,
         featured: true,
-        imageUrl: "https://pixabay.com/get/g9e991c4ec0ebc454fd4f352f3aee465a55501ca92a0fdf524a6ac4a320b97f79cf9084acc176b54baab607e61cbcaedd6f055a99df7de08b69fa14ec2375a17a_1280.jpg",
+        officialUrl: "https://cs162.org/",
+        videoUrl: "https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iBDyz-ba4yDskqMDY6A1w_c",
+        downloadUrl: "https://cs162.org/",
+        imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
         lectures: [
           { id: "1", title: "Introduction to Operating Systems", duration: "50 minutes" },
           { id: "2", title: "Processes and Threads", duration: "48 minutes" }
@@ -229,6 +238,9 @@ export class MemStorage implements IStorage {
         duration: "20 lectures",
         rating: 49,
         featured: true,
+        officialUrl: "https://cs229.stanford.edu/",
+        videoUrl: "https://see.stanford.edu/Course/CS229",
+        downloadUrl: "https://cs229.stanford.edu/materials.html",
         imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
         lectures: [
           { id: "1", title: "Introduction to Machine Learning", duration: "50 minutes" },
@@ -321,13 +333,28 @@ export class MemStorage implements IStorage {
     // Populate courses
     coursesData.forEach(course => {
       const id = randomUUID();
-      this.courses.set(id, { ...course, id });
+      this.courses.set(id, { 
+        ...course, 
+        id,
+        instructor: course.instructor || null,
+        videoUrl: course.videoUrl || null,
+        downloadUrl: course.downloadUrl || null,
+        officialUrl: course.officialUrl || null,
+        imageUrl: course.imageUrl || null,
+        lectures: (course.lectures || []) as any[],
+        assignments: (course.assignments || []) as any[],
+        resources: (course.resources || []) as any[]
+      });
     });
 
     // Populate tools
     toolsData.forEach(tool => {
       const id = randomUUID();
-      this.tools.set(id, { ...tool, id });
+      this.tools.set(id, { 
+        ...tool, 
+        id,
+        url: tool.url || null
+      });
     });
   }
 
@@ -363,7 +390,18 @@ export class MemStorage implements IStorage {
 
   async createCourse(insertCourse: InsertCourse): Promise<Course> {
     const id = randomUUID();
-    const course: Course = { ...insertCourse, id };
+    const course: Course = { 
+      ...insertCourse, 
+      id,
+      instructor: insertCourse.instructor || null,
+      videoUrl: insertCourse.videoUrl || null,
+      downloadUrl: insertCourse.downloadUrl || null,
+      officialUrl: insertCourse.officialUrl || null,
+      imageUrl: insertCourse.imageUrl || null,
+      lectures: (insertCourse.lectures || []) as any[],
+      assignments: (insertCourse.assignments || []) as any[],
+      resources: (insertCourse.resources || []) as any[]
+    };
     this.courses.set(id, course);
     return course;
   }
@@ -374,7 +412,11 @@ export class MemStorage implements IStorage {
 
   async createTool(insertTool: InsertTool): Promise<Tool> {
     const id = randomUUID();
-    const tool: Tool = { ...insertTool, id };
+    const tool: Tool = { 
+      ...insertTool, 
+      id,
+      url: insertTool.url || null
+    };
     this.tools.set(id, tool);
     return tool;
   }

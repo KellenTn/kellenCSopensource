@@ -24,7 +24,7 @@ export function Header({ onSearch }: HeaderProps) {
             <div className="flex-shrink-0">
               <h1 className="text-2xl font-bold text-primary-600">
                 <i className="fas fa-graduation-cap mr-2"></i>
-                KellenCS
+                KellenCS Open Sources
               </h1>
             </div>
             <nav className="hidden md:flex space-x-8">
