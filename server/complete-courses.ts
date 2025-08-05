@@ -1829,5 +1829,588 @@ export const completeCourses = [
       { id: "2", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/" },
       { id: "3", title: "Python Tutor", type: "Tool", url: "http://pythontutor.com/" }
     ]
+  },
+
+  // MIT 6.046J: Design and Analysis of Algorithms
+  {
+    title: "Design and Analysis of Algorithms",
+    courseCode: "MIT 6.046J",
+    university: "MIT",
+    instructor: "Erik Demaine, Srini Devadas, Nancy Lynch",
+    description: "Advanced algorithms including graph algorithms, network flows, linear programming, and approximation algorithms.",
+    category: "Programming",
+    difficulty: "Advanced",
+    duration: "24 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+    videoUrl: "https://www.youtube.com/embed/2P-yW7LQr08",
+    downloadUrl: "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/download/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Overview, Interval Scheduling", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/2P-yW7LQr08" },
+      { id: "2", title: "Divide & Conquer: Convex Hull, Median Finding", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/EQg3AG4B0AQ" },
+      { id: "3", title: "Divide & Conquer: FFT", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/iTMn0Kt18tg" },
+      { id: "4", title: "Divide & Conquer: van Emde Boas Trees", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/hmReJCupbNU" },
+      { id: "5", title: "Amortization: Amortized Analysis", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/3MpzavV3Mew" },
+      { id: "6", title: "Randomization: Matrix Multiply, Quicksort", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/cNB2lADK3_s" },
+      { id: "7", title: "Randomization: Skip Lists", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/2g9OSRKJuzM" },
+      { id: "8", title: "Randomization: Universal & Perfect Hashing", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/z0lJ2k0sl1g" },
+      { id: "9", title: "Augmentation: Range Trees", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/xVka6z1hu-I" },
+      { id: "10", title: "Dynamic Programming: Advanced DP", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/krZI60lKPek" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Divide and conquer", files: ["ps1.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Randomized algorithms", files: ["ps2.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Dynamic programming", files: ["ps3.zip"] },
+      { id: "4", title: "Problem Set 4", description: "Network flows", files: ["ps4.zip"] },
+      { id: "5", title: "Problem Set 5", description: "Linear programming", files: ["ps5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Introduction to Algorithms", type: "Book", url: "https://mitpress.mit.edu/books/introduction-algorithms-third-edition" },
+      { id: "2", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/" },
+      { id: "3", title: "Algorithm Visualizations", type: "Tool", url: "https://visualgo.net/" }
+    ]
+  },
+
+  // Stanford CS161: Design and Analysis of Algorithms
+  {
+    title: "Design and Analysis of Algorithms",
+    courseCode: "Stanford CS161",
+    university: "Stanford",
+    instructor: "Tim Roughgarden",
+    description: "Worst and average case analysis. Recurrences and asymptotics. Efficient algorithms for sorting, searching, and selection.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "28 lectures",
+    rating: 47,
+    featured: false,
+    officialUrl: "https://web.stanford.edu/class/cs161/",
+    videoUrl: "https://www.youtube.com/embed/yRM3sc57q0c",
+    downloadUrl: "https://web.stanford.edu/class/cs161/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/yRM3sc57q0c" },
+      { id: "2", title: "Asymptotic Analysis", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/A03oI0znAoc" },
+      { id: "3", title: "Divide and Conquer I", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/rI6EutR5btE" },
+      { id: "4", title: "Divide and Conquer II", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/14M9TgR_A4k" },
+      { id: "5", title: "Master Method", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/6dGUnkLE8i4" },
+      { id: "6", title: "QuickSort I", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ZxVsEv4tB9I" },
+      { id: "7", title: "QuickSort II", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/kFeXwkgnQ9U" },
+      { id: "8", title: "Linear-Time Selection", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/U1bqJjB5egE" },
+      { id: "9", title: "Graphs and BFS", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/s-CYnVz-uh4" },
+      { id: "10", title: "DFS and Topological Sort", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/AfSk24UTFS8" }
+    ],
+    assignments: [
+      { id: "1", title: "Homework 1", description: "Asymptotic analysis", files: ["hw1.pdf"] },
+      { id: "2", title: "Homework 2", description: "Divide and conquer", files: ["hw2.pdf"] },
+      { id: "3", title: "Homework 3", description: "Sorting algorithms", files: ["hw3.pdf"] },
+      { id: "4", title: "Homework 4", description: "Graph algorithms", files: ["hw4.pdf"] },
+      { id: "5", title: "Homework 5", description: "Dynamic programming", files: ["hw5.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://web.stanford.edu/class/cs161/" },
+      { id: "2", title: "Algorithms Illuminated", type: "Book", url: "http://www.algorithmsilluminated.org/" },
+      { id: "3", title: "Coursera Algorithms", type: "MOOC", url: "https://www.coursera.org/specializations/algorithms" }
+    ]
+  },
+
+  // Stanford CS143: Compilers
+  {
+    title: "Compilers",
+    courseCode: "Stanford CS143",
+    university: "Stanford",
+    instructor: "Keith Schwarz",
+    description: "Principles and practices of compilation: lexical analysis, parsing, semantic analysis, code generation.",
+    category: "Programming",
+    difficulty: "Advanced",
+    duration: "20 lectures",
+    rating: 46,
+    featured: false,
+    officialUrl: "https://web.stanford.edu/class/cs143/",
+    videoUrl: "https://www.youtube.com/embed/sm0QcO-HUFg",
+    downloadUrl: "https://web.stanford.edu/class/cs143/",
+    imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/sm0QcO-HUFg" },
+      { id: "2", title: "Lexical Analysis", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/546uPOackb4" },
+      { id: "3", title: "Regular Expressions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/QVdOPY7fJJI" },
+      { id: "4", title: "Context-Free Grammars", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/eI4vgokcvzE" },
+      { id: "5", title: "Top-Down Parsing", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/GjtiEDKK_rw" },
+      { id: "6", title: "Bottom-Up Parsing", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/T_6I0VuZOFg" },
+      { id: "7", title: "Semantic Analysis", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/7-4H3ueBhgU" },
+      { id: "8", title: "Type Checking", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/XVVJl5_waBw" },
+      { id: "9", title: "Code Generation", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/CKCvnqpG0RY" },
+      { id: "10", title: "Runtime Systems", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/l-NHCJITkB8" }
+    ],
+    assignments: [
+      { id: "1", title: "Programming Assignment 1", description: "Lexical analyzer", files: ["pa1.zip"] },
+      { id: "2", title: "Programming Assignment 2", description: "Parser", files: ["pa2.zip"] },
+      { id: "3", title: "Programming Assignment 3", description: "Semantic analyzer", files: ["pa3.zip"] },
+      { id: "4", title: "Programming Assignment 4", description: "Code generator", files: ["pa4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://web.stanford.edu/class/cs143/" },
+      { id: "2", title: "Dragon Book", type: "Book", url: "https://suif.stanford.edu/dragonbook/" },
+      { id: "3", title: "ANTLR", type: "Tool", url: "https://www.antlr.org/" }
+    ]
+  },
+
+  // MIT 6.034: Artificial Intelligence
+  {
+    title: "Artificial Intelligence",
+    courseCode: "MIT 6.034",
+    university: "MIT",
+    instructor: "Patrick Winston",
+    description: "Introduction to representation, problem solving, and learning methods of artificial intelligence.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "30 lectures",
+    rating: 47,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+    videoUrl: "https://www.youtube.com/embed/TjZBTDzGeGg",
+    downloadUrl: "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/download/",
+    imageUrl: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction and Scope", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/TjZBTDzGeGg" },
+      { id: "2", title: "Reasoning: Goal Trees and Problem Solving", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/gGmT7T9Qr9A" },
+      { id: "3", title: "Reasoning: Goal Trees and Rule-Based Expert Systems", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/leXa7EKUPFk" },
+      { id: "4", title: "Search: Depth-First, Hill Climbing, Beam", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/LNFGNfF5tFQ" },
+      { id: "5", title: "Search: Optimal, Branch and Bound, A*", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/gGQ-vAmdAOI" },
+      { id: "6", title: "Search: Games, Minimax, and Alpha-Beta", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/STjW3eH0Cik" },
+      { id: "7", title: "Constraints: Interpreting Line Drawings", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/9_gIqjYKjkI" },
+      { id: "8", title: "Constraints: Search, Domain Reduction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/N_Rl9xqm2pU" },
+      { id: "9", title: "Constraints: Visual Object Recognition", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/7iZ4i2Ai6Mg" },
+      { id: "10", title: "Introduction to Learning, Nearest Neighbors", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/09mb78oiPkA" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Search", files: ["ps1.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Games", files: ["ps2.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Constraint satisfaction", files: ["ps3.zip"] },
+      { id: "4", title: "Problem Set 4", description: "Learning", files: ["ps4.zip"] },
+      { id: "5", title: "Problem Set 5", description: "Neural nets", files: ["ps5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Artificial Intelligence: A Modern Approach", type: "Book", url: "http://aima.cs.berkeley.edu/" },
+      { id: "2", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/" },
+      { id: "3", title: "AI Demos", type: "Software", url: "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/assignments/" }
+    ]
+  },
+
+  // Stanford CS221: Artificial Intelligence
+  {
+    title: "Artificial Intelligence: Principles and Techniques",
+    courseCode: "Stanford CS221",
+    university: "Stanford",
+    instructor: "Percy Liang, Dorsa Sadigh",
+    description: "Principles and techniques that are foundational to the field of artificial intelligence.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "28 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://stanford-cs221.github.io/",
+    videoUrl: "https://www.youtube.com/embed/J8Eh7RqggsU",
+    downloadUrl: "https://stanford-cs221.github.io/",
+    imageUrl: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Overview", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/J8Eh7RqggsU" },
+      { id: "2", title: "Machine Learning 1 - Linear Predictors", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/BXHNlcCh_9o" },
+      { id: "3", title: "Machine Learning 2 - Features and Non-linearity", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/AsSbmKK4lJs" },
+      { id: "4", title: "Machine Learning 3 - Generalization", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/2j_VStCo7Lk" },
+      { id: "5", title: "Search 1 - Dynamic Programming, Uniform Cost Search", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/aIsgJJYrlXk" },
+      { id: "6", title: "Search 2 - A*", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/HEs1ZCvLH2s" },
+      { id: "7", title: "Markov Decision Processes 1 - Value Iteration", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/9g32v7bK3Co" },
+      { id: "8", title: "Markov Decision Processes 2 - Reinforcement Learning", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/HpaHTfY52RQ" },
+      { id: "9", title: "Game Playing 1 - Minimax", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/3-hp7u4vMY8" },
+      { id: "10", title: "Game Playing 2 - Alpha-beta Pruning", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/AJ6O8lXxDZM" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Foundations", files: ["hw1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Machine learning", files: ["hw2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Search", files: ["hw3.zip"] },
+      { id: "4", title: "Assignment 4", description: "CSPs", files: ["hw4.zip"] },
+      { id: "5", title: "Assignment 5", description: "MDPs", files: ["hw5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://stanford-cs221.github.io/" },
+      { id: "2", title: "Course Handouts", type: "PDF", url: "https://stanford-cs221.github.io/lectures/" },
+      { id: "3", title: "Assignments", type: "Code", url: "https://stanford-cs221.github.io/assignments/" }
+    ]
+  },
+
+  // Stanford CS230: Deep Learning
+  {
+    title: "Deep Learning",
+    courseCode: "Stanford CS230",
+    university: "Stanford",
+    instructor: "Andrew Ng, Kian Katanforoosh",
+    description: "Deep learning is one of the most highly sought after skills. You will learn foundations of deep learning.",
+    category: "AI/ML",
+    difficulty: "Advanced",
+    duration: "12 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://cs230.stanford.edu/",
+    videoUrl: "https://www.youtube.com/embed/PySo_6S4ZAg",
+    downloadUrl: "https://cs230.stanford.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Deep Learning Intuition", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/PySo_6S4ZAg" },
+      { id: "2", title: "Adversarial Examples", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/CIfsB_EYsVI" },
+      { id: "3", title: "Full-Cycle Deep Learning Projects", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/JUJNGv_sb4Y" },
+      { id: "4", title: "AI and Healthcare", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/7xR7sH4mzTI" },
+      { id: "5", title: "Deep Learning Strategy", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/F1ka6a13S9I" },
+      { id: "6", title: "Interpretability of Neural Networks", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/mNYYeDAEGaE" },
+      { id: "7", title: "Convolutional Neural Networks", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/ArPaAX_PhIs" },
+      { id: "8", title: "Recurrent Neural Networks", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/_JNOvUJB8jM" },
+      { id: "9", title: "Autoencoders", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/7mRfwaGGAPg" },
+      { id: "10", title: "Generative Adversarial Networks", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/5WoItGTWV54" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Neural networks basics", files: ["assignment1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Convolutional neural networks", files: ["assignment2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Sequence models", files: ["assignment3.zip"] },
+      { id: "4", title: "Final Project", description: "Deep learning capstone", files: ["final_project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://cs230.stanford.edu/" },
+      { id: "2", title: "Deep Learning Book", type: "Book", url: "https://www.deeplearningbook.org/" },
+      { id: "3", title: "TensorFlow", type: "Framework", url: "https://www.tensorflow.org/" }
+    ]
+  },
+
+  // Web Development - CS50's Web Programming
+  {
+    title: "CS50's Web Programming with Python and JavaScript",
+    courseCode: "CS50W",
+    university: "Harvard",
+    instructor: "Brian Yu",
+    description: "Design and implementation of web applications with Python, JavaScript, and SQL using Django, React, and Bootstrap.",
+    category: "Web Development",
+    difficulty: "Intermediate",
+    duration: "7 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://cs50.harvard.edu/web/",
+    videoUrl: "https://www.youtube.com/embed/vzGllw18DkA",
+    downloadUrl: "https://cs50.harvard.edu/web/",
+    imageUrl: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "HTML, CSS", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/vzGllw18DkA" },
+      { id: "2", title: "Git", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/MJUJ4wbFm_A" },
+      { id: "3", title: "Python", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/nLRL_NcnK-4" },
+      { id: "4", title: "Django", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/w8q0C-C1js4" },
+      { id: "5", title: "SQL, Models, and Migrations", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/YzP164YANAU" },
+      { id: "6", title: "JavaScript", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/Uts4H7-ktt8" },
+      { id: "7", title: "User Interfaces", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/x_c8pTW8ZUc" },
+      { id: "8", title: "Testing, CI/CD", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/4dGi1qlvT9E" },
+      { id: "9", title: "Scalability and Security", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/IEWjKV_1GgU" }
+    ],
+    assignments: [
+      { id: "1", title: "Project 0", description: "Search", files: ["project0.zip"] },
+      { id: "2", title: "Project 1", description: "Wiki", files: ["project1.zip"] },
+      { id: "3", title: "Project 2", description: "Commerce", files: ["project2.zip"] },
+      { id: "4", title: "Project 3", description: "Mail", files: ["project3.zip"] },
+      { id: "5", title: "Final Project", description: "Capstone", files: ["final_project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://cs50.harvard.edu/web/" },
+      { id: "2", title: "Django Documentation", type: "Website", url: "https://docs.djangoproject.com/" },
+      { id: "3", title: "React Documentation", type: "Website", url: "https://reactjs.org/docs/" }
+    ]
+  },
+
+  // MIT 6.858: Computer Systems Security
+  {
+    title: "Computer Systems Security",
+    courseCode: "MIT 6.858",
+    university: "MIT",
+    instructor: "Nickolai Zeldovich",
+    description: "Design and implementation of secure computer systems covering attacks, defenses, and applications.",
+    category: "Security",
+    difficulty: "Advanced",
+    duration: "25 lectures",
+    rating: 47,
+    featured: true,
+    officialUrl: "https://css.csail.mit.edu/6.858/",
+    videoUrl: "https://www.youtube.com/embed/GqmQg-cszw4",
+    downloadUrl: "https://css.csail.mit.edu/6.858/",
+    imageUrl: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/GqmQg-cszw4" },
+      { id: "2", title: "Control Hijacking Attacks", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/6bwzNg5qQ0o" },
+      { id: "3", title: "Buffer Overflow Exploits and Defenses", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/1S0aBV-Waeo" },
+      { id: "4", title: "Privilege Separation", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/6SIJmoE9L9g" },
+      { id: "5", title: "Gunboat", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/rNNpRWyR6ek" },
+      { id: "6", title: "Capabilities", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/dGDhWKbk9cM" },
+      { id: "7", title: "Native Client", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/5-hpKCjfGRY" },
+      { id: "8", title: "Web Security Model", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/chkFBigodIw" },
+      { id: "9", title: "Securing Web Applications", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/WlmKwIe9z1Q" },
+      { id: "10", title: "Symbolic Execution", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/yRVZPvHYHzw" }
+    ],
+    assignments: [
+      { id: "1", title: "Lab 1", description: "Buffer overflows", files: ["lab1.zip"] },
+      { id: "2", title: "Lab 2", description: "Web application security", files: ["lab2.zip"] },
+      { id: "3", title: "Lab 3", description: "Symbolic execution", files: ["lab3.zip"] },
+      { id: "4", title: "Lab 4", description: "Browser security", files: ["lab4.zip"] },
+      { id: "5", title: "Lab 5", description: "Privilege separation", files: ["lab5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://css.csail.mit.edu/6.858/" },
+      { id: "2", title: "Security Engineering", type: "Book", url: "https://www.cl.cam.ac.uk/~rja14/book.html" },
+      { id: "3", title: "Course Papers", type: "PDF", url: "https://css.csail.mit.edu/6.858/readings/" }
+    ]
+  },
+
+  // UCB CS162: Operating Systems
+  {
+    title: "Operating Systems and System Programming",
+    courseCode: "UCB CS162",
+    university: "UC Berkeley",
+    instructor: "John Kubiatowicz",
+    description: "Basic concepts of operating systems and system programming including processes, threads, synchronization, and file systems.",
+    category: "Systems",
+    difficulty: "Intermediate",
+    duration: "28 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://cs162.org/",
+    videoUrl: "https://www.youtube.com/embed/feAOZuID1HM",
+    downloadUrl: "https://cs162.org/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "What is an Operating System?", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/feAOZuID1HM" },
+      { id: "2", title: "Four Fundamental OS Concepts", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/YZJ_wLtNHfw" },
+      { id: "3", title: "Abstractions 1: Threads and Processes", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/s-MEK7-2rOw" },
+      { id: "4", title: "Abstractions 2: Files and I/O", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/l58Y4-iOsfw" },
+      { id: "5", title: "Cooperating Processes and Threads", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/Db_bKlqsLcw" },
+      { id: "6", title: "Synchronization 1: Mutual Exclusion", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/YdIjhEekWjg" },
+      { id: "7", title: "Synchronization 2: Semaphores and Monitors", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/ukM_zzrIeXs" },
+      { id: "8", title: "Scheduling 1", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/cJ3YMJxPqE4" },
+      { id: "9", title: "Scheduling 2", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/l_SMLGu4Q0k" },
+      { id: "10", title: "Address Translation", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/8WkWb_7tKDQ" }
+    ],
+    assignments: [
+      { id: "1", title: "Project 1", description: "Threads", files: ["project1.zip"] },
+      { id: "2", title: "Project 2", description: "User programs", files: ["project2.zip"] },
+      { id: "3", title: "Project 3", description: "File systems", files: ["project3.zip"] },
+      { id: "4", title: "Project 4", description: "Networking", files: ["project4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://cs162.org/" },
+      { id: "2", title: "Operating System Concepts", type: "Book", url: "https://os-book.com/" },
+      { id: "3", title: "Pintos", type: "Software", url: "https://pintos-os.org/" }
+    ]
+  },
+
+  // MIT 6.828: Operating System Engineering
+  {
+    title: "Operating System Engineering",
+    courseCode: "MIT 6.828",
+    university: "MIT",
+    instructor: "Frans Kaashoek, Robert Morris",
+    description: "Study of the design and implementation of operating systems through hands-on experience.",
+    category: "Systems",
+    difficulty: "Advanced",
+    duration: "24 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://pdos.csail.mit.edu/6.828/",
+    videoUrl: "https://www.youtube.com/embed/tc4ROCJYbm0",
+    downloadUrl: "https://pdos.csail.mit.edu/6.828/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Operating systems", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/tc4ROCJYbm0" },
+      { id: "2", title: "PC hardware and x86", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/kBuuvIy6_4w" },
+      { id: "3", title: "C and gdb", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/qhshSGWlq9U" },
+      { id: "4", title: "Shell and OS organization", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/6K7ZLudGhZk" },
+      { id: "5", title: "Isolation mechanisms", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/VfSyRGNHNBk" },
+      { id: "6", title: "Virtual memory", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/f1Hpjty3TT8" },
+      { id: "7", title: "System calls, interrupts, exceptions", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/iN0LvSN4tG0" },
+      { id: "8", title: "Multiprocessors and locking", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/7VcpXJlJ8TM" },
+      { id: "9", title: "Processes and switching", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/z-YMC7FXBbM" },
+      { id: "10", title: "sleep&wakeup", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/xTzztXXeK2k" }
+    ],
+    assignments: [
+      { id: "1", title: "Lab 1", description: "Booting a PC", files: ["lab1.zip"] },
+      { id: "2", title: "Lab 2", description: "Memory management", files: ["lab2.zip"] },
+      { id: "3", title: "Lab 3", description: "User environments", files: ["lab3.zip"] },
+      { id: "4", title: "Lab 4", description: "Preemptive multitasking", files: ["lab4.zip"] },
+      { id: "5", title: "Lab 5", description: "File system", files: ["lab5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://pdos.csail.mit.edu/6.828/" },
+      { id: "2", title: "xv6 OS", type: "Code", url: "https://github.com/mit-pdos/xv6-public" },
+      { id: "3", title: "Book", type: "Book", url: "https://pdos.csail.mit.edu/6.828/2018/xv6/book-rev11.pdf" }
+    ]
+  },
+
+  // UCB CS186: Database Systems
+  {
+    title: "Introduction to Database Systems",
+    courseCode: "UCB CS186",
+    university: "UC Berkeley",
+    instructor: "Joe Hellerstein, Joshua Hug",
+    description: "Access methods and file systems to facilitate data access. Hierarchical, network, relational, and object-oriented data models.",
+    category: "Systems",
+    difficulty: "Intermediate",
+    duration: "28 lectures",
+    rating: 47,
+    featured: false,
+    officialUrl: "https://cs186berkeley.net/",
+    videoUrl: "https://www.youtube.com/embed/1WmjNa1G_6U",
+    downloadUrl: "https://cs186berkeley.net/",
+    imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/1WmjNa1G_6U" },
+      { id: "2", title: "SQL I", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/swR3GGQ7WMQ" },
+      { id: "3", title: "SQL II", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/1mNP2f5x8aI" },
+      { id: "4", title: "Disks, Buffers, Files", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/1D81vXw2T_w" },
+      { id: "5", title: "B+ Trees", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/aZjYr87r1b8" },
+      { id: "6", title: "Hash Tables", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/UzHl2VzyZS4" },
+      { id: "7", title: "Sorting", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/ut70AWxlmJA" },
+      { id: "8", title: "Relational Algebra", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/yWVGHaOSQ9E" },
+      { id: "9", title: "Iterators and Joins", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/g-jQRK6DCU8" },
+      { id: "10", title: "Query Optimization", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/9XlUPgEDwbM" }
+    ],
+    assignments: [
+      { id: "1", title: "Project 1", description: "SQL", files: ["proj1.zip"] },
+      { id: "2", title: "Project 2", description: "B+ Trees", files: ["proj2.zip"] },
+      { id: "3", title: "Project 3", description: "Joins and Query Optimization", files: ["proj3.zip"] },
+      { id: "4", title: "Project 4", description: "Concurrency", files: ["proj4.zip"] },
+      { id: "5", title: "Project 5", description: "Recovery", files: ["proj5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://cs186berkeley.net/" },
+      { id: "2", title: "Database System Concepts", type: "Book", url: "https://www.db-book.com/" },
+      { id: "3", title: "PostgreSQL", type: "Software", url: "https://www.postgresql.org/" }
+    ]
+  },
+
+  // Stanford CS144: Introduction to Computer Networking
+  {
+    title: "Introduction to Computer Networking",
+    courseCode: "Stanford CS144",
+    university: "Stanford",
+    instructor: "Nick McKeown, Philip Levis",
+    description: "Principles and practice of computer networks, focusing on the Internet's architecture and protocols.",
+    category: "Systems",
+    difficulty: "Intermediate",
+    duration: "20 lectures",
+    rating: 47,
+    featured: false,
+    officialUrl: "https://cs144.github.io/",
+    videoUrl: "https://www.youtube.com/embed/r2WZgdB-dQY",
+    downloadUrl: "https://cs144.github.io/",
+    imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Internet and IP Introduction", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/r2WZgdB-dQY" },
+      { id: "2", title: "Four Layer Internet Model", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/nh8jotFHHCU" },
+      { id: "3", title: "Internet Protocol", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/o8eYpt7lQU0" },
+      { id: "4", title: "Address Resolution Protocol", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/tXzKjtRoWHQ" },
+      { id: "5", title: "Longest Prefix Match", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/JIrTOxgqFws" },
+      { id: "6", title: "Address Translation", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/TexLzaJ2zfI" },
+      { id: "7", title: "ICMP", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/DiuP6orsW7w" },
+      { id: "8", title: "End to End Principle", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/KvdCLZKBPpo" },
+      { id: "9", title: "Error Detection", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/kQxSGChcQ2Y" },
+      { id: "10", title: "Finite State Machines", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/Z8VCu-p8C1o" }
+    ],
+    assignments: [
+      { id: "1", title: "Lab 0", description: "Networking warmup", files: ["lab0.zip"] },
+      { id: "2", title: "Lab 1", description: "Stitching substrings", files: ["lab1.zip"] },
+      { id: "3", title: "Lab 2", description: "TCP receiver", files: ["lab2.zip"] },
+      { id: "4", title: "Lab 3", description: "TCP sender", files: ["lab3.zip"] },
+      { id: "5", title: "Lab 4", description: "Network interface", files: ["lab4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://cs144.github.io/" },
+      { id: "2", title: "Computer Networking: A Top-Down Approach", type: "Book", url: "https://gaia.cs.umass.edu/kurose_ross/index.html" },
+      { id: "3", title: "Wireshark", type: "Tool", url: "https://www.wireshark.org/" }
+    ]
+  },
+
+  // Stanford CS231n: Computer Vision
+  {
+    title: "Convolutional Neural Networks for Visual Recognition",
+    courseCode: "Stanford CS231n",
+    university: "Stanford",
+    instructor: "Fei-Fei Li, Justin Johnson, Serena Yeung",
+    description: "Computer vision using deep learning. Covers convolutional neural networks and their applications to visual recognition tasks.",
+    category: "AI/ML",
+    difficulty: "Advanced",
+    duration: "16 lectures",
+    rating: 50,
+    featured: true,
+    officialUrl: "http://cs231n.stanford.edu/",
+    videoUrl: "https://www.youtube.com/embed/vT1JzLTH4G4",
+    downloadUrl: "http://cs231n.stanford.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction to CNNs for Visual Recognition", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/vT1JzLTH4G4" },
+      { id: "2", title: "Image Classification", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/OoUX-nOEjG0" },
+      { id: "3", title: "Loss Functions and Optimization", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/h7iBpEHGVNc" },
+      { id: "4", title: "Introduction to Neural Networks", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/d14TUNcbn1k" },
+      { id: "5", title: "Convolutional Neural Networks", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/bNb2fEVKeEo" },
+      { id: "6", title: "Training Neural Networks I", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/wEoyxE0GP2M" },
+      { id: "7", title: "Training Neural Networks II", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/9lqxkgOJKPc" },
+      { id: "8", title: "Deep Learning Software", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/6SlgtELqOWc" },
+      { id: "9", title: "CNN Architectures", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/DAOcjicFr1Y" },
+      { id: "10", title: "Recurrent Neural Networks", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/6niqTuYFZLQ" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Image classification, kNN, SVM, softmax", files: ["assignment1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Neural networks, backpropagation", files: ["assignment2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Convolutional neural networks", files: ["assignment3.zip"] },
+      { id: "4", title: "Final Project", description: "Open-ended computer vision project", files: ["final_project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "http://cs231n.stanford.edu/" },
+      { id: "2", title: "Course Notes", type: "PDF", url: "http://cs231n.github.io/" },
+      { id: "3", title: "PyTorch", type: "Framework", url: "https://pytorch.org/" }
+    ]
+  },
+
+  // Stanford CS224n: Natural Language Processing
+  {
+    title: "Natural Language Processing with Deep Learning",
+    courseCode: "Stanford CS224n",
+    university: "Stanford",
+    instructor: "Christopher Manning",
+    description: "Methods for processing human language information and the underlying computational properties of natural languages.",
+    category: "AI/ML",
+    difficulty: "Advanced",
+    duration: "20 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "http://web.stanford.edu/class/cs224n/",
+    videoUrl: "https://www.youtube.com/embed/8rXD5-xhemo",
+    downloadUrl: "http://web.stanford.edu/class/cs224n/",
+    imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction and Word Vectors", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/8rXD5-xhemo" },
+      { id: "2", title: "Word Vectors and Word Senses", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/kEMJRjEdNzM" },
+      { id: "3", title: "Neural Networks", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/8CWyBNX6eDo" },
+      { id: "4", title: "Backpropagation", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/yLYHDSv-288" },
+      { id: "5", title: "Linguistic Structure: Dependency Parsing", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/nC9_RfjYwqA" },
+      { id: "6", title: "Language Models and RNNs", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/iWea12EAu6U" },
+      { id: "7", title: "Vanishing Gradients, Fancy RNNs", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/QEw0qEa0E50" },
+      { id: "8", title: "Translation, Seq2Seq, Attention", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/XXtpJxZBa2c" },
+      { id: "9", title: "Practical Tips for Projects", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/fyqm8fRDgl0" },
+      { id: "10", title: "Question Answering", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/yIdF-17HwSk" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Exploring word vectors", files: ["a1.zip"] },
+      { id: "2", title: "Assignment 2", description: "word2vec", files: ["a2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Dependency parsing", files: ["a3.zip"] },
+      { id: "4", title: "Assignment 4", description: "Neural machine translation", files: ["a4.zip"] },
+      { id: "5", title: "Assignment 5", description: "Character-level language model", files: ["a5.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "http://web.stanford.edu/class/cs224n/" },
+      { id: "2", title: "Course Notes", type: "PDF", url: "http://web.stanford.edu/class/cs224n/readings/" },
+      { id: "3", title: "PyTorch", type: "Framework", url: "https://pytorch.org/" }
+    ]
   }
 ];
