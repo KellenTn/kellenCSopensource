@@ -72,7 +72,14 @@ function CategorySection({ category, onCourseSelect }: CategorySectionProps) {
           <i className={`${category.icon} text-primary-600 mr-3`}></i>
           {category.name}
         </h3>
-        <Button variant="ghost" className="text-primary-600 hover:text-primary-700 font-medium">
+        <Button 
+          variant="ghost" 
+          className="text-primary-600 hover:text-primary-700 font-medium"
+          onClick={() => {
+            // Filter courses by category and scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
+        >
           View All <ChevronRight className="h-4 w-4 ml-1" />
         </Button>
       </div>

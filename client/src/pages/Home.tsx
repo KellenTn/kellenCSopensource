@@ -71,9 +71,15 @@ export default function Home() {
             activeCategory={activeCategory}
             onCategoryChange={setActiveCategory}
           />
-          <FeaturedCourses onCourseSelect={handleCourseSelect} />
-          <CourseCategories onCourseSelect={handleCourseSelect} />
-          <ToolsSection />
+          <section id="courses">
+            <FeaturedCourses onCourseSelect={handleCourseSelect} />
+          </section>
+          <section id="categories">
+            <CourseCategories onCourseSelect={handleCourseSelect} />
+          </section>
+          <section id="tools">
+            <ToolsSection />
+          </section>
         </>
       )}
       

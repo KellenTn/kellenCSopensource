@@ -53,7 +53,11 @@ export function ToolsSection() {
                 </div>
                 <h3 className="text-lg font-semibold text-slate-900 mb-2">{tool.name}</h3>
                 <p className="text-slate-600 text-sm mb-4">{tool.description}</p>
-                <Button variant="ghost" className="text-primary-600 hover:text-primary-700 font-medium text-sm p-0">
+                <Button 
+                  variant="ghost" 
+                  className="text-primary-600 hover:text-primary-700 font-medium text-sm p-0"
+                  onClick={() => window.open(tool.url || 'https://github.com/yourusername/kellencs-opensource/wiki', '_blank')}
+                >
                   Learn More <ChevronRight className="h-4 w-4 ml-1" />
                 </Button>
               </CardContent>

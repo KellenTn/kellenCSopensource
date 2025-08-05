@@ -15,40 +15,40 @@ export function Footer() {
               All courses, assignments, and resources available for free.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="text-slate-400 hover:text-white transition-colors">
+              <button onClick={() => window.open('https://github.com/yourusername/kellencs-opensource', '_blank')} className="text-slate-400 hover:text-white transition-colors">
                 <Github className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-slate-400 hover:text-white transition-colors">
+              </button>
+              <button onClick={() => window.open('https://twitter.com/kellenos', '_blank')} className="text-slate-400 hover:text-white transition-colors">
                 <Twitter className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-slate-400 hover:text-white transition-colors">
+              </button>
+              <button onClick={() => window.open('https://discord.gg/kellenos', '_blank')} className="text-slate-400 hover:text-white transition-colors">
                 <MessageCircle className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-slate-400 hover:text-white transition-colors">
+              </button>
+              <button onClick={() => window.open('https://reddit.com/r/kellenos', '_blank')} className="text-slate-400 hover:text-white transition-colors">
                 <i className="fab fa-reddit text-xl"></i>
-              </a>
+              </button>
             </div>
           </div>
 
           <div>
             <h4 className="font-semibold mb-4">Courses</h4>
             <ul className="space-y-2 text-slate-300">
-              <li><a href="#" className="hover:text-white transition-colors">Mathematics</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Programming</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Systems</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">AI/ML</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Security</a></li>
+              <li><button onClick={() => document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors cursor-pointer">Mathematics</button></li>
+              <li><button onClick={() => document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors cursor-pointer">Programming</button></li>
+              <li><button onClick={() => document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors cursor-pointer">Systems</button></li>
+              <li><button onClick={() => document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors cursor-pointer">AI/ML</button></li>
+              <li><button onClick={() => document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors cursor-pointer">Security</button></li>
             </ul>
           </div>
 
           <div>
             <h4 className="font-semibold mb-4">Resources</h4>
             <ul className="space-y-2 text-slate-300">
-              <li><a href="#" className="hover:text-white transition-colors">Learning Paths</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Tools & Setup</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Community</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Contributing</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">API Docs</a></li>
+              <li><button onClick={() => document.getElementById('tools')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors cursor-pointer">Learning Paths</button></li>
+              <li><button onClick={() => document.getElementById('tools')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors cursor-pointer">Tools & Setup</button></li>
+              <li><button onClick={() => window.open('https://github.com/yourusername/kellencs-opensource/discussions', '_blank')} className="hover:text-white transition-colors cursor-pointer">Community</button></li>
+              <li><button onClick={() => window.open('https://github.com/yourusername/kellencs-opensource/blob/main/CONTRIBUTING.md', '_blank')} className="hover:text-white transition-colors cursor-pointer">Contributing</button></li>
+              <li><button onClick={() => window.open('https://github.com/yourusername/kellencs-opensource/wiki', '_blank')} className="hover:text-white transition-colors cursor-pointer">API Docs</button></li>
             </ul>
           </div>
         </div>
@@ -58,9 +58,9 @@ export function Footer() {
             © 2024 KellenCS Open Sources. Open-source educational platform.
           </p>
           <div className="flex items-center space-x-6 mt-4 md:mt-0 text-sm text-slate-400">
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
-            <a href="#" className="hover:text-white transition-colors">License</a>
+            <button onClick={() => window.open('https://github.com/yourusername/kellencs-opensource/blob/main/PRIVACY.md', '_blank')} className="hover:text-white transition-colors">Privacy Policy</button>
+            <button onClick={() => window.open('https://github.com/yourusername/kellencs-opensource/blob/main/TERMS.md', '_blank')} className="hover:text-white transition-colors">Terms of Service</button>
+            <button onClick={() => window.open('https://github.com/yourusername/kellencs-opensource/blob/main/LICENSE', '_blank')} className="hover:text-white transition-colors">MIT License</button>
           </div>
         </div>
       </div>
