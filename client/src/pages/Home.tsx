@@ -1,28 +1,24 @@
 import { useState } from "react";
+import { useQuery } from "@tanstack/react-query";
 import { Course } from "@shared/schema";
-import { DashboardLayout } from "../components/DashboardLayout";
-import { CourseDetailModal } from "../components/CourseDetailModal";
+import { YouTubePlaylistLayout } from "@/components/YouTubePlaylistLayout";
 
 export default function Home() {
-  const [selectedCourse, setSelectedCourse] = useState<Course | null>(null);
+  const { data: allCourses } = useQuery<Course[]>({
+    queryKey: ["/api/courses"],
+  });
 
-  const handleCourseSelect = (course: Course) => {
-    setSelectedCourse(course);
-  };
+  const { data: featuredCourses } = useQuery<Course[]>({
+    queryKey: ["/api/courses/featured"],
+  });
 
-  const handleCloseModal = () => {
-    setSelectedCourse(null);
-  };
+  // Start with first featured course or first course
+  const defaultCourse = featuredCourses?.[0] || allCourses?.[0];
 
   return (
-    <>
-      <DashboardLayout onCourseSelect={handleCourseSelect} />
-      
-      <CourseDetailModal
-        course={selectedCourse}
-        open={!!selectedCourse}
-        onClose={handleCloseModal}
-      />
-    </>
+    <YouTubePlaylistLayout 
+      defaultCourse={defaultCourse}
+      allCourses={allCourses || []}
+    />
   );
 }
