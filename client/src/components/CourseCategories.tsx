@@ -6,19 +6,31 @@ import { ChevronRight } from "lucide-react";
 
 interface CourseCategoriesProps {
   onCourseSelect: (course: Course) => void;
+  activeCategory?: string;
 }
 
-export function CourseCategories({ onCourseSelect }: CourseCategoriesProps) {
-  const categories = [
+export function CourseCategories({ onCourseSelect, activeCategory = "all" }: CourseCategoriesProps) {
+  // Filter categories based on active selection
+  const allCategories = [
     { name: "Mathematics", icon: "fas fa-calculator" },
     { name: "Programming", icon: "fas fa-code" },
-    { name: "AI/ML", icon: "fas fa-brain" }
+    { name: "Systems", icon: "fas fa-microchip" },
+    { name: "AI/ML", icon: "fas fa-brain" },
+    { name: "Graphics", icon: "fas fa-cube" },
+    { name: "Web Development", icon: "fas fa-globe" },
+    { name: "Security", icon: "fas fa-shield-alt" }
   ];
+  
+  const categories = activeCategory === "all" 
+    ? allCategories.slice(0, 3) // Show first 3 categories for "all"
+    : allCategories.filter(cat => cat.name === activeCategory);
 
   return (
     <section className="bg-slate-100 py-16" id="categories">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-bold text-slate-900 mb-12 text-center">Course Categories</h2>
+        <h2 className="text-3xl font-bold text-slate-900 mb-12 text-center">
+          {activeCategory === "all" ? "Course Categories" : `${activeCategory} Courses`}
+        </h2>
         
         {categories.map((category) => (
           <CategorySection

@@ -32,6 +32,16 @@ export default function Home() {
     setSelectedCourse(null);
   };
 
+  const handleCategoryChange = (category: string) => {
+    setActiveCategory(category);
+    // Scroll to categories section when category changes
+    if (category !== "all") {
+      setTimeout(() => {
+        document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' });
+      }, 100);
+    }
+  };
+
   return (
     <div className="min-h-screen bg-slate-50">
       <Header onSearch={handleSearch} />
@@ -69,13 +79,16 @@ export default function Home() {
           <HeroSection />
           <CategoryNavigation 
             activeCategory={activeCategory}
-            onCategoryChange={setActiveCategory}
+            onCategoryChange={handleCategoryChange}
           />
           <section id="courses">
             <FeaturedCourses onCourseSelect={handleCourseSelect} />
           </section>
           <section id="categories">
-            <CourseCategories onCourseSelect={handleCourseSelect} />
+            <CourseCategories 
+              onCourseSelect={handleCourseSelect} 
+              activeCategory={activeCategory}
+            />
           </section>
           <section id="tools">
             <ToolsSection />

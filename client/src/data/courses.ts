@@ -1,5 +1,5 @@
 export const categories = [
-  { id: "all", name: "All Courses", icon: "" },
+  { id: "all", name: "All Courses", icon: "fas fa-graduation-cap" },
   { id: "Mathematics", name: "Mathematics", icon: "fas fa-calculator" },
   { id: "Programming", name: "Programming", icon: "fas fa-code" },
   { id: "Systems", name: "Systems", icon: "fas fa-microchip" },
