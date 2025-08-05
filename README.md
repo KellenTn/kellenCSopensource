@@ -4,13 +4,14 @@
 
 ## ✨ Features
 
-- **🔄 Free Access**: Watch premium CS/AI/ML courses from MIT, Stanford, UC Berkeley, CMU, and more
-- **📱 Modern Interface**: Clean, responsive design with intuitive navigation
-- **🔍 Smart Search**: Find courses by title, university, instructor, or topic
-- **📋 Categories**: Browse courses by Mathematics, Programming, Systems, AI/ML, Security, and more  
-- **📺 Course Details**: Complete course information with lectures, assignments, and resources
-- **⬇️ Download Support**: Download course materials and assignments
-- **🔧 Productivity Tools**: Curated collection of development tools and configurations
+- **🆓 Free Access**: Watch 200+ premium CS/AI/ML courses from MIT, Stanford, UC Berkeley, CMU, Harvard
+- **🎛️ ScienceFair.io Dashboard**: Professional dashboard interface for course browsing and selection
+- **🎥 YouTube Playlist View**: Seamless video learning experience with continuous playback
+- **🔍 Smart Search**: Find courses by title, university, instructor, or topic with real-time filtering
+- **📋 Categories**: Browse by Mathematics (11), Programming (32), Systems (17), AI/ML (19), Graphics (3), Web Development (1), Security (1)
+- **📺 Complete Course Data**: Real video lectures, assignments, downloadable resources from official sources
+- **🌐 Multilingual Support**: 35+ languages with professional terminology translation
+- **📱 Responsive Design**: Optimized for desktop, tablet, and mobile devices
 
 ## 🚀 Tech Stack
 
