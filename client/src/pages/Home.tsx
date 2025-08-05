@@ -5,7 +5,7 @@ import { Header } from "@/components/Header";
 import { HeroSection } from "@/components/HeroSection";
 import { CategoryNavigation } from "@/components/CategoryNavigation";
 import { FeaturedCourses } from "@/components/FeaturedCourses";
-import { CourseCategories } from "@/components/CourseCategories";
+import { ProfessionalCategories } from "@/components/ProfessionalCategories";
 import { CourseDetailModal } from "@/components/CourseDetailModal";
 import { ToolsSection } from "@/components/ToolsSection";
 import { Footer } from "@/components/Footer";
@@ -77,18 +77,15 @@ export default function Home() {
       ) : (
         <>
           <HeroSection />
+          <section id="categories">
+            <ProfessionalCategories onCourseSelect={handleCourseSelect} />
+          </section>
           <CategoryNavigation 
             activeCategory={activeCategory}
             onCategoryChange={handleCategoryChange}
           />
           <section id="courses">
             <FeaturedCourses onCourseSelect={handleCourseSelect} />
-          </section>
-          <section id="categories">
-            <CourseCategories 
-              onCourseSelect={handleCourseSelect} 
-              activeCategory={activeCategory}
-            />
           </section>
           <section id="tools">
             <ToolsSection />
