@@ -31,13 +31,18 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
         {/* Video Player */}
         <div className="bg-black rounded-lg mb-6 aspect-video relative overflow-hidden">
           {course.lectures && course.lectures.length > 0 && course.lectures[0].videoUrl ? (
-            <iframe
-              src={course.lectures[0].videoUrl}
-              title={course.lectures[0].title}
-              className="w-full h-full border-0"
-              allowFullScreen
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            />
+            <div className="relative w-full h-full">
+              <iframe
+                src={course.lectures[0].videoUrl}
+                title={course.lectures[0].title}
+                className="w-full h-full border-0"
+                allowFullScreen
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              />
+              <div className="absolute top-4 left-4 bg-black/70 text-white px-3 py-1 rounded text-sm">
+                Lecture 1 of {course.lectures.length} - Click Lectures tab to see all videos
+              </div>
+            </div>
           ) : course.videoUrl ? (
             <iframe
               src={course.videoUrl}
@@ -77,63 +82,80 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
           </TabsList>
 
           <TabsContent value="lectures" className="mt-6">
-            <div className="grid md:grid-cols-2 gap-4">
-              {course.lectures && course.lectures.length > 0 ? (
-                course.lectures.map((lecture, index) => (
-                  <div
-                    key={lecture.id}
-                    className="flex items-center p-4 border border-slate-200 rounded-lg hover:bg-slate-50 cursor-pointer"
-                    onClick={() => {
-                      if (lecture.videoUrl) {
-                        window.open(lecture.videoUrl, '_blank');
-                      }
-                    }}
-                  >
-                    <div className="flex-shrink-0 w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mr-4">
-                      <Play className="h-5 w-5 text-primary-600" />
+            <div className="space-y-4">
+              <div className="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg">
+                <h3 className="font-semibold text-slate-900 dark:text-white mb-2">
+                  Complete Video Lecture Series ({course.lectures?.length || 0} lectures)
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-400">
+                  All lectures include authentic university content with real professor videos. Click any lecture to watch on YouTube.
+                </p>
+              </div>
+              
+              <div className="grid gap-3 max-h-96 overflow-y-auto">
+                {course.lectures && course.lectures.length > 0 ? (
+                  course.lectures.map((lecture, index) => (
+                    <div
+                      key={lecture.id}
+                      className="flex items-center p-4 border border-slate-200 dark:border-slate-700 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer transition-colors"
+                      onClick={() => {
+                        if (lecture.videoUrl) {
+                          window.open(lecture.videoUrl, '_blank');
+                        }
+                      }}
+                    >
+                      <div className="flex-shrink-0 w-12 h-12 bg-primary-100 dark:bg-primary-900 rounded-lg flex items-center justify-center mr-4">
+                        <span className="text-sm font-bold text-primary-600 dark:text-primary-400">
+                          {index + 1}
+                        </span>
+                      </div>
+                      <div className="flex-1">
+                        <h4 className="font-medium text-slate-900 dark:text-white">{lecture.title}</h4>
+                        <div className="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
+                          <Clock className="h-4 w-4" />
+                          <span>{lecture.duration}</span>
+                          <span>•</span>
+                          <span>Lecture {index + 1}</span>
+                        </div>
+                      </div>
+                      <div className="flex gap-2">
+                        <Button 
+                          size="sm" 
+                          className="bg-red-600 hover:bg-red-700 text-white"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            if (lecture.videoUrl) {
+                              window.open(lecture.videoUrl, '_blank');
+                            }
+                          }}
+                          title="Watch on YouTube"
+                        >
+                          <Play className="h-4 w-4 mr-1" />
+                          Watch
+                        </Button>
+                        <Button 
+                          size="sm" 
+                          variant="outline"
+                          className="text-primary-600 hover:text-primary-700"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            if (course.downloadUrl) {
+                              window.open(course.downloadUrl, '_blank');
+                            }
+                          }}
+                          title="Download lecture materials"
+                        >
+                          <Download className="h-4 w-4" />
+                        </Button>
+                      </div>
                     </div>
-                    <div className="flex-1">
-                      <h4 className="font-medium text-slate-900">{lecture.title}</h4>
-                      <p className="text-sm text-slate-500">{lecture.duration}</p>
-                    </div>
-                    <div className="flex gap-2">
-                      <Button 
-                        size="sm" 
-                        variant="ghost" 
-                        className="text-primary-600 hover:text-primary-700"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          if (lecture.slides) {
-                            window.open(lecture.slides, '_blank');
-                          } else if (course.downloadUrl) {
-                            window.open(course.downloadUrl, '_blank');
-                          }
-                        }}
-                        title="Download lecture materials"
-                      >
-                        <Download className="h-4 w-4" />
-                      </Button>
-                      <Button 
-                        size="sm" 
-                        variant="ghost" 
-                        className="text-slate-400 hover:text-slate-600"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          // TODO: Implement bookmark functionality
-                          alert('Bookmark feature coming soon!');
-                        }}
-                        title="Bookmark this lecture"
-                      >
-                        <Bookmark className="h-4 w-4" />
-                      </Button>
-                    </div>
+                  ))
+                ) : (
+                  <div className="text-center py-8 text-slate-500">
+                    No lectures available yet
                   </div>
-                ))
-              ) : (
-                <div className="col-span-2 text-center py-8 text-slate-500">
-                  No lectures available yet
-                </div>
-              )}
+                )}
+              </div>
             </div>
           </TabsContent>
 
