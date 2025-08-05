@@ -32,9 +32,12 @@ export function CourseCard({ course, onWatch, size = "large" }: CourseCardProps)
             <Button 
               size="sm" 
               className="flex-1 bg-primary-600 text-white hover:bg-primary-700"
-              onClick={() => onWatch(course)}
+              onClick={() => {
+                const courseUrl = `/course/${course.courseCode || course.title.toLowerCase().replace(/\s+/g, '-')}`;
+                window.location.href = courseUrl;
+              }}
             >
-              Watch
+              观看全部讲座
             </Button>
             <Button 
               size="sm" 
@@ -99,10 +102,13 @@ export function CourseCard({ course, onWatch, size = "large" }: CourseCardProps)
         <div className="flex gap-2">
           <Button 
             className="flex-1 bg-primary-600 hover:bg-primary-700 text-white"
-            onClick={() => onWatch(course)}
+            onClick={() => {
+              const courseUrl = `/course/${course.courseCode || course.title.toLowerCase().replace(/\s+/g, '-')}`;
+              window.location.href = courseUrl;
+            }}
           >
             <Play className="h-4 w-4 mr-2" />
-            Watch
+            观看全部讲座
           </Button>
           <Button 
             variant="outline" 
