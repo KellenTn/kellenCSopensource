@@ -2701,5 +2701,215 @@ export const completeCourses = [
       { id: "2", title: "Composing Programs", type: "Book", url: "http://composingprograms.com/" },
       { id: "3", title: "Python Tutor", type: "Tool", url: "https://pythontutor.com/" }
     ]
+  },
+
+  // CMU 15-213: Computer Systems: A Programmer's Perspective
+  {
+    title: "Computer Systems: A Programmer's Perspective",
+    courseCode: "CMU 15-213",
+    university: "Carnegie Mellon University",
+    instructor: "Randy Bryant, Dave O'Hallaron",
+    description: "Introduction to computer systems from a programmer's perspective covering data representation, assembly language, and system-level programming.",
+    category: "Systems",
+    difficulty: "Intermediate",
+    duration: "24 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "http://www.cs.cmu.edu/~213/",
+    videoUrl: "https://www.youtube.com/embed/ScMxnXq6fbI",
+    downloadUrl: "http://www.cs.cmu.edu/~213/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Course Overview", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/ScMxnXq6fbI" },
+      { id: "2", title: "Bits, Bytes, and Integers", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/XjuE1Tz33Y4" },
+      { id: "3", title: "Floating Point", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/PZRI1IfStY0" },
+      { id: "4", title: "Machine Level Programming I: Basics", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/DrVD8OSXjps" },
+      { id: "5", title: "Machine Level Programming II: Control", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/zBHCKyFN9Tg" },
+      { id: "6", title: "Machine Level Programming III: Procedures", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/CtPdGH9dc8E" },
+      { id: "7", title: "Machine Level Programming IV: Data", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/y4fqtYZqrps" },
+      { id: "8", title: "Machine Level Programming V: Advanced Topics", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/3DM8GoVlH-Q" },
+      { id: "9", title: "The Memory Hierarchy", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/vjYF_fAZI5E" },
+      { id: "10", title: "Cache Memories", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/S-HwrWx59y8" }
+    ],
+    assignments: [
+      { id: "1", title: "Data Lab", description: "Manipulating bits", files: ["datalab.tar"] },
+      { id: "2", title: "Bomb Lab", description: "Defusing binary bombs", files: ["bomb.tar"] },
+      { id: "3", title: "Attack Lab", description: "Code injection attacks", files: ["target1.tar"] },
+      { id: "4", title: "Cache Lab", description: "Building a cache simulator", files: ["cachelab.tar"] },
+      { id: "5", title: "Shell Lab", description: "Writing a Unix shell", files: ["shlab.tar"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "http://www.cs.cmu.edu/~213/" },
+      { id: "2", title: "Computer Systems: A Programmer's Perspective", type: "Book", url: "http://csapp.cs.cmu.edu/" },
+      { id: "3", title: "CS:APP Student Site", type: "Website", url: "http://csapp.cs.cmu.edu/3e/students.html" }
+    ]
+  },
+
+  // Harvard CS50: Introduction to Computer Science
+  {
+    title: "Introduction to Computer Science",
+    courseCode: "Harvard CS50",
+    university: "Harvard",
+    instructor: "David J. Malan",
+    description: "Introduction to the intellectual enterprises of computer science and the art of programming.",
+    category: "Programming",
+    difficulty: "Beginner",
+    duration: "12 lectures",
+    rating: 50,
+    featured: true,
+    officialUrl: "https://cs50.harvard.edu/",
+    videoUrl: "https://www.youtube.com/embed/8mAITcNt710",
+    downloadUrl: "https://cs50.harvard.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Lecture 0 - Scratch", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/8mAITcNt710" },
+      { id: "2", title: "Lecture 1 - C", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/e9Eds2Rc_x8" },
+      { id: "3", title: "Lecture 2 - Arrays", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/s7VouYPWkMk" },
+      { id: "4", title: "Lecture 3 - Algorithms", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/yb0PY3LX2x8" },
+      { id: "5", title: "Lecture 4 - Memory", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/9a8J9IEaXr8" },
+      { id: "6", title: "Lecture 5 - Data Structures", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/2T-A_GFuoTo" },
+      { id: "7", title: "Lecture 6 - Python", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/mgBpcQRDtl0" },
+      { id: "8", title: "Lecture 7 - SQL", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/Wb0DM9I8RDo" },
+      { id: "9", title: "Lecture 8 - HTML, CSS, JavaScript", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/2VauFS071pg" },
+      { id: "10", title: "Lecture 9 - Flask", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/sjzKqBLx-j8" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "C programming basics", files: ["pset1.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Cryptography", files: ["pset2.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Music and algorithms", files: ["pset3.zip"] },
+      { id: "4", title: "Problem Set 4", description: "Forensics", files: ["pset4.zip"] },
+      { id: "5", title: "Final Project", description: "Your choice!", files: ["project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "CS50 Website", type: "Website", url: "https://cs50.harvard.edu/" },
+      { id: "2", title: "CS50 IDE", type: "Tool", url: "https://ide.cs50.io/" },
+      { id: "3", title: "CS50 Library", type: "Code", url: "https://github.com/cs50/libcs50" }
+    ]
+  },
+
+  // MIT 18.06: Linear Algebra
+  {
+    title: "Linear Algebra",
+    courseCode: "MIT 18.06",
+    university: "MIT",
+    instructor: "Gilbert Strang",
+    description: "Basic subject on matrix theory and linear algebra emphasizing topics useful in other disciplines.",
+    category: "Mathematics",
+    difficulty: "Intermediate",
+    duration: "34 lectures",
+    rating: 50,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    videoUrl: "https://www.youtube.com/embed/ZK3O402wf1c",
+    downloadUrl: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/download/",
+    imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "The geometry of linear equations", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ZK3O402wf1c" },
+      { id: "2", title: "Elimination with matrices", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/QVKj3LADCnA" },
+      { id: "3", title: "Multiplication and inverse matrices", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/FX4C-JpTFgY" },
+      { id: "4", title: "Factorization into A = LU", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/MsIvs_6vC38" },
+      { id: "5", title: "Transposes, permutations, spaces R^n", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/JibVXBElKL0" },
+      { id: "6", title: "Column space and nullspace", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/8o5Cmfpeo6g" },
+      { id: "7", title: "Solving Ax = 0: pivot variables, special solutions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/VqP2tREMvt0" },
+      { id: "8", title: "Solving Ax = b: row reduced form R", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/9Q1q7s1jTzU" },
+      { id: "9", title: "Independence, basis, and dimension", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/yjBerM5jWsc" },
+      { id: "10", title: "The four fundamental subspaces", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/nHlE7EgJFds" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Matrix operations", files: ["ps1.pdf"] },
+      { id: "2", title: "Problem Set 2", description: "Vector spaces", files: ["ps2.pdf"] },
+      { id: "3", title: "Problem Set 3", description: "Eigenvalues and eigenvectors", files: ["ps3.pdf"] },
+      { id: "4", title: "Exam 1", description: "Midterm examination", files: ["exam1.pdf"] },
+      { id: "5", title: "Final Exam", description: "Final examination", files: ["final.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Introduction to Linear Algebra", type: "Book", url: "http://math.mit.edu/~gs/linearalgebra/" },
+      { id: "2", title: "Course Website", type: "Website", url: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/" },
+      { id: "3", title: "MATLAB", type: "Software", url: "https://www.mathworks.com/products/matlab.html" }
+    ]
+  },
+
+  // Princeton Algorithms Part I & II
+  {
+    title: "Algorithms Part I",
+    courseCode: "Princeton Algorithms",
+    university: "Princeton",
+    instructor: "Robert Sedgewick, Kevin Wayne",
+    description: "Essential information that every serious programmer needs to know about algorithms and data structures.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "6 weeks",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://algs4.cs.princeton.edu/",
+    videoUrl: "https://www.youtube.com/embed/8hly31xKli0",
+    downloadUrl: "https://algs4.cs.princeton.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Union-Find", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/8hly31xKli0" },
+      { id: "2", title: "Analysis of Algorithms", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/UFbW2hVd6wA" },
+      { id: "3", title: "Stacks and Queues", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/qxWlM1aVHW8" },
+      { id: "4", title: "Elementary Sorts", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/Kg4bqzAqRBM" },
+      { id: "5", title: "Mergesort", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/4PgPFHsLF50" },
+      { id: "6", title: "Quicksort", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/ZxVsEv4tB9I" },
+      { id: "7", title: "Priority Queues", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/B7hVxCmfPtM" },
+      { id: "8", title: "Elementary Symbol Tables", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/k96_2VxGNsE" },
+      { id: "9", title: "Balanced Search Trees", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/FNeL18KsWPc" },
+      { id: "10", title: "Geometric Applications of BSTs", duration: "60 minutes", videoUrl: "https://www.youtube.com/embed/9ivl3KGFY30" }
+    ],
+    assignments: [
+      { id: "1", title: "Percolation", description: "Monte Carlo simulation", files: ["percolation.zip"] },
+      { id: "2", title: "Deques and Randomized Queues", description: "Data structures", files: ["deques.zip"] },
+      { id: "3", title: "Pattern Recognition", description: "Computer vision", files: ["pattern.zip"] },
+      { id: "4", title: "8-Puzzle", description: "A* search algorithm", files: ["8puzzle.zip"] },
+      { id: "5", title: "Kd-Trees", description: "2d-tree implementation", files: ["kdtree.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Algorithms 4th Edition", type: "Book", url: "https://algs4.cs.princeton.edu/home/" },
+      { id: "2", title: "Course Website", type: "Website", url: "https://algs4.cs.princeton.edu/" },
+      { id: "3", title: "algs4.jar", type: "Library", url: "https://algs4.cs.princeton.edu/code/" }
+    ]
+  },
+
+  // CMU 15-150: Principles of Functional Programming
+  {
+    title: "Principles of Functional Programming",
+    courseCode: "CMU 15-150",
+    university: "Carnegie Mellon University",
+    instructor: "Dan Licata",
+    description: "Introduction to functional programming using Standard ML covering higher-order functions, type systems, and parallelism.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "28 lectures",
+    rating: 46,
+    featured: false,
+    officialUrl: "https://brandonspark.github.io/150/",
+    videoUrl: "https://www.youtube.com/embed/6YwOHzJrwAE",
+    downloadUrl: "https://brandonspark.github.io/150/",
+    imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction to Functional Programming", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/6YwOHzJrwAE" },
+      { id: "2", title: "ML Fundamentals", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/6oTJcNsUDCg" },
+      { id: "3", title: "Higher-Order Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/bJqB3vQJDZ4" },
+      { id: "4", title: "Data Types and Pattern Matching", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/tVN3-2DJWjE" },
+      { id: "5", title: "Recursion and Induction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/6ynN3mpB-TE" },
+      { id: "6", title: "Lists and Options", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/f5qOMJ-aQUE" },
+      { id: "7", title: "Trees", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/9Jry5-82I68" },
+      { id: "8", title: "Cost Analysis", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Zc54gFhdpLA" },
+      { id: "9", title: "Type Inference", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/XVVJl5_waBw" },
+      { id: "10", title: "Modules", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/kw1L9HO1pxc" }
+    ],
+    assignments: [
+      { id: "1", title: "Homework 1", description: "ML basics", files: ["hw01.zip"] },
+      { id: "2", title: "Homework 2", description: "Higher-order functions", files: ["hw02.zip"] },
+      { id: "3", title: "Homework 3", description: "Data structures", files: ["hw03.zip"] },
+      { id: "4", title: "Homework 4", description: "Trees and recursion", files: ["hw04.zip"] },
+      { id: "5", title: "Final Project", description: "Large-scale functional program", files: ["final.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://brandonspark.github.io/150/" },
+      { id: "2", title: "Standard ML", type: "Language", url: "https://www.smlnj.org/" },
+      { id: "3", title: "Programming in Standard ML", type: "Book", url: "http://www.cs.cmu.edu/~rwh/isml/book.pdf" }
+    ]
   }
 ];
