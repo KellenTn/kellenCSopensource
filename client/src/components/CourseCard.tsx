@@ -3,6 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Play, Download, Clock, Signal, Star } from "lucide-react";
 import { Course } from "@shared/schema";
+import { useTranslation } from "@/hooks/useTranslation";
 
 interface CourseCardProps {
   course: Course;
@@ -12,6 +13,7 @@ interface CourseCardProps {
 
 export function CourseCard({ course, onWatch, size = "large" }: CourseCardProps) {
   const isLarge = size === "large";
+  const { t } = useTranslation();
 
   if (!isLarge) {
     return (
@@ -37,7 +39,7 @@ export function CourseCard({ course, onWatch, size = "large" }: CourseCardProps)
                 window.location.href = courseUrl;
               }}
             >
-              观看全部讲座
+              {t('course.watch_all')}
             </Button>
             <Button 
               size="sm" 
@@ -108,7 +110,7 @@ export function CourseCard({ course, onWatch, size = "large" }: CourseCardProps)
             }}
           >
             <Play className="h-4 w-4 mr-2" />
-            观看全部讲座
+            {t('course.watch_all')}
           </Button>
           <Button 
             variant="outline" 

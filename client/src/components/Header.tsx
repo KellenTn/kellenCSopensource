@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Search, Bookmark, Download, Menu } from "lucide-react";
+import { LanguageSelector } from "@/components/LanguageSelector";
+import { useTranslation } from "@/hooks/useTranslation";
 
 interface HeaderProps {
   onSearch: (query: string) => void;
@@ -9,6 +11,7 @@ interface HeaderProps {
 
 export function Header({ onSearch }: HeaderProps) {
   const [searchQuery, setSearchQuery] = useState("");
+  const { t } = useTranslation();
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
@@ -36,7 +39,7 @@ export function Header({ onSearch }: HeaderProps) {
                   document.getElementById('courses')?.scrollIntoView({ behavior: 'smooth' });
                 }}
               >
-                Courses
+                {t('nav.courses')}
               </a>
               <a 
                 href="#categories" 
@@ -46,7 +49,7 @@ export function Header({ onSearch }: HeaderProps) {
                   document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' });
                 }}
               >
-                Categories
+                {t('nav.categories')}
               </a>
               <a 
                 href="#tools" 
@@ -56,7 +59,7 @@ export function Header({ onSearch }: HeaderProps) {
                   document.getElementById('tools')?.scrollIntoView({ behavior: 'smooth' });
                 }}
               >
-                Tools
+                {t('nav.tools')}
               </a>
               <a 
                 href="https://github.com/yourusername/kellencs-opensource" 
@@ -64,7 +67,7 @@ export function Header({ onSearch }: HeaderProps) {
                 rel="noopener noreferrer"
                 className="text-slate-700 hover:text-primary-600 font-medium transition-colors"
               >
-                GitHub
+                {t('nav.github')}
               </a>
             </nav>
           </div>
@@ -77,7 +80,7 @@ export function Header({ onSearch }: HeaderProps) {
               </div>
               <Input
                 type="text"
-                placeholder="Search courses, topics, or universities..."
+                placeholder={t('common.search')}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="pl-10 bg-slate-50 border-slate-300 focus:ring-2 focus:ring-primary-500 focus:border-transparent"
@@ -87,6 +90,7 @@ export function Header({ onSearch }: HeaderProps) {
 
           {/* User Actions */}
           <div className="flex items-center space-x-4">
+            <LanguageSelector />
             <Button variant="ghost" size="sm" className="p-2 text-slate-600 hover:text-primary-600 lg:hidden">
               <Search className="h-4 w-4" />
             </Button>
@@ -109,7 +113,7 @@ export function Header({ onSearch }: HeaderProps) {
               }}
             >
               <Download className="h-4 w-4 mr-2" />
-              Download App
+              {t('common.download')} App
             </Button>
           </div>
         </div>

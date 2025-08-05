@@ -5,6 +5,7 @@ import { Play, Clock, Download, ExternalLink, ArrowLeft, CheckCircle } from 'luc
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
+import { useTranslation } from '@/hooks/useTranslation';
 
 interface Lecture {
   id: string;
@@ -45,6 +46,7 @@ export default function CoursePage() {
   const [, setLocation] = useLocation();
   const [currentLectureIndex, setCurrentLectureIndex] = useState(0);
   const [completedLectures, setCompletedLectures] = useState<Set<string>>(new Set());
+  const { t } = useTranslation();
 
   const { data: courses, isLoading } = useQuery<Course[]>({
     queryKey: ['/api/courses'],
@@ -67,8 +69,8 @@ export default function CoursePage() {
   if (!course) {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center">
-        <h1 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">课程未找到</h1>
-        <Button onClick={() => setLocation('/')}>返回首页</Button>
+        <h1 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">{t('course.not_found')}</h1>
+        <Button onClick={() => setLocation('/')}>{t('course.back_home')}</Button>
       </div>
     );
   }
@@ -97,14 +99,14 @@ export default function CoursePage() {
             className="flex items-center gap-2"
           >
             <ArrowLeft className="h-4 w-4" />
-            返回首页
+            {t('course.back_home')}
           </Button>
           <div>
             <h1 className="text-xl font-bold text-gray-900 dark:text-white">
               {course.title}
             </h1>
             <p className="text-sm text-gray-600 dark:text-gray-400">
-              {course.university} • {course.instructor} • {course.lectures?.length || 0} 个讲座
+              {course.university} • {course.instructor} • {course.lectures?.length || 0} {t('course.lectures')}
             </p>
           </div>
         </div>
@@ -128,7 +130,7 @@ export default function CoursePage() {
                 <div className="flex items-center justify-between">
                   <div>
                     <h3 className="font-semibold text-lg">
-                      第 {currentLectureIndex + 1} 讲: {currentLecture.title}
+                      {t('course.lecture_prefix')} {currentLectureIndex + 1}: {currentLecture.title}
                     </h3>
                     <p className="text-sm opacity-75 flex items-center gap-2">
                       <Clock className="h-4 w-4" />
@@ -144,10 +146,10 @@ export default function CoursePage() {
                       {completedLectures.has(currentLecture.id) ? (
                         <>
                           <CheckCircle className="h-4 w-4 mr-2" />
-                          已完成
+                          {t('course.completed')}
                         </>
                       ) : (
-                        '标记完成'
+                        t('course.mark_complete')
                       )}
                     </Button>
                     {currentLectureIndex < (course.lectures?.length || 0) - 1 && (
@@ -155,7 +157,7 @@ export default function CoursePage() {
                         onClick={playNextLecture}
                         className="bg-blue-600 hover:bg-blue-700"
                       >
-                        下一讲 →
+                        {t('course.next_lecture')} →
                       </Button>
                     )}
                   </div>
@@ -166,7 +168,7 @@ export default function CoursePage() {
             <div className="h-full flex items-center justify-center text-white">
               <div className="text-center">
                 <Play className="h-16 w-16 mx-auto mb-4 opacity-50" />
-                <p className="text-lg">选择一个讲座开始学习</p>
+                <p className="text-lg">{t('course.select_lecture')}</p>
               </div>
             </div>
           )}
@@ -178,14 +180,14 @@ export default function CoursePage() {
           <div className="p-4 border-b border-gray-200 dark:border-gray-700">
             <div className="flex items-center justify-between mb-2">
               <h2 className="font-semibold text-gray-900 dark:text-white">
-                课程播放列表
+                {t('course.playlist')}
               </h2>
               <Badge variant="secondary">
-                {course.lectures?.length || 0} 个视频
+                {course.lectures?.length || 0} {t('course.videos')}
               </Badge>
             </div>
             <div className="text-sm text-gray-600 dark:text-gray-400">
-              已完成: {completedLectures.size} / {course.lectures?.length || 0}
+              {t('course.completed')}: {completedLectures.size} / {course.lectures?.length || 0}
             </div>
             {/* Progress Bar */}
             <div className="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 mt-2">
@@ -240,7 +242,7 @@ export default function CoursePage() {
                       {lecture.duration}
                       {index === currentLectureIndex && (
                         <Badge variant="outline" className="text-xs">
-                          正在播放
+                          {t('course.now_playing')}
                         </Badge>
                       )}
                     </div>
@@ -258,7 +260,7 @@ export default function CoursePage() {
               onClick={() => window.open(course.officialUrl, '_blank')}
             >
               <ExternalLink className="h-4 w-4 mr-2" />
-              官方课程页面
+              {t('course.official_page')}
             </Button>
             <Button 
               className="w-full" 
@@ -266,7 +268,7 @@ export default function CoursePage() {
               onClick={() => window.open(course.downloadUrl, '_blank')}
             >
               <Download className="h-4 w-4 mr-2" />
-              下载课程资源
+              {t('course.download_resources')}
             </Button>
           </div>
         </div>
