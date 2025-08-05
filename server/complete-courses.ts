@@ -3163,5 +3163,257 @@ export const completeCourses = [
       { id: "2", title: "Computation Structures Textbook", type: "Book", url: "https://6004.mit.edu/web/spring21/resources/textbook" },
       { id: "3", title: "BSim Simulator", type: "Tool", url: "https://6004.mit.edu/web/spring21/resources/bsim" }
     ]
+  },
+
+  // MIT 6.046J: Design and Analysis of Algorithms
+  {
+    title: "Design and Analysis of Algorithms",
+    courseCode: "MIT 6.046J",
+    university: "MIT",
+    instructor: "Erik Demaine, Srini Devadas, Nancy Lynch",
+    description: "Advanced algorithms including divide-and-conquer, greedy algorithms, dynamic programming, network flows, and linear programming.",
+    category: "Programming",
+    difficulty: "Advanced",
+    duration: "23 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+    videoUrl: "https://www.youtube.com/embed/2P-yW7LQr08",
+    downloadUrl: "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/download/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Overview, Interval Scheduling", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/2P-yW7LQr08" },
+      { id: "2", title: "Divide & Conquer: Convex Hull, Median Finding", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/EzeYI7p9MjU" },
+      { id: "3", title: "Divide & Conquer: FFT", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/iTMn0Kt18tg" },
+      { id: "4", title: "Divide & Conquer: van Emde Boas Trees", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/hmReJCupbNU" },
+      { id: "5", title: "Amortized Algorithms", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/3MpzavV3Mco" },
+      { id: "6", title: "Randomized Algorithms", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/cNB2lADK3_s" },
+      { id: "7", title: "Hashing: Universal & Perfect", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/z0lJ2k0sl1g" },
+      { id: "8", title: "Augmentation: Range Trees", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/xVka6z1hu-I" },
+      { id: "9", title: "Dynamic Programming: Advanced DP", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Tw1k46ywN6E" },
+      { id: "10", title: "Greedy Algorithms: Minimum Spanning Tree", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/tKwnms5iRBU" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Divide and conquer", files: ["ps1.pdf"] },
+      { id: "2", title: "Problem Set 2", description: "Randomized algorithms", files: ["ps2.pdf"] },
+      { id: "3", title: "Problem Set 3", description: "Dynamic programming", files: ["ps3.pdf"] },
+      { id: "4", title: "Problem Set 4", description: "Network flows", files: ["ps4.pdf"] },
+      { id: "5", title: "Problem Set 5", description: "Linear programming", files: ["ps5.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Introduction to Algorithms", type: "Book", url: "https://mitpress.mit.edu/books/introduction-algorithms-third-edition" },
+      { id: "2", title: "Course Website", type: "Website", url: "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/" },
+      { id: "3", title: "Lecture Notes", type: "PDF", url: "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/" }
+    ]
+  },
+
+  // MIT 6.034: Artificial Intelligence
+  {
+    title: "Artificial Intelligence",
+    courseCode: "MIT 6.034",
+    university: "MIT", 
+    instructor: "Patrick Winston",
+    description: "Introduction to artificial intelligence including search, knowledge representation, machine learning, and natural language processing.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "30 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+    videoUrl: "https://www.youtube.com/embed/TjZBTDzGeGg",
+    downloadUrl: "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/download/",
+    imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction and Scope", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/TjZBTDzGeGg" },
+      { id: "2", title: "Reasoning: Goal Trees and Problem Solving", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/STjW3eH0Cik" },
+      { id: "3", title: "Reasoning: Goal Trees and Rule-Based Expert Systems", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/leXa7EKUPFk" },
+      { id: "4", title: "Search: Depth-First, Hill Climbing, Beam", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/j1H3jAAGlEA" },
+      { id: "5", title: "Search: Optimal, Branch and Bound, A*", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/gGQ-vAmdAOI" },
+      { id: "6", title: "Search: Games, Minimax, and Alpha-Beta", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/STjW3eH0Cik" },
+      { id: "7", title: "Constraints: Interpreting Line Drawings", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/l-tzjenXrvI" },
+      { id: "8", title: "Constraints: Search, Domain Reduction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/d1KyYyLmGpA" },
+      { id: "9", title: "Constraints: Visual Object Recognition", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/gvmfbePC2pc" },
+      { id: "10", title: "Introduction to Learning, Nearest Neighbors", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/09mb78oiPkA" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Search algorithms", files: ["ps1.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Games and constraint satisfaction", files: ["ps2.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Machine learning", files: ["ps3.zip"] },
+      { id: "4", title: "Problem Set 4", description: "Neural networks", files: ["ps4.zip"] },
+      { id: "5", title: "Final Project", description: "AI system implementation", files: ["final.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/" },
+      { id: "2", title: "Artificial Intelligence: A Modern Approach", type: "Book", url: "http://aima.cs.berkeley.edu/" },
+      { id: "3", title: "Python AI Libraries", type: "Library", url: "https://scikit-learn.org/" }
+    ]
+  },
+
+  // Stanford CS161: Design and Analysis of Algorithms
+  {
+    title: "Design and Analysis of Algorithms",
+    courseCode: "Stanford CS161",
+    university: "Stanford",
+    instructor: "Tim Roughgarden",
+    description: "Fundamental techniques for designing and analyzing algorithms including divide-and-conquer, graph algorithms, and dynamic programming.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "20 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://web.stanford.edu/class/cs161/",
+    videoUrl: "https://www.youtube.com/embed/yRM3sc57q0c",
+    downloadUrl: "https://web.stanford.edu/class/cs161/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction and Asymptotic Analysis", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/yRM3sc57q0c" },
+      { id: "2", title: "Divide and Conquer Algorithms", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/EzeYI7p9MjU" },
+      { id: "3", title: "The Master Method", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/6dGWxwlgfqo" },
+      { id: "4", title: "QuickSort Algorithm", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/COk73cpQbFQ" },
+      { id: "5", title: "Linear-Time Selection", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/BP7GCALO2v8" },
+      { id: "6", title: "Graph Primitives and Representations", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/AfSk24UTFS8" },
+      { id: "7", title: "Graph Search and Connectivity", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/C_3bkJb_KpY" },
+      { id: "8", title: "Dijkstra's Shortest-Path Algorithm", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/gdmfOwyQlcI" },
+      { id: "9", title: "Data Structures: Heaps", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/B7hVxCmfPtM" },
+      { id: "10", title: "Data Structures: Balanced Search Trees", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/FNeL18KsWPc" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Asymptotic analysis", files: ["ps1.pdf"] },
+      { id: "2", title: "Problem Set 2", description: "Divide and conquer", files: ["ps2.pdf"] },
+      { id: "3", title: "Problem Set 3", description: "Graph algorithms", files: ["ps3.pdf"] },
+      { id: "4", title: "Problem Set 4", description: "Dynamic programming", files: ["ps4.pdf"] },
+      { id: "5", title: "Problem Set 5", description: "Advanced topics", files: ["ps5.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Algorithms Illuminated", type: "Book", url: "http://www.algorithmsilluminated.org/" },
+      { id: "2", title: "Course Website", type: "Website", url: "https://web.stanford.edu/class/cs161/" },
+      { id: "3", title: "Coursera Algorithms Course", type: "MOOC", url: "https://www.coursera.org/specializations/algorithms" }
+    ]
+  },
+
+  // MIT 6.036: Introduction to Machine Learning
+  {
+    title: "Introduction to Machine Learning",
+    courseCode: "MIT 6.036",
+    university: "MIT",
+    instructor: "Regina Barzilay, Tommi Jaakkola",
+    description: "Foundations of machine learning including supervised learning, unsupervised learning, and reinforcement learning.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "25 lectures",
+    rating: 47,
+    featured: true,
+    officialUrl: "https://introml.mit.edu/",
+    videoUrl: "https://www.youtube.com/embed/h0e2HAPTGF4",
+    downloadUrl: "https://introml.mit.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction to ML", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/h0e2HAPTGF4" },
+      { id: "2", title: "Perceptron", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/u6btkofnRW0" },
+      { id: "3", title: "Features", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/gvmfbePC2pc" },
+      { id: "4", title: "Margin Maximization", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/lDwow4aOrtg" },
+      { id: "5", title: "Regression", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/4b4MUYve_U8" },
+      { id: "6", title: "Neural Networks", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/aircAruvnKk" },
+      { id: "7", title: "Convolutional Neural Networks", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/FmpDIaiMIeA" },
+      { id: "8", title: "Recurrent Neural Networks", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/6niqTuYFZLQ" },
+      { id: "9", title: "Decision Trees", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/wr9gUr-eWdA" },
+      { id: "10", title: "Clustering", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/_aWzGGNrcic" }
+    ],
+    assignments: [
+      { id: "1", title: "Homework 1", description: "Perceptron and features", files: ["hw1.zip"] },
+      { id: "2", title: "Homework 2", description: "Linear classification", files: ["hw2.zip"] },
+      { id: "3", title: "Homework 3", description: "Neural networks", files: ["hw3.zip"] },
+      { id: "4", title: "Homework 4", description: "CNNs and RNNs", files: ["hw4.zip"] },
+      { id: "5", title: "Project", description: "ML project", files: ["project.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://introml.mit.edu/" },
+      { id: "2", title: "Elements of Statistical Learning", type: "Book", url: "https://web.stanford.edu/~hastie/ElemStatLearn/" },
+      { id: "3", title: "scikit-learn", type: "Library", url: "https://scikit-learn.org/" }
+    ]
+  },
+
+  // CMU 15-251: Great Ideas in Theoretical Computer Science
+  {
+    title: "Great Ideas in Theoretical Computer Science",
+    courseCode: "CMU 15-251",
+    university: "Carnegie Mellon University",
+    instructor: "Anil Ada, Ryan O'Donnell",
+    description: "Mathematical foundations of computer science including proofs, logic, complexity theory, and computability.",
+    category: "Mathematics",
+    difficulty: "Advanced", 
+    duration: "28 lectures",
+    rating: 46,
+    featured: false,
+    officialUrl: "https://www.cs.cmu.edu/~15251/",
+    videoUrl: "https://www.youtube.com/embed/L3LMbpZIKhQ",
+    downloadUrl: "https://www.cs.cmu.edu/~15251/",
+    imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Proofs and Mathematical Reasoning", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/L3LMbpZIKhQ" },
+      { id: "2", title: "Sets and Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/z8HKWUWS-lA" },
+      { id: "3", title: "Big-O and Asymptotic Analysis", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/yRM3sc57q0c" },
+      { id: "4", title: "Modular Arithmetic", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/fq6SXByItUI" },
+      { id: "5", title: "Graph Theory Basics", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/h9wxtqoa1jY" },
+      { id: "6", title: "Trees and Spanning Trees", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/tKwnms5iRBU" },
+      { id: "7", title: "Finite Automata", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/S4O5BUsMSoI" },
+      { id: "8", title: "Regular Expressions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/528Jc3q86F8" },
+      { id: "9", title: "Context-Free Grammars", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/SteZp5tXV38" },
+      { id: "10", title: "Turing Machines", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/dNRDvLACg5Q" }
+    ],
+    assignments: [
+      { id: "1", title: "Homework 1", description: "Proofs and logic", files: ["hw1.pdf"] },
+      { id: "2", title: "Homework 2", description: "Number theory", files: ["hw2.pdf"] },
+      { id: "3", title: "Homework 3", description: "Graph theory", files: ["hw3.pdf"] },
+      { id: "4", title: "Homework 4", description: "Automata theory", files: ["hw4.pdf"] },
+      { id: "5", title: "Homework 5", description: "Computability", files: ["hw5.pdf"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://www.cs.cmu.edu/~15251/" },
+      { id: "2", title: "Introduction to Theoretical CS", type: "Book", url: "https://introtcs.org/" },
+      { id: "3", title: "Automata Theory Resources", type: "Website", url: "https://automata.cs.cmu.edu/" }
+    ]
+  },
+
+  // Stanford CS108: Object-Oriented Programming
+  {
+    title: "Object-Oriented Programming",
+    courseCode: "Stanford CS108",
+    university: "Stanford",
+    instructor: "Nick Parlante",
+    description: "Object-oriented programming concepts and design using Java including inheritance, polymorphism, and design patterns.",
+    category: "Programming",
+    difficulty: "Intermediate",
+    duration: "26 lectures",
+    rating: 46,
+    featured: false,
+    officialUrl: "https://web.stanford.edu/class/cs108/",
+    videoUrl: "https://www.youtube.com/embed/nST6Lc8cLeo",
+    downloadUrl: "https://web.stanford.edu/class/cs108/",
+    imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction to OOP", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/nST6Lc8cLeo" },
+      { id: "2", title: "Classes and Objects", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/H4Xq8PQ5z1E" },
+      { id: "3", title: "Inheritance", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/u_y_RebDpHs" },
+      { id: "4", title: "Polymorphism", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/xUNTSAdKCQo" },
+      { id: "5", title: "Abstract Classes and Interfaces", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/fNYJwOBzF8Y" },
+      { id: "6", title: "Exception Handling", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/1XAfapkBQjk" },
+      { id: "7", title: "Collections Framework", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/2T-A_GFuoTo" },
+      { id: "8", title: "Generics", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/K1iu1kXkVoA" },
+      { id: "9", title: "Design Patterns", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/v9ejT8FO-7I" },
+      { id: "10", title: "GUI Programming", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/5o3fMLPY7qY" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 1", description: "Basic OOP concepts", files: ["assign1.zip"] },
+      { id: "2", title: "Assignment 2", description: "Inheritance and polymorphism", files: ["assign2.zip"] },
+      { id: "3", title: "Assignment 3", description: "Collections and generics", files: ["assign3.zip"] },
+      { id: "4", title: "Assignment 4", description: "Design patterns", files: ["assign4.zip"] },
+      { id: "5", title: "Final Project", description: "Complete OOP application", files: ["final.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://web.stanford.edu/class/cs108/" },
+      { id: "2", title: "Java Documentation", type: "Documentation", url: "https://docs.oracle.com/javase/" },
+      { id: "3", title: "Design Patterns Book", type: "Book", url: "https://en.wikipedia.org/wiki/Design_Patterns" }
+    ]
   }
 ];
