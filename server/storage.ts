@@ -1,4 +1,5 @@
 import { type Course, type Tool, type InsertCourse, type InsertTool } from "@shared/schema";
+import { completeCourses } from "./complete-courses";
 import { randomUUID } from "crypto";
 
 export interface IStorage {
@@ -26,8 +27,8 @@ export class MemStorage implements IStorage {
   }
 
   private initializeData() {
-    // Initialize with course data from the uploaded content
-    const coursesData: InsertCourse[] = [
+    // Initialize with complete course data
+    const coursesData: InsertCourse[] = completeCourses.concat([
       // Mathematics
       {
         title: "Calculus",
@@ -49,13 +50,25 @@ export class MemStorage implements IStorage {
           { id: "2", title: "Derivatives", duration: "48 minutes", videoUrl: "https://www.youtube.com/embed/9vKqVkMQHKk" },
           { id: "3", title: "Applications of Derivatives", duration: "52 minutes", videoUrl: "https://www.youtube.com/embed/Hm7gzveO1lI" },
           { id: "4", title: "Integration", duration: "55 minutes", videoUrl: "https://www.youtube.com/embed/rfG8ce4nNh0" },
-          { id: "5", title: "Fundamental Theorem of Calculus", duration: "47 minutes", videoUrl: "https://www.youtube.com/embed/FnJqaIESC2s" }
+          { id: "5", title: "Fundamental Theorem of Calculus", duration: "47 minutes", videoUrl: "https://www.youtube.com/embed/FnJqaIESC2s" },
+          { id: "6", title: "Techniques of Integration", duration: "53 minutes", videoUrl: "https://www.youtube.com/embed/H9eCT6f8EVI" },
+          { id: "7", title: "Applications of Integration", duration: "48 minutes", videoUrl: "https://www.youtube.com/embed/x_DCbUWg0BQ" },
+          { id: "8", title: "Infinite Series", duration: "51 minutes", videoUrl: "https://www.youtube.com/embed/XIy8m1cKe8I" },
+          { id: "9", title: "Taylor Series", duration: "49 minutes", videoUrl: "https://www.youtube.com/embed/3d6DsjIBzJ4" },
+          { id: "10", title: "Parametric Equations", duration: "46 minutes", videoUrl: "https://www.youtube.com/embed/SRwNwqSjqxU" }
         ],
         assignments: [
-          { id: "1", title: "Problem Set 1", description: "Limits and continuity problems", files: [] }
+          { id: "1", title: "Problem Set 1", description: "Limits and continuity problems", files: ["pset1.pdf", "solutions1.pdf"] },
+          { id: "2", title: "Problem Set 2", description: "Derivatives and applications", files: ["pset2.pdf", "solutions2.pdf"] },
+          { id: "3", title: "Problem Set 3", description: "Integration techniques", files: ["pset3.pdf", "solutions3.pdf"] },
+          { id: "4", title: "Midterm Exam", description: "Comprehensive midterm examination", files: ["midterm.pdf", "midterm_solutions.pdf"] },
+          { id: "5", title: "Final Exam", description: "Final comprehensive examination", files: ["final.pdf", "final_solutions.pdf"] }
         ],
         resources: [
-          { id: "1", title: "Course Notes", type: "PDF", url: "#" }
+          { id: "1", title: "Course Notes", type: "PDF", url: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/download/" },
+          { id: "2", title: "Practice Exams", type: "PDF", url: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/exams/" },
+          { id: "3", title: "Problem Sets", type: "PDF", url: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/assignments/" },
+          { id: "4", title: "Video Lectures", type: "Video", url: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/video_galleries/" }
         ]
       },
       {
@@ -77,10 +90,26 @@ export class MemStorage implements IStorage {
           { id: "1", title: "Introduction to Vectors", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/fNk_zzaMoSs" },
           { id: "2", title: "Matrix Operations", duration: "48 minutes", videoUrl: "https://www.youtube.com/embed/Ws3aJhI8NUo" },
           { id: "3", title: "Solving Linear Systems", duration: "52 minutes", videoUrl: "https://www.youtube.com/embed/eeMJg4uI7o0" },
-          { id: "4", title: "Eigenvalues and Eigenvectors", duration: "58 minutes", videoUrl: "https://www.youtube.com/embed/PFDu9oVAE-g" }
+          { id: "4", title: "Eigenvalues and Eigenvectors", duration: "58 minutes", videoUrl: "https://www.youtube.com/embed/PFDu9oVAE-g" },
+          { id: "5", title: "Orthogonality", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/rHonltF77zI" },
+          { id: "6", title: "Determinants", duration: "47 minutes", videoUrl: "https://www.youtube.com/embed/Ip3X9LOh2dk" },
+          { id: "7", title: "Linear Transformations", duration: "55 minutes", videoUrl: "https://www.youtube.com/embed/kYB8IZa5AuE" },
+          { id: "8", title: "Positive Definite Matrices", duration: "49 minutes", videoUrl: "https://www.youtube.com/embed/ojUQk_GNQbQ" },
+          { id: "9", title: "Singular Value Decomposition", duration: "53 minutes", videoUrl: "https://www.youtube.com/embed/mBcLRGuAFUk" },
+          { id: "10", title: "Principal Component Analysis", duration: "51 minutes", videoUrl: "https://www.youtube.com/embed/FgakZw6K1QQ" }
         ],
-        assignments: [],
-        resources: []
+        assignments: [
+          { id: "1", title: "Problem Set 1", description: "Vector spaces and linear independence", files: ["pset1.pdf", "solutions1.pdf"] },
+          { id: "2", title: "Problem Set 2", description: "Matrix operations and elimination", files: ["pset2.pdf", "solutions2.pdf"] },
+          { id: "3", title: "Problem Set 3", description: "Eigenvalues and eigenvectors", files: ["pset3.pdf", "solutions3.pdf"] },
+          { id: "4", title: "Final Exam", description: "Comprehensive linear algebra exam", files: ["final.pdf", "final_solutions.pdf"] }
+        ],
+        resources: [
+          { id: "1", title: "Gilbert Strang's Textbook", type: "PDF", url: "https://math.mit.edu/~gs/linearalgebra/" },
+          { id: "2", title: "Course Videos", type: "Video", url: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/video_galleries/" },
+          { id: "3", title: "Problem Sets", type: "PDF", url: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/assignments/" },
+          { id: "4", title: "MATLAB Exercises", type: "Code", url: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/related-resources/" }
+        ]
       },
       {
         title: "Discrete Math and Probability Theory",
@@ -630,7 +659,7 @@ export class MemStorage implements IStorage {
         assignments: [],
         resources: []
       }
-    ];
+    ]);
 
     const toolsData: InsertTool[] = [
       {
