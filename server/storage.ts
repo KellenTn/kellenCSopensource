@@ -343,10 +343,276 @@ export class MemStorage implements IStorage {
         duration: "24 lectures",
         rating: 47,
         featured: false,
+        officialUrl: "https://rail.eecs.berkeley.edu/deeprlcourse/",
+        videoUrl: "https://www.youtube.com/embed/JHrlF10v2Og",
+        downloadUrl: "https://rail.eecs.berkeley.edu/deeprlcourse/",
         imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
-        lectures: [],
-        assignments: [],
-        resources: []
+        lectures: [
+          { id: "1", title: "Introduction to RL", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/JHrlF10v2Og" },
+          { id: "2", title: "Supervised Learning", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/h7uGyBcIeII" }
+        ],
+        assignments: [
+          { id: "1", title: "Policy Gradients", description: "Implement policy gradient methods", files: ["hw1.zip"] }
+        ],
+        resources: [
+          { id: "1", title: "Course Notes", type: "PDF", url: "https://rail.eecs.berkeley.edu/deeprlcourse/" }
+        ]
+      },
+
+      // Programming Foundations
+      {
+        title: "Structure and Interpretation of Computer Programs",
+        courseCode: "CS61A",
+        university: "UC Berkeley",
+        instructor: "John DeNero",
+        description: "Introduction to programming and computer science focused on abstraction techniques.",
+        category: "Programming",
+        difficulty: "Beginner",
+        duration: "40 lectures",
+        rating: 49,
+        featured: true,
+        officialUrl: "https://cs61a.org/",
+        videoUrl: "https://www.youtube.com/embed/0_LryzvBxFw",
+        downloadUrl: "https://cs61a.org/",
+        imageUrl: "https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+        lectures: [
+          { id: "1", title: "Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/0_LryzvBxFw" },
+          { id: "2", title: "Names", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/slHjvc5o1jM" },
+          { id: "3", title: "Control", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/m4nchpK-q8s" },
+          { id: "4", title: "Higher-Order Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/eDJl-kNh4rQ" }
+        ],
+        assignments: [
+          { id: "1", title: "Hog", description: "A dice game implementation", files: ["hog.zip"] },
+          { id: "2", title: "Maps", description: "Data abstraction project", files: ["maps.zip"] }
+        ],
+        resources: [
+          { id: "1", title: "SICP Textbook", type: "Online Book", url: "https://mitpress.mit.edu/sites/default/files/sicp/index.html" },
+          { id: "2", title: "Python Tutor", type: "Tool", url: "http://pythontutor.com/" }
+        ]
+      },
+
+      // Data Structures and Algorithms
+      {
+        title: "Data Structures and Algorithms",
+        courseCode: "CS61B",
+        university: "UC Berkeley",
+        instructor: "Josh Hug",
+        description: "Advanced programming concepts, data structures, and algorithms.",
+        category: "Programming",
+        difficulty: "Intermediate",
+        duration: "40 lectures",
+        rating: 48,
+        featured: true,
+        officialUrl: "https://sp21.datastructur.es/",
+        videoUrl: "https://www.youtube.com/embed/Ih9gpJga4Vc",
+        downloadUrl: "https://sp21.datastructur.es/",
+        imageUrl: "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+        lectures: [
+          { id: "1", title: "Intro, Hello World Java", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Ih9gpJga4Vc" },
+          { id: "2", title: "Defining and Using Classes", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/jJZn6QJG9OI" },
+          { id: "3", title: "References, Recursion, and Lists", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ZMhqE85Ky0w" },
+          { id: "4", title: "SLLists, Nested Classes, Caching", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/1_LjPP8EPTU" }
+        ],
+        assignments: [
+          { id: "1", title: "Proj 0: 2048", description: "Implementation of 2048 game", files: ["proj0.zip"] },
+          { id: "2", title: "Proj 1A: Data Structures", description: "Deque implementation", files: ["proj1a.zip"] }
+        ],
+        resources: [
+          { id: "1", title: "Java Visualizer", type: "Tool", url: "https://cscircles.cemc.uwaterloo.ca/java_visualize/" },
+          { id: "2", title: "Princeton Algorithms", type: "Textbook", url: "https://algs4.cs.princeton.edu/home/" }
+        ]
+      },
+
+      // Computer Systems
+      {
+        title: "Computer Systems: A Programmer's Perspective",
+        courseCode: "15-213",
+        university: "CMU",
+        instructor: "Randy Bryant, Dave O'Hallaron",
+        description: "Introduction to computer systems from a programmer's perspective.",
+        category: "Systems",
+        difficulty: "Intermediate",
+        duration: "30 lectures",
+        rating: 49,
+        featured: true,
+        officialUrl: "https://csapp.cs.cmu.edu/",
+        videoUrl: "https://www.youtube.com/embed/ScMxnXq6fbI",
+        downloadUrl: "https://csapp.cs.cmu.edu/3e/labs.html",
+        imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+        lectures: [
+          { id: "1", title: "Course Overview", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/ScMxnXq6fbI" },
+          { id: "2", title: "Bits, Bytes, and Integers", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/ktye2QR8xCA" },
+          { id: "3", title: "Floating Point", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/PZRI1IfStY0" },
+          { id: "4", title: "Machine Prog: Basics", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/fTBcXic_6uY" }
+        ],
+        assignments: [
+          { id: "1", title: "Data Lab", description: "Bit manipulations", files: ["datalab.tar"] },
+          { id: "2", title: "Bomb Lab", description: "Binary bomb defusing", files: ["bomblab.tar"] },
+          { id: "3", title: "Attack Lab", description: "Code injection attacks", files: ["attacklab.tar"] }
+        ],
+        resources: [
+          { id: "1", title: "CSAPP Textbook", type: "PDF", url: "https://csapp.cs.cmu.edu/" },
+          { id: "2", title: "Online Labs", type: "Website", url: "https://csapp.cs.cmu.edu/3e/labs.html" }
+        ]
+      },
+
+      // Operating Systems
+      {
+        title: "Operating System Engineering",
+        courseCode: "6.S081",
+        university: "MIT",
+        instructor: "MIT Faculty",
+        description: "Design and implementation of operating systems, and their use as a foundation for systems programming.",
+        category: "Systems",
+        difficulty: "Advanced",
+        duration: "25 lectures",
+        rating: 48,
+        featured: true,
+        officialUrl: "https://pdos.csail.mit.edu/6.828/2021/",
+        videoUrl: "https://www.youtube.com/embed/L6YqHxYHa7A",
+        downloadUrl: "https://pdos.csail.mit.edu/6.828/2021/labs/",
+        imageUrl: "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+        lectures: [
+          { id: "1", title: "Introduction and Examples", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/L6YqHxYHa7A" },
+          { id: "2", title: "C and gdb", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/P8Xg0OBY8a0" },
+          { id: "3", title: "OS Organization", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/o44d---Dk4o" },
+          { id: "4", title: "Page Tables", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/f1Hpjty3TT8" }
+        ],
+        assignments: [
+          { id: "1", title: "Lab: Xv6 and Unix utilities", description: "Basic Unix utilities", files: ["lab1.zip"] },
+          { id: "2", title: "Lab: System calls", description: "Adding system calls", files: ["lab2.zip"] },
+          { id: "3", title: "Lab: Page tables", description: "Virtual memory implementation", files: ["lab3.zip"] }
+        ],
+        resources: [
+          { id: "1", title: "xv6 Book", type: "PDF", url: "https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf" },
+          { id: "2", title: "xv6 Source", type: "GitHub", url: "https://github.com/mit-pdos/xv6-riscv" }
+        ]
+      },
+
+      // Computer Networks
+      {
+        title: "Computer Network",
+        courseCode: "CS144",
+        university: "Stanford",
+        instructor: "Keith Winstein, Philip Levis",
+        description: "Principles and practice of computer networks, including the Internet protocol suite.",
+        category: "Systems",
+        difficulty: "Intermediate",
+        duration: "20 lectures",
+        rating: 47,
+        featured: false,
+        officialUrl: "https://cs144.github.io/",
+        videoUrl: "https://www.youtube.com/embed/r2WZX3U6zZk",
+        downloadUrl: "https://cs144.github.io/",
+        imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+        lectures: [
+          { id: "1", title: "Internet and IP", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/r2WZX3U6zZk" },
+          { id: "2", title: "Transport", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/yzEzgH0X3J4" },
+          { id: "3", title: "Packet Switching", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/ZBpOhUjvO-4" }
+        ],
+        assignments: [
+          { id: "1", title: "Webget", description: "HTTP client implementation", files: ["lab0.zip"] },
+          { id: "2", title: "TCP", description: "TCP implementation", files: ["lab1-4.zip"] }
+        ],
+        resources: [
+          { id: "1", title: "Course Materials", type: "Website", url: "https://cs144.github.io/" }
+        ]
+      },
+
+      // Database Systems
+      {
+        title: "Database Systems",
+        courseCode: "15-445",
+        university: "CMU",
+        instructor: "Andy Pavlo",
+        description: "Design and implementation of database management systems.",
+        category: "Systems",
+        difficulty: "Advanced",
+        duration: "28 lectures",
+        rating: 48,
+        featured: true,
+        officialUrl: "https://15445.courses.cs.cmu.edu/",
+        videoUrl: "https://www.youtube.com/embed/oeYBdghaIjc",
+        downloadUrl: "https://15445.courses.cs.cmu.edu/fall2022/project1/",
+        imageUrl: "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+        lectures: [
+          { id: "1", title: "Course Introduction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/oeYBdghaIjc" },
+          { id: "2", title: "Relational Model", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/uikbtpVZS2s" },
+          { id: "3", title: "Relational Algebra", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/2XJl4ArOOq8" },
+          { id: "4", title: "Storage Models", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/df-l2PxUidI" }
+        ],
+        assignments: [
+          { id: "1", title: "Project 1: Buffer Pool", description: "Buffer pool manager implementation", files: ["project1.zip"] },
+          { id: "2", title: "Project 2: B+Trees", description: "B+Tree index implementation", files: ["project2.zip"] }
+        ],
+        resources: [
+          { id: "1", title: "BusTub DBMS", type: "GitHub", url: "https://github.com/cmu-db/bustub" },
+          { id: "2", title: "Course Notes", type: "Website", url: "https://15445.courses.cs.cmu.edu/" }
+        ]
+      },
+
+      // Computer Graphics
+      {
+        title: "Computer Graphics",
+        courseCode: "GAMES101",
+        university: "USTC",
+        instructor: "Lingqi Yan",
+        description: "Introduction to the fundamentals of computer graphics.",
+        category: "Graphics",
+        difficulty: "Intermediate",
+        duration: "20 lectures",
+        rating: 49,
+        featured: true,
+        officialUrl: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html",
+        videoUrl: "https://www.youtube.com/embed/X1pNEz0A-rw",
+        downloadUrl: "https://games-cn.org/forums/topic/allhw/",
+        imageUrl: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+        lectures: [
+          { id: "1", title: "Overview of Computer Graphics", duration: "85 minutes", videoUrl: "https://www.youtube.com/embed/X1pNEz0A-rw" },
+          { id: "2", title: "Review of Linear Algebra", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/bYQBlBhm-XY" },
+          { id: "3", title: "Transformation", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/vEH2n8mW7wc" },
+          { id: "4", title: "Transformation Cont.", duration: "85 minutes", videoUrl: "https://www.youtube.com/embed/FYrCIn_KFjc" }
+        ],
+        assignments: [
+          { id: "1", title: "Assignment 1", description: "Rotation and Projection", files: ["Assignment1.zip"] },
+          { id: "2", title: "Assignment 2", description: "Triangles and Z-buffering", files: ["Assignment2.zip"] }
+        ],
+        resources: [
+          { id: "1", title: "Course Website", type: "Website", url: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html" },
+          { id: "2", title: "Course Forum", type: "Forum", url: "https://games-cn.org/" }
+        ]
+      },
+
+      // Web Development
+      {
+        title: "Full Stack Open",
+        courseCode: "Full Stack",
+        university: "University of Helsinki",
+        instructor: "University of Helsinki",
+        description: "Modern web application development with React, Redux, Node.js, MongoDB, GraphQL and TypeScript.",
+        category: "Web Development",
+        difficulty: "Intermediate",
+        duration: "13 parts",
+        rating: 48,
+        featured: true,
+        officialUrl: "https://fullstackopen.com/en/",
+        videoUrl: "https://www.youtube.com/embed/1u45kdTWJI8",
+        downloadUrl: "https://fullstackopen.com/en/",
+        imageUrl: "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+        lectures: [
+          { id: "1", title: "Introduction to React", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/1u45kdTWJI8" },
+          { id: "2", title: "JavaScript", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/DHvZLI7Db8E" },
+          { id: "3", title: "Programming a server", duration: "100 minutes", videoUrl: "https://www.youtube.com/embed/fBNz5xF-Kx4" },
+          { id: "4", title: "Testing Express servers", duration: "85 minutes", videoUrl: "https://www.youtube.com/embed/jF0iMuiJG5Y" }
+        ],
+        assignments: [
+          { id: "1", title: "Part 1", description: "Introduction to React", files: ["part1-exercises.zip"] },
+          { id: "2", title: "Part 2", description: "Communicating with server", files: ["part2-exercises.zip"] }
+        ],
+        resources: [
+          { id: "1", title: "Course Material", type: "Website", url: "https://fullstackopen.com/en/" },
+          { id: "2", title: "Exercise Submissions", type: "GitHub", url: "https://github.com/fullstack-hy2020" }
+        ]
       },
       {
         title: "Large Language Model Systems",
