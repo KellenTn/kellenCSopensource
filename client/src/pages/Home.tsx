@@ -32,6 +32,8 @@ export default function Home() {
   const [, setLocation] = useLocation();
   const [searchQuery, setSearchQuery] = useState("");
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [activeView, setActiveView] = useState("dashboard");
+  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
 
   const { data: allCourses } = useQuery<Course[]>({
     queryKey: ["/api/courses"],
@@ -69,6 +71,51 @@ export default function Home() {
     setLocation(`/course/${courseId}`);
   };
 
+  const handleViewChange = (view: string) => {
+    setActiveView(view);
+    setSelectedCategory(null);
+    setSearchQuery("");
+  };
+
+  const handleCategoryClick = (categoryId: string) => {
+    setSelectedCategory(categoryId);
+    setActiveView("category");
+  };
+
+  // Filter courses based on active view
+  const getDisplayedCourses = () => {
+    if (searchQuery && searchResults) {
+      return searchResults;
+    }
+    
+    switch (activeView) {
+      case "all-courses":
+        return allCourses || [];
+      case "featured":
+        return featuredCourses || [];
+      case "category":
+        return selectedCategory 
+          ? allCourses?.filter(course => course.category === selectedCategory) || []
+          : [];
+      case "dashboard":
+      default:
+        return featuredCourses?.slice(0, 8) || [];
+    }
+  };
+
+  const getPageTitle = () => {
+    if (searchQuery) return `Search Results for "${searchQuery}"`;
+    switch (activeView) {
+      case "all-courses": return "All Courses";
+      case "featured": return "Featured Courses";
+      case "category": return selectedCategory ? `${selectedCategory} Courses` : "Courses";
+      case "dashboard":
+      default: return "Dashboard";
+    }
+  };
+
+  const isShowingDashboard = activeView === "dashboard" && !searchQuery;
+
   return (
     <div className="min-h-screen bg-gray-50 flex">
       {/* Sidebar */}
@@ -94,15 +141,36 @@ export default function Home() {
           {/* Main Navigation */}
           <div>
             <div className="space-y-1">
-              <div className="flex items-center space-x-3 px-3 py-2 bg-blue-50 text-blue-700 rounded-lg">
+              <div 
+                className={`flex items-center space-x-3 px-3 py-2 rounded-lg cursor-pointer ${
+                  activeView === "dashboard" 
+                    ? "bg-blue-50 text-blue-700" 
+                    : "text-gray-600 hover:bg-gray-50"
+                }`}
+                onClick={() => handleViewChange("dashboard")}
+              >
                 <HomeIcon className="h-5 w-5" />
                 {!sidebarCollapsed && <span className="font-medium">Dashboard</span>}
               </div>
-              <div className="flex items-center space-x-3 px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-lg cursor-pointer">
+              <div 
+                className={`flex items-center space-x-3 px-3 py-2 rounded-lg cursor-pointer ${
+                  activeView === "all-courses" 
+                    ? "bg-blue-50 text-blue-700" 
+                    : "text-gray-600 hover:bg-gray-50"
+                }`}
+                onClick={() => handleViewChange("all-courses")}
+              >
                 <GraduationCap className="h-5 w-5" />
                 {!sidebarCollapsed && <span>All Courses</span>}
               </div>
-              <div className="flex items-center space-x-3 px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-lg cursor-pointer">
+              <div 
+                className={`flex items-center space-x-3 px-3 py-2 rounded-lg cursor-pointer ${
+                  activeView === "featured" 
+                    ? "bg-blue-50 text-blue-700" 
+                    : "text-gray-600 hover:bg-gray-50"
+                }`}
+                onClick={() => handleViewChange("featured")}
+              >
                 <Star className="h-5 w-5" />
                 {!sidebarCollapsed && <span>Featured</span>}
               </div>
@@ -121,7 +189,15 @@ export default function Home() {
               </h3>
               <div className="space-y-1">
                 {categories.map((category) => (
-                  <div key={category.id} className="flex items-center justify-between px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-lg cursor-pointer">
+                  <div 
+                    key={category.id} 
+                    className={`flex items-center justify-between px-3 py-2 rounded-lg cursor-pointer ${
+                      selectedCategory === category.id
+                        ? "bg-blue-50 text-blue-700"
+                        : "text-gray-600 hover:bg-gray-50"
+                    }`}
+                    onClick={() => handleCategoryClick(category.id)}
+                  >
                     <div className="flex items-center space-x-3">
                       <span className="text-sm">{category.icon}</span>
                       <span className="text-sm">{category.name}</span>
@@ -185,7 +261,7 @@ export default function Home() {
               >
                 <Menu className="h-5 w-5" />
               </Button>
-              <h1 className="text-2xl font-bold text-gray-900">Dashboard</h1>
+              <h1 className="text-2xl font-bold text-gray-900">{getPageTitle()}</h1>
             </div>
             
             <div className="flex items-center space-x-4">
@@ -209,140 +285,159 @@ export default function Home() {
 
         {/* Main Content Area */}
         <div className="flex-1 p-6 overflow-auto">
-          {/* Welcome Section */}
-          <div className="mb-8">
-            <h2 className="text-3xl font-bold text-gray-900 mb-2">
-              Welcome back to <span className="text-blue-600">KellenCS.io</span>
-            </h2>
-            <p className="text-gray-600 text-lg">
-              Continue exploring the world of computer science and innovation. Your learning journey starts here.
-            </p>
-          </div>
-
-          {/* Stats Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
-            <div className="bg-white rounded-lg border border-gray-200 p-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm font-medium text-gray-600">Total Courses</p>
-                  <p className="text-3xl font-bold text-gray-900">{totalCourses}</p>
-                  <p className="text-sm text-green-600">+{Math.floor(totalCourses * 0.1)} this month</p>
-                </div>
-                <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
-                  <GraduationCap className="h-6 w-6 text-blue-600" />
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-lg border border-gray-200 p-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm font-medium text-gray-600">Universities</p>
-                  <p className="text-3xl font-bold text-gray-900">{totalUniversities}</p>
-                  <p className="text-sm text-green-600">Top-tier institutions</p>
-                </div>
-                <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
-                  <Award className="h-6 w-6 text-green-600" />
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-lg border border-gray-200 p-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm font-medium text-gray-600">Learning Hours</p>
-                  <p className="text-3xl font-bold text-gray-900">{totalHours}+</p>
-                  <p className="text-sm text-green-600">Available content</p>
-                </div>
-                <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
-                  <Clock className="h-6 w-6 text-purple-600" />
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-lg border border-gray-200 p-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm font-medium text-gray-600">Featured Courses</p>
-                  <p className="text-3xl font-bold text-gray-900">{featuredCourses?.length || 0}</p>
-                  <p className="text-sm text-green-600">Hand-picked quality</p>
-                </div>
-                <div className="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center">
-                  <Star className="h-6 w-6 text-yellow-600" />
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Content Sections */}
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {/* Start Learning Section */}
-            <div className="lg:col-span-2 bg-white rounded-lg border border-gray-200 p-6">
-              <div className="flex items-center justify-between mb-6">
-                <h3 className="text-xl font-bold text-gray-900">Start Your Learning Journey</h3>
-                <Button variant="ghost" size="sm">
-                  View All Courses <ChevronRight className="h-4 w-4 ml-1" />
-                </Button>
-              </div>
-              
-              <div className="text-center py-12">
-                <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Calendar className="h-8 w-8 text-blue-600" />
-                </div>
-                <h4 className="text-lg font-semibold text-gray-900 mb-2">Ready to level up your skills?</h4>
-                <p className="text-gray-600 mb-6 max-w-md mx-auto">
-                  Explore world-class computer science courses from top universities. Start with our featured content.
+          {isShowingDashboard ? (
+            <>
+              {/* Welcome Section */}
+              <div className="mb-8">
+                <h2 className="text-3xl font-bold text-gray-900 mb-2">
+                  Welcome back to <span className="text-blue-600">KellenCS.io</span>
+                </h2>
+                <p className="text-gray-600 text-lg">
+                  Continue exploring the world of computer science and innovation. Your learning journey starts here.
                 </p>
-                <div className="grid grid-cols-2 gap-4 max-w-md mx-auto">
-                  <Button 
-                    className="bg-blue-600 hover:bg-blue-700 text-white"
-                    onClick={() => featuredCourses?.[0] && handleCourseClick(featuredCourses[0].id)}
-                  >
-                    <Play className="h-4 w-4 mr-2" />
-                    Start Featured Course
-                  </Button>
-                  <Button variant="outline">
-                    <GraduationCap className="h-4 w-4 mr-2" />
-                    Browse All Courses
-                  </Button>
+              </div>
+
+              {/* Stats Cards */}
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                <div className="bg-white rounded-lg border border-gray-200 p-6">
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <p className="text-sm font-medium text-gray-600">Total Courses</p>
+                      <p className="text-3xl font-bold text-gray-900">{totalCourses}</p>
+                      <p className="text-sm text-green-600">+{Math.floor(totalCourses * 0.1)} this month</p>
+                    </div>
+                    <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
+                      <GraduationCap className="h-6 w-6 text-blue-600" />
+                    </div>
+                  </div>
+                </div>
+
+                <div className="bg-white rounded-lg border border-gray-200 p-6">
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <p className="text-sm font-medium text-gray-600">Universities</p>
+                      <p className="text-3xl font-bold text-gray-900">{totalUniversities}</p>
+                      <p className="text-sm text-green-600">Top-tier institutions</p>
+                    </div>
+                    <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                      <Award className="h-6 w-6 text-green-600" />
+                    </div>
+                  </div>
+                </div>
+
+                <div className="bg-white rounded-lg border border-gray-200 p-6">
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <p className="text-sm font-medium text-gray-600">Learning Hours</p>
+                      <p className="text-3xl font-bold text-gray-900">{totalHours}+</p>
+                      <p className="text-sm text-green-600">Available content</p>
+                    </div>
+                    <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                      <Clock className="h-6 w-6 text-purple-600" />
+                    </div>
+                  </div>
+                </div>
+
+                <div className="bg-white rounded-lg border border-gray-200 p-6">
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <p className="text-sm font-medium text-gray-600">Featured Courses</p>
+                      <p className="text-3xl font-bold text-gray-900">{featuredCourses?.length || 0}</p>
+                      <p className="text-sm text-green-600">Hand-picked quality</p>
+                    </div>
+                    <div className="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center">
+                      <Star className="h-6 w-6 text-yellow-600" />
+                    </div>
+                  </div>
                 </div>
               </div>
-            </div>
 
-            {/* Recent Activity */}
-            <div className="bg-white rounded-lg border border-gray-200 p-6">
-              <h3 className="text-xl font-bold text-gray-900 mb-6">Quick Start</h3>
-              
-              <div className="text-center py-8">
-                <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Lightbulb className="h-6 w-6 text-blue-600" />
+              {/* Content Sections */}
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                {/* Start Learning Section */}
+                <div className="lg:col-span-2 bg-white rounded-lg border border-gray-200 p-6">
+                  <div className="flex items-center justify-between mb-6">
+                    <h3 className="text-xl font-bold text-gray-900">Start Your Learning Journey</h3>
+                    <Button 
+                      variant="ghost" 
+                      size="sm"
+                      onClick={() => handleViewChange("all-courses")}
+                    >
+                      View All Courses <ChevronRight className="h-4 w-4 ml-1" />
+                    </Button>
+                  </div>
+                  
+                  <div className="text-center py-12">
+                    <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <Calendar className="h-8 w-8 text-blue-600" />
+                    </div>
+                    <h4 className="text-lg font-semibold text-gray-900 mb-2">Ready to level up your skills?</h4>
+                    <p className="text-gray-600 mb-6 max-w-md mx-auto">
+                      Explore world-class computer science courses from top universities. Start with our featured content.
+                    </p>
+                    <div className="grid grid-cols-2 gap-4 max-w-md mx-auto">
+                      <Button 
+                        className="bg-blue-600 hover:bg-blue-700 text-white"
+                        onClick={() => featuredCourses?.[0] && handleCourseClick(featuredCourses[0].id)}
+                      >
+                        <Play className="h-4 w-4 mr-2" />
+                        Start Featured Course
+                      </Button>
+                      <Button 
+                        variant="outline"
+                        onClick={() => handleViewChange("all-courses")}
+                      >
+                        <GraduationCap className="h-4 w-4 mr-2" />
+                        Browse All Courses
+                      </Button>
+                    </div>
+                  </div>
                 </div>
-                <h4 className="font-semibold text-gray-900 mb-2">Begin Your First Course</h4>
-                <p className="text-sm text-gray-600 mb-4">
-                  Ideas are waiting to be discovered. Start your learning journey now!
-                </p>
-                <Button 
-                  size="sm" 
-                  className="bg-blue-600 hover:bg-blue-700 text-white"
-                  onClick={() => featuredCourses?.[0] && handleCourseClick(featuredCourses[0].id)}
-                >
-                  Get Started
-                </Button>
-              </div>
-            </div>
-          </div>
 
-          {/* Featured Courses Grid */}
-          <div className="mt-8">
+                {/* Quick Start */}
+                <div className="bg-white rounded-lg border border-gray-200 p-6">
+                  <h3 className="text-xl font-bold text-gray-900 mb-6">Quick Start</h3>
+                  
+                  <div className="text-center py-8">
+                    <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <Lightbulb className="h-6 w-6 text-blue-600" />
+                    </div>
+                    <h4 className="font-semibold text-gray-900 mb-2">Begin Your First Course</h4>
+                    <p className="text-sm text-gray-600 mb-4">
+                      Ideas are waiting to be discovered. Start your learning journey now!
+                    </p>
+                    <Button 
+                      size="sm" 
+                      className="bg-blue-600 hover:bg-blue-700 text-white"
+                      onClick={() => featuredCourses?.[0] && handleCourseClick(featuredCourses[0].id)}
+                    >
+                      Get Started
+                    </Button>
+                  </div>
+                </div>
+              </div>
+            </>
+          ) : null}
+
+          {/* Course Grid for all views */}
+          <div className={isShowingDashboard ? "mt-8" : ""}>
             <div className="flex items-center justify-between mb-6">
-              <h3 className="text-xl font-bold text-gray-900">Featured Courses</h3>
-              <Button variant="ghost" size="sm">
-                View All <ChevronRight className="h-4 w-4 ml-1" />
-              </Button>
+              <h3 className="text-xl font-bold text-gray-900">
+                {activeView === "dashboard" ? "Featured Courses" : getPageTitle()}
+              </h3>
+              {activeView === "dashboard" && (
+                <Button 
+                  variant="ghost" 
+                  size="sm"
+                  onClick={() => handleViewChange("featured")}
+                >
+                  View All <ChevronRight className="h-4 w-4 ml-1" />
+                </Button>
+              )}
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-              {featuredCourses?.slice(0, 8).map((course) => (
+              {getDisplayedCourses().map((course) => (
                 <CourseCard 
                   key={course.id} 
                   course={course} 
@@ -350,6 +445,12 @@ export default function Home() {
                 />
               ))}
             </div>
+
+            {getDisplayedCourses().length === 0 && (
+              <div className="text-center py-12">
+                <p className="text-gray-500">No courses found.</p>
+              </div>
+            )}
           </div>
         </div>
       </div>
