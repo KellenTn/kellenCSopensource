@@ -30,21 +30,21 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
 
         {/* Video Player */}
         <div className="bg-black rounded-lg mb-6 aspect-video relative overflow-hidden">
-          {course.videoUrl ? (
-            <iframe
-              src={course.videoUrl}
-              title={`${course.title} - Video Lectures`}
-              className="w-full h-full"
-              allowFullScreen
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            />
-          ) : course.lectures && course.lectures.length > 0 && course.lectures[0].videoUrl ? (
+          {course.lectures && course.lectures.length > 0 && course.lectures[0].videoUrl ? (
             <iframe
               src={course.lectures[0].videoUrl}
               title={course.lectures[0].title}
-              className="w-full h-full"
+              className="w-full h-full border-0"
               allowFullScreen
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            />
+          ) : course.videoUrl ? (
+            <iframe
+              src={course.videoUrl}
+              title={`${course.title} - Video Lectures`}
+              className="w-full h-full border-0"
+              allowFullScreen
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             />
           ) : (
             <div className="w-full h-full flex items-center justify-center text-white">

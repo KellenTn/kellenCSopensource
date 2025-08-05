@@ -45,9 +45,11 @@ export class MemStorage implements IStorage {
         downloadUrl: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/download/",
         imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
         lectures: [
-          { id: "1", title: "Limits and Continuity", duration: "50 minutes" },
-          { id: "2", title: "Derivatives", duration: "48 minutes" },
-          { id: "3", title: "Applications of Derivatives", duration: "52 minutes" }
+          { id: "1", title: "Limits and Continuity", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/HfACrKJ_Y2w" },
+          { id: "2", title: "Derivatives", duration: "48 minutes", videoUrl: "https://www.youtube.com/embed/9vKqVkMQHKk" },
+          { id: "3", title: "Applications of Derivatives", duration: "52 minutes", videoUrl: "https://www.youtube.com/embed/Hm7gzveO1lI" },
+          { id: "4", title: "Integration", duration: "55 minutes", videoUrl: "https://www.youtube.com/embed/rfG8ce4nNh0" },
+          { id: "5", title: "Fundamental Theorem of Calculus", duration: "47 minutes", videoUrl: "https://www.youtube.com/embed/FnJqaIESC2s" }
         ],
         assignments: [
           { id: "1", title: "Problem Set 1", description: "Limits and continuity problems", files: [] }
@@ -72,8 +74,10 @@ export class MemStorage implements IStorage {
         downloadUrl: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/download/",
         imageUrl: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
         lectures: [
-          { id: "1", title: "Introduction to Vectors", duration: "50 minutes" },
-          { id: "2", title: "Matrix Operations", duration: "48 minutes" }
+          { id: "1", title: "Introduction to Vectors", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/fNk_zzaMoSs" },
+          { id: "2", title: "Matrix Operations", duration: "48 minutes", videoUrl: "https://www.youtube.com/embed/Ws3aJhI8NUo" },
+          { id: "3", title: "Solving Linear Systems", duration: "52 minutes", videoUrl: "https://www.youtube.com/embed/eeMJg4uI7o0" },
+          { id: "4", title: "Eigenvalues and Eigenvectors", duration: "58 minutes", videoUrl: "https://www.youtube.com/embed/PFDu9oVAE-g" }
         ],
         assignments: [],
         resources: []
@@ -191,10 +195,11 @@ export class MemStorage implements IStorage {
         featured: true,
         imageUrl: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
         lectures: [
-          { id: "1", title: "Introduction and Peak Finding", duration: "50 minutes" },
-          { id: "2", title: "Models of Computation", duration: "48 minutes" },
-          { id: "3", title: "Insertion Sort and Merge Sort", duration: "52 minutes" },
-          { id: "4", title: "Heaps and Heap Sort", duration: "47 minutes" }
+          { id: "1", title: "Introduction and Peak Finding", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/HtSuA80QTyo" },
+          { id: "2", title: "Models of Computation", duration: "48 minutes", videoUrl: "https://www.youtube.com/embed/Zc54gFhdpLA" },
+          { id: "3", title: "Insertion Sort and Merge Sort", duration: "52 minutes", videoUrl: "https://www.youtube.com/embed/Kg4bqzAqRBM" },
+          { id: "4", title: "Heaps and Heap Sort", duration: "47 minutes", videoUrl: "https://www.youtube.com/embed/B7hVxCmfPtM" },
+          { id: "5", title: "Binary Search Trees", duration: "53 minutes", videoUrl: "https://www.youtube.com/embed/9Jry5-82I68" }
         ],
         assignments: [
           { id: "1", title: "Problem Set 1", description: "Asymptotic analysis and peak finding", files: [] }
@@ -225,6 +230,65 @@ export class MemStorage implements IStorage {
         assignments: [],
         resources: []
       },
+      {
+        title: "Computer Science 50",
+        courseCode: "CS50",
+        university: "Harvard",
+        instructor: "David J. Malan",
+        description: "Harvard University's introduction to computer science and programming, covering C, Python, SQL, HTML, CSS, JavaScript.",
+        category: "Programming",
+        difficulty: "Beginner",
+        duration: "12 lectures",
+        rating: 49,
+        featured: true,
+        officialUrl: "https://cs50.harvard.edu/x/",
+        videoUrl: "https://www.youtube.com/embed/8mAITcNt710",
+        downloadUrl: "https://cs50.harvard.edu/x/2024/",
+        imageUrl: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+        lectures: [
+          { id: "1", title: "Scratch", duration: "120 minutes", videoUrl: "https://www.youtube.com/embed/8mAITcNt710" },
+          { id: "2", title: "C", duration: "113 minutes", videoUrl: "https://www.youtube.com/embed/e9Eds2Rc_x8" },
+          { id: "3", title: "Arrays", duration: "109 minutes", videoUrl: "https://www.youtube.com/embed/mISkNAfWl8k" },
+          { id: "4", title: "Algorithms", duration: "117 minutes", videoUrl: "https://www.youtube.com/embed/yb0PY3LX2x8" },
+          { id: "5", title: "Memory", duration: "119 minutes", videoUrl: "https://www.youtube.com/embed/9a0SXWBJ4tw" }
+        ],
+        assignments: [
+          { id: "1", title: "Problem Set 1", description: "Hello World and Mario pyramids in C", files: ["pset1.zip"] },
+          { id: "2", title: "Problem Set 2", description: "Cryptography and readability analysis", files: ["pset2.zip"] }
+        ],
+        resources: [
+          { id: "1", title: "CS50 Manual", type: "PDF", url: "https://manual.cs50.io/" },
+          { id: "2", title: "CS50 IDE", type: "Web Tool", url: "https://ide.cs50.io/" }
+        ]
+      },
+      {
+        title: "Deep Learning Specialization",
+        courseCode: "Coursera DL",
+        university: "Stanford",
+        instructor: "Andrew Ng",
+        description: "Master Deep Learning, and break into AI. Build neural networks and lead successful machine learning projects.",
+        category: "AI/ML",
+        difficulty: "Intermediate",
+        duration: "25 lectures",
+        rating: 48,
+        featured: true,
+        officialUrl: "https://www.coursera.org/specializations/deep-learning",
+        videoUrl: "https://www.youtube.com/embed/CS4cs9xVecg",
+        downloadUrl: "https://github.com/kaieye/2022-Machine-Learning-Specialization",
+        imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+        lectures: [
+          { id: "1", title: "Introduction to Deep Learning", duration: "45 minutes", videoUrl: "https://www.youtube.com/embed/CS4cs9xVecg" },
+          { id: "2", title: "Neural Network Basics", duration: "52 minutes", videoUrl: "https://www.youtube.com/embed/aircAruvnKk" },
+          { id: "3", title: "Shallow Neural Networks", duration: "48 minutes", videoUrl: "https://www.youtube.com/embed/rMOdrD61IoU" },
+          { id: "4", title: "Deep Neural Networks", duration: "55 minutes", videoUrl: "https://www.youtube.com/embed/6M5VXKLf4D4" }
+        ],
+        assignments: [
+          { id: "1", title: "Neural Network Implementation", description: "Build a neural network from scratch", files: ["nn_implementation.py"] }
+        ],
+        resources: [
+          { id: "1", title: "Deep Learning Book", type: "PDF", url: "https://www.deeplearningbook.org/" }
+        ]
+      },
 
       // AI/ML
       {
@@ -243,8 +307,11 @@ export class MemStorage implements IStorage {
         downloadUrl: "https://cs229.stanford.edu/materials.html",
         imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
         lectures: [
-          { id: "1", title: "Introduction to Machine Learning", duration: "50 minutes" },
-          { id: "2", title: "Linear Regression", duration: "48 minutes" }
+          { id: "1", title: "Introduction to Machine Learning", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/UzxYlbK2c7E" },
+          { id: "2", title: "Linear Regression", duration: "48 minutes", videoUrl: "https://www.youtube.com/embed/kHwlB_j7Hkc" },
+          { id: "3", title: "Logistic Regression", duration: "52 minutes", videoUrl: "https://www.youtube.com/embed/yIYKR4sgzI8" },
+          { id: "4", title: "Neural Networks", duration: "65 minutes", videoUrl: "https://www.youtube.com/embed/aircAruvnKk" },
+          { id: "5", title: "Support Vector Machines", duration: "58 minutes", videoUrl: "https://www.youtube.com/embed/efR1C6CvhmE" }
         ],
         assignments: [],
         resources: []
