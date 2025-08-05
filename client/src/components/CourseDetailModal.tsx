@@ -39,8 +39,16 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
                 allowFullScreen
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               />
-              <div className="absolute top-4 left-4 bg-black/70 text-white px-3 py-1 rounded text-sm">
-                Lecture 1 of {course.lectures.length} - Click Lectures tab to see all videos
+              <div className="absolute top-4 left-4 bg-red-600 text-white px-4 py-2 rounded text-sm font-medium">
+                📹 第 1 讲，共 {course.lectures.length} 讲 - 点击下方查看全部
+              </div>
+              <div className="absolute bottom-4 right-4">
+                <button 
+                  onClick={() => document.getElementById('lectures-tab')?.click()}
+                  className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium shadow-lg transition-colors"
+                >
+                  查看全部 {course.lectures.length} 个讲座 →
+                </button>
               </div>
             </div>
           ) : course.videoUrl ? (
@@ -73,12 +81,29 @@ export function CourseDetailModal({ course, open, onClose }: CourseDetailModalPr
         </div>
 
         {/* Course Navigation Tabs */}
+        <div className="bg-slate-50 dark:bg-slate-800 p-4 rounded-lg mb-6">
+          <h3 className="text-lg font-semibold text-slate-900 dark:text-white mb-3">
+            All Course Content ({course.lectures?.length || 0} videos available)
+          </h3>
+          <p className="text-sm text-slate-600 dark:text-slate-400 mb-4">
+            Click any section below to explore all course materials including video lectures, assignments, and resources.
+          </p>
+        </div>
+        
         <Tabs defaultValue="lectures" className="w-full">
-          <TabsList className="grid w-full grid-cols-4">
-            <TabsTrigger value="lectures">Lectures</TabsTrigger>
-            <TabsTrigger value="assignments">Assignments</TabsTrigger>
-            <TabsTrigger value="resources">Resources</TabsTrigger>
-            <TabsTrigger value="about">About</TabsTrigger>
+          <TabsList className="grid w-full grid-cols-4 h-12 bg-slate-100 dark:bg-slate-700">
+            <TabsTrigger value="lectures" id="lectures-tab" className="text-base font-medium bg-red-50 hover:bg-red-100 data-[state=active]:bg-red-600 data-[state=active]:text-white">
+              📹 查看全部讲座 ({course.lectures?.length || 0} 个视频)
+            </TabsTrigger>
+            <TabsTrigger value="assignments" className="text-base font-medium">
+              📝 Assignments ({course.assignments?.length || 0})
+            </TabsTrigger>
+            <TabsTrigger value="resources" className="text-base font-medium">
+              📚 Resources ({course.resources?.length || 0})
+            </TabsTrigger>
+            <TabsTrigger value="about" className="text-base font-medium">
+              ℹ️ About
+            </TabsTrigger>
           </TabsList>
 
           <TabsContent value="lectures" className="mt-6">
