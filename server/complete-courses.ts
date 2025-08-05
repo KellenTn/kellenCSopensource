@@ -2412,5 +2412,294 @@ export const completeCourses = [
       { id: "2", title: "Course Notes", type: "PDF", url: "http://web.stanford.edu/class/cs224n/readings/" },
       { id: "3", title: "PyTorch", type: "Framework", url: "https://pytorch.org/" }
     ]
+  },
+
+  // Stanford CS229: Machine Learning
+  {
+    title: "Machine Learning",
+    courseCode: "Stanford CS229",
+    university: "Stanford",
+    instructor: "Andrew Ng",
+    description: "Broad introduction to machine learning and statistical pattern recognition covering supervised and unsupervised learning.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "20 lectures",
+    rating: 50,
+    featured: true,
+    officialUrl: "http://cs229.stanford.edu/",
+    videoUrl: "https://www.youtube.com/embed/jGwO_UgTS7I",
+    downloadUrl: "http://cs229.stanford.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/jGwO_UgTS7I" },
+      { id: "2", title: "Linear Regression and Gradient Descent", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/4b4MUYve_U8" },
+      { id: "3", title: "Locally Weighted Regression and Logistic Regression", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/het9HFqo1TQ" },
+      { id: "4", title: "Perceptron and Generalized Linear Models", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/iZTeva0WSTQ" },
+      { id: "5", title: "GDA and Naive Bayes", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/nt63k3bfXS0" },
+      { id: "6", title: "Support Vector Machines", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/lDwow4aOrtg" },
+      { id: "7", title: "Kernels", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/8NYoQiRANpg" },
+      { id: "8", title: "Data Splits, Models & Cross-Validation", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/rjbkWSTjHzM" },
+      { id: "9", title: "Approximate/Estimation Error & ERM", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/iVOxMcumR4A" },
+      { id: "10", title: "Decision Trees and Ensemble Methods", duration: "75 minutes", videoUrl: "https://www.youtube.com/embed/wr9gUr-eWdA" }
+    ],
+    assignments: [
+      { id: "1", title: "Problem Set 1", description: "Linear regression", files: ["ps1.zip"] },
+      { id: "2", title: "Problem Set 2", description: "Logistic regression and SVMs", files: ["ps2.zip"] },
+      { id: "3", title: "Problem Set 3", description: "Neural networks", files: ["ps3.zip"] },
+      { id: "4", title: "Problem Set 4", description: "Unsupervised learning", files: ["ps4.zip"] },
+      { id: "5", title: "Final Project", description: "Machine learning project", files: ["final.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "http://cs229.stanford.edu/" },
+      { id: "2", title: "Course Notes", type: "PDF", url: "http://cs229.stanford.edu/notes/" },
+      { id: "3", title: "scikit-learn", type: "Library", url: "https://scikit-learn.org/" }
+    ]
+  },
+
+  // GAMES101: Introduction to Computer Graphics
+  {
+    title: "Introduction to Computer Graphics",
+    courseCode: "GAMES101",
+    university: "University of Science and Technology of China",
+    instructor: "Lingqi Yan",
+    description: "Fundamentals of computer graphics including rasterization, ray tracing, animation, and simulation.",
+    category: "Graphics",
+    difficulty: "Intermediate",
+    duration: "22 lectures",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html",
+    videoUrl: "https://www.youtube.com/embed/O9Ct3qhP_2Y",
+    downloadUrl: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html",
+    imageUrl: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Overview of Computer Graphics", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/O9Ct3qhP_2Y" },
+      { id: "2", title: "Review of Linear Algebra", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/X4hdXrJpEpg" },
+      { id: "3", title: "Transformation Matrices", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/7QfvKNrBdNw" },
+      { id: "4", title: "3D Transformations", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/YiEHlr-T4KM" },
+      { id: "5", title: "Rasterization 1 (Triangles)", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/H5p4s-_s72w" },
+      { id: "6", title: "Rasterization 2 (Antialiasing and Z-Buffering)", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/0nqY-mPCF-I" },
+      { id: "7", title: "Shading 1 (Illumination, Shading and Graphics Pipeline)", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/UEr-_vYUJFE" },
+      { id: "8", title: "Shading 2 (Shading, Pipeline and Texture Mapping)", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/_pD3MYSKPqI" },
+      { id: "9", title: "Shading 3 (Texture Mapping Cont.)", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/lEEOIvk9j2M" },
+      { id: "10", title: "Geometry 1 (Introduction)", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/k3rQh9fGi9w" }
+    ],
+    assignments: [
+      { id: "1", title: "Assignment 0", description: "Setup and basic math", files: ["assignment0.zip"] },
+      { id: "2", title: "Assignment 1", description: "Rotation and projection", files: ["assignment1.zip"] },
+      { id: "3", title: "Assignment 2", description: "Rasterizer", files: ["assignment2.zip"] },
+      { id: "4", title: "Assignment 3", description: "Ray tracing 1", files: ["assignment3.zip"] },
+      { id: "5", title: "Assignment 4", description: "Bézier curve", files: ["assignment4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html" },
+      { id: "2", title: "Real-Time Rendering", type: "Book", url: "http://www.realtimerendering.com/" },
+      { id: "3", title: "OpenGL Tutorial", type: "Website", url: "https://learnopengl.com/" }
+    ]
+  },
+
+  // MIT 6.824: Distributed Systems
+  {
+    title: "Distributed Systems",
+    courseCode: "MIT 6.824",
+    university: "MIT",
+    instructor: "Robert Morris",
+    description: "Abstractions and implementation techniques for engineering distributed systems including fault tolerance, replication, and consistency.",
+    category: "Systems",
+    difficulty: "Advanced",
+    duration: "20 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://pdos.csail.mit.edu/6.824/",
+    videoUrl: "https://www.youtube.com/embed/cQP8WApzIQQ",
+    downloadUrl: "https://pdos.csail.mit.edu/6.824/",
+    imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Introduction", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/cQP8WApzIQQ" },
+      { id: "2", title: "RPC and Threads", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/gA4YXUJX7t8" },
+      { id: "3", title: "GFS", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/EpIgvowZr00" },
+      { id: "4", title: "Primary-Backup Replication", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/M_teob23ZzY" },
+      { id: "5", title: "Go, Threads, and Raft", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/UzzcUS2OHqo" },
+      { id: "6", title: "Fault Tolerance: Raft (1)", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/64Zp3tzNbpE" },
+      { id: "7", title: "Fault Tolerance: Raft (2)", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/4r8Mz3MMivY" },
+      { id: "8", title: "Zookeeper", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/pbmyrNjzdDk" },
+      { id: "9", title: "More Replication, CRAQ", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/2cXOYl8Plwk" },
+      { id: "10", title: "Cloud Replicated DB, Aurora", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/jJSh54J1s5o" }
+    ],
+    assignments: [
+      { id: "1", title: "Lab 1", description: "MapReduce", files: ["lab1.zip"] },
+      { id: "2", title: "Lab 2", description: "Raft", files: ["lab2.zip"] },
+      { id: "3", title: "Lab 3", description: "KV Raft", files: ["lab3.zip"] },
+      { id: "4", title: "Lab 4", description: "Sharded KV", files: ["lab4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://pdos.csail.mit.edu/6.824/" },
+      { id: "2", title: "Designing Data-Intensive Applications", type: "Book", url: "https://dataintensive.net/" },
+      { id: "3", title: "Go Programming Language", type: "Tool", url: "https://golang.org/" }
+    ]
+  },
+
+  // CMU 15-445: Database Systems
+  {
+    title: "Database Systems",
+    courseCode: "CMU 15-445",
+    university: "Carnegie Mellon University",
+    instructor: "Andy Pavlo",
+    description: "Design and implementation of database management systems including storage, indexing, query processing, and concurrency control.",
+    category: "Systems",
+    difficulty: "Advanced",
+    duration: "25 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://15445.courses.cs.cmu.edu/",
+    videoUrl: "https://www.youtube.com/embed/oeYBdghaIjc",
+    downloadUrl: "https://15445.courses.cs.cmu.edu/",
+    imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Course Introduction & Database Storage", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/oeYBdghaIjc" },
+      { id: "2", title: "Advanced SQL", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/b4o3G39tDTo" },
+      { id: "3", title: "Database Storage I", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/df-l2PxUidI" },
+      { id: "4", title: "Database Storage II", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/1D81vXw2T_w" },
+      { id: "5", title: "Buffer Pools", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/rEKKLPOw5V4" },
+      { id: "6", title: "Hash Tables", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/UzHl2VzyZS4" },
+      { id: "7", title: "Trees Indexes I", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/aZjYr87r1b8" },
+      { id: "8", title: "Trees Indexes II", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/M2P_pHPZT8w" },
+      { id: "9", title: "Index Concurrency Control", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/dj9XCpfGZko" },
+      { id: "10", title: "Sorting & Aggregations", duration: "80 minutes", videoUrl: "https://www.youtube.com/embed/ut70AWxlmJA" }
+    ],
+    assignments: [
+      { id: "1", title: "Project #1", description: "Buffer pool manager", files: ["project1.zip"] },
+      { id: "2", title: "Project #2", description: "B+Tree index", files: ["project2.zip"] },
+      { id: "3", title: "Project #3", description: "Query execution", files: ["project3.zip"] },
+      { id: "4", title: "Project #4", description: "Concurrency control", files: ["project4.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://15445.courses.cs.cmu.edu/" },
+      { id: "2", title: "Database System Concepts", type: "Book", url: "https://www.db-book.com/" },
+      { id: "3", title: "BusTub DBMS", type: "Code", url: "https://github.com/cmu-db/bustub" }
+    ]
+  },
+
+  // MIT 6.033: Computer System Engineering
+  {
+    title: "Computer System Engineering",
+    courseCode: "MIT 6.033",
+    university: "MIT",
+    instructor: "Katrina LaCurts",
+    description: "Topics on the engineering of computer software and hardware systems including techniques for controlling complexity.",
+    category: "Systems",
+    difficulty: "Intermediate",
+    duration: "24 lectures",
+    rating: 47,
+    featured: false,
+    officialUrl: "https://web.mit.edu/6.033/",
+    videoUrl: "https://www.youtube.com/embed/zm2VP0kHl1M",
+    downloadUrl: "https://web.mit.edu/6.033/",
+    imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Complexity, Modularity, Abstraction", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/zm2VP0kHl1M" },
+      { id: "2", title: "Naming", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/7z7VdfuKfbM" },
+      { id: "3", title: "Operating Systems Part I", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/9sJUDx7iEDI" },
+      { id: "4", title: "Operating Systems Part II", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/A3AdN7U24iU" },
+      { id: "5", title: "Operating Systems Part III", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/dP3822_rJog" },
+      { id: "6", title: "Networking Part I", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/r2aJzoxHrTM" },
+      { id: "7", title: "Networking Part II", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/GorBb2xK8jI" },
+      { id: "8", title: "Networking Part III", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/IcZYJL4c2P8" },
+      { id: "9", title: "Distributed Systems Part I", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/7VbL89mKK3M" },
+      { id: "10", title: "Distributed Systems Part II", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/S3gtxSIv0zU" }
+    ],
+    assignments: [
+      { id: "1", title: "Hands-on 1", description: "Unix system calls", files: ["hands-on1.zip"] },
+      { id: "2", title: "Hands-on 2", description: "Web proxy", files: ["hands-on2.zip"] },
+      { id: "3", title: "Design Project 1", description: "System design", files: ["dp1.zip"] },
+      { id: "4", title: "Design Project 2", description: "Distributed system design", files: ["dp2.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://web.mit.edu/6.033/" },
+      { id: "2", title: "Principles of Computer System Design", type: "Book", url: "https://ocw.mit.edu/resources/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/" },
+      { id: "3", title: "Course Papers", type: "PDF", url: "https://web.mit.edu/6.033/www/assignments/" }
+    ]
+  },
+
+  // Fast.ai: Practical Deep Learning for Coders
+  {
+    title: "Practical Deep Learning for Coders",
+    courseCode: "Fast.ai",
+    university: "fast.ai",
+    instructor: "Jeremy Howard, Sylvain Gugger",
+    description: "A practical course designed for people with coding experience who want to learn how to apply deep learning.",
+    category: "AI/ML",
+    difficulty: "Intermediate",
+    duration: "8 lessons",
+    rating: 48,
+    featured: true,
+    officialUrl: "https://course.fast.ai/",
+    videoUrl: "https://www.youtube.com/embed/0oyCUWLL_fU",
+    downloadUrl: "https://course.fast.ai/",
+    imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Getting started", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/0oyCUWLL_fU" },
+      { id: "2", title: "Deployment", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/BvHmRx14HQ8" },
+      { id: "3", title: "Neural net foundations", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/hBBOjCiFcuo" },
+      { id: "4", title: "Natural Language (NLP)", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/toUgBQv1BT8" },
+      { id: "5", title: "From-scratch model", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/rHPfxc391ys" },
+      { id: "6", title: "Random forests", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/rfQF7liBqhY" },
+      { id: "7", title: "Collaborative filtering", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/p92IftGgJKE" },
+      { id: "8", title: "Convolutions (CNNs)", duration: "90 minutes", videoUrl: "https://www.youtube.com/embed/AcA8HAYh7IE" }
+    ],
+    assignments: [
+      { id: "1", title: "Lesson 1 Homework", description: "Image classification", files: ["hw1.zip"] },
+      { id: "2", title: "Lesson 2 Homework", description: "Deployment exercise", files: ["hw2.zip"] },
+      { id: "3", title: "Lesson 3 Homework", description: "Neural networks from scratch", files: ["hw3.zip"] },
+      { id: "4", title: "Lesson 4 Homework", description: "NLP tasks", files: ["hw4.zip"] },
+      { id: "5", title: "Final Project", description: "End-to-end ML project", files: ["final.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://course.fast.ai/" },
+      { id: "2", title: "Fast.ai Library", type: "Library", url: "https://docs.fast.ai/" },
+      { id: "3", title: "Deep Learning for Coders Book", type: "Book", url: "https://www.oreilly.com/library/view/deep-learning-for/9781492045519/" }
+    ]
+  },
+
+  // Berkeley CS61A: Structure and Interpretation of Computer Programs
+  {
+    title: "Structure and Interpretation of Computer Programs",
+    courseCode: "Berkeley CS61A",
+    university: "UC Berkeley",
+    instructor: "John DeNero",
+    description: "Introduction to programming and computer science concepts using Python, focusing on abstraction techniques.",
+    category: "Programming",
+    difficulty: "Beginner",
+    duration: "40 lectures",
+    rating: 49,
+    featured: true,
+    officialUrl: "https://cs61a.org/",
+    videoUrl: "https://www.youtube.com/embed/0_LryzvBwtI",
+    downloadUrl: "https://cs61a.org/",
+    imageUrl: "https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200",
+    lectures: [
+      { id: "1", title: "Computer Science", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/0_LryzvBwtI" },
+      { id: "2", title: "Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/mWuSiqXu_Mo" },
+      { id: "3", title: "Control", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/7hG-bMOTNjg" },
+      { id: "4", title: "Higher-Order Functions", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/M1IInlyEoqo" },
+      { id: "5", title: "Environments", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/NUpowGdB43Y" },
+      { id: "6", title: "Design", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/Ps8jOj7diA0" },
+      { id: "7", title: "Function Examples", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/JsVeZiCz5TQ" },
+      { id: "8", title: "Recursion", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/6ynN3mpB-TE" },
+      { id: "9", title: "Tree Recursion", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/GtP-TlFP8t8" },
+      { id: "10", title: "Containers", duration: "50 minutes", videoUrl: "https://www.youtube.com/embed/OSoJa4h3OUg" }
+    ],
+    assignments: [
+      { id: "1", title: "Homework 1", description: "Functions and control", files: ["hw01.zip"] },
+      { id: "2", title: "Project 1", description: "Hog game", files: ["proj01.zip"] },
+      { id: "3", title: "Homework 2", description: "Higher-order functions", files: ["hw02.zip"] },
+      { id: "4", title: "Project 2", description: "Cats typing test", files: ["proj02.zip"] },
+      { id: "5", title: "Project 3", description: "Ants vs. SomeBees", files: ["proj03.zip"] }
+    ],
+    resources: [
+      { id: "1", title: "Course Website", type: "Website", url: "https://cs61a.org/" },
+      { id: "2", title: "Composing Programs", type: "Book", url: "http://composingprograms.com/" },
+      { id: "3", title: "Python Tutor", type: "Tool", url: "https://pythontutor.com/" }
+    ]
   }
 ];
